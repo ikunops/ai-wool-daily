@@ -34,6 +34,14 @@ async function main() {
     await fs.cp(source, path.join(OUT, file), { recursive: true });
     copied += 1;
   }
+  // The HTML and robots.txt point at /feed.xml and /sitemap.xml, so publish
+  // root-level copies of the generated files in addition to data/.
+  for (const file of ["feed.xml", "sitemap.xml"]) {
+    const source = path.join(ROOT, "data", file);
+    if (!(await exists(source))) continue;
+    await fs.cp(source, path.join(OUT, file));
+    copied += 1;
+  }
   console.log(`Built _site with ${copied} top-level entries.`);
 }
 

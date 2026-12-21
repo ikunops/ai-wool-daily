@@ -12,7 +12,7 @@
 - **中转站雷达**：社区公开清单里的第三方中转站 / 公益站线索。只展示情报，不提供注册链接，不背书额度与安全性。
 - **全球 AI 快讯**：官方博客、科技媒体、中文 AI 媒体的最新动态。
 - **旧攻略避坑**：已经结束或容易被误读的福利（Cursor 学生年卡、ChatGPT Plus 学生免费活动、Mistral 免费 API、xAI 免费额度等）。
-- **RSS / Sitemap**：`data/feed.xml`、`data/sitemap.xml`。
+- **RSS / Sitemap**：`data/feed.xml`、`data/sitemap.xml`；构建时也会发布到站点根目录的 `/feed.xml`、`/sitemap.xml`。
 
 ## 每日更新机制
 
