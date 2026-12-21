@@ -5,13 +5,13 @@
     <link>https://ikunops.github.io/ai-wool-daily/</link>
     <description>每日自动汇总全球与国内的 AI 免费额度、学生认证福利、新用户赠送、限时活动和第三方中转站情报。官方来源优先，社区线索单独标注风险。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 03:43:13 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 03:45:43 GMT</lastBuildDate>
     <atom:link href="https://ikunops.github.io/ai-wool-daily/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Google AI 学生计划</title>
       <link>https://blog.google/innovation-and-ai/products/gemini-app/student-offer-google-ai</link>
       <guid isPermaLink="true">https://blog.google/innovation-and-ai/products/gemini-app/student-offer-google-ai</guid>
-      <pubDate>Mon, 21 Dec 2026 03:43:13 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 03:45:43 GMT</pubDate>
       <description>符合条件的在校学生可免费领取 12 个月 Google AI 计划：美国为 Google AI Pro，另有 140+ 个市场提供 Google AI Plus；需通过 SheerID 学籍验证。中国大陆、香港、澳门不在此轮名单内。 · 额度：12 个月</description>
       <category>学生认证</category>
     </item>
@@ -19,7 +19,7 @@
       <title>阿里云高校 AI 通行证：¥300 无门槛券</title>
       <link>https://opc.aliyun.com/summer-2026</link>
       <guid isPermaLink="true">https://opc.aliyun.com/summer-2026</guid>
-      <pubDate>Mon, 21 Dec 2026 03:42:13 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 03:44:43 GMT</pubDate>
       <description>通过学生认证的中国高校在校生可领一张 ¥300 无门槛 AI 权益券，有效期 1 年；可兑换千问、万相、DeepSeek 等模型额度及 15 款 Agent 工具箱。 · 额度：¥300</description>
       <category>学生认证</category>
     </item>
@@ -27,7 +27,7 @@
       <title>腾讯云 TokenHub：每模型 100 万 Token</title>
       <link>https://cloud.tencent.com/document/product/1823/130053</link>
       <guid isPermaLink="true">https://cloud.tencent.com/document/product/1823/130053</guid>
-      <pubDate>Mon, 21 Dec 2026 03:41:13 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 03:43:43 GMT</pubDate>
       <description>新用户每个语言模型与多模态理解模型可领 100 万 Tokens，领取后 1 年有效；本期活动至 2026-12-31，每个主账号每模型仅一次。 · 额度：100 万 × 每模型 · 截止：2026-12-31</description>
       <category>新用户</category>
     </item>
@@ -35,7 +35,7 @@
       <title>OpenAI Codex 学生福利：$100 额度</title>
       <link>https://developers.openai.com/community/students</link>
       <guid isPermaLink="true">https://developers.openai.com/community/students</guid>
-      <pubDate>Mon, 21 Dec 2026 03:40:13 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 03:42:43 GMT</pubDate>
       <description>美国和加拿大的认证大学生可领取 2,500 个 ChatGPT credits（价值 $100），用于 Codex，自发放起 12 个月内有效。 · 额度：$100</description>
       <category>学生认证</category>
     </item>
@@ -43,7 +43,7 @@
       <title>讯飞星辰 MaaS：10 亿 Tokens</title>
       <link>https://maas.xfyun.cn/overview</link>
       <guid isPermaLink="true">https://maas.xfyun.cn/overview</guid>
-      <pubDate>Mon, 21 Dec 2026 03:24:13 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 03:26:43 GMT</pubDate>
       <description>讯飞星辰 MaaS 新用户可领 Spark-X2.6 专属 10 亿 Tokens 体验额度；活动至 2026-12-31，额度开通后 31 天内有效。 · 额度：10 亿 · 截止：2026-12-31</description>
       <category>限时活动</category>
     </item>
@@ -51,7 +51,7 @@
       <title>GitHub Copilot Student：每月 200 AI Credits</title>
       <link>https://github.com/orgs/community/discussions/189268</link>
       <guid isPermaLink="true">https://github.com/orgs/community/discussions/189268</guid>
-      <pubDate>Mon, 21 Dec 2026 03:39:13 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 03:41:43 GMT</pubDate>
       <description>认证学生可免费用 Copilot Student 计划：无限代码补全 + 每月 200 个 AI Credits，聊天与 Agent 使用受限，模型走自动选择。 · 额度：200/月</description>
       <category>学生认证</category>
     </item>
@@ -59,7 +59,7 @@
       <title>GitHub Student Developer Pack</title>
       <link>https://education.github.com/pack</link>
       <guid isPermaLink="true">https://education.github.com/pack</guid>
-      <pubDate>Mon, 21 Dec 2026 03:38:13 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 03:40:43 GMT</pubDate>
       <description>认证学生可免费使用 GitHub Pro，并领取合作伙伴的云额度、域名、开发工具等权益；Copilot Student 也在其中。 · 额度：免费</description>
       <category>学生认证</category>
     </item>
@@ -67,7 +67,7 @@
       <title>阿里云百炼：每模型 100 万 Token</title>
       <link>https://help.aliyun.com/zh/model-studio/new-free-quota</link>
       <guid isPermaLink="true">https://help.aliyun.com/zh/model-studio/new-free-quota</guid>
-      <pubDate>Mon, 21 Dec 2026 03:29:13 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 03:31:43 GMT</pubDate>
       <description>首次开通百炼并完成实名认证，可获各模型新人免费额度，通常每模型 100 万 Tokens，有效期 90 天；仅华北 2（北京）地域有额度。 · 额度：100 万/模型</description>
       <category>新用户</category>
     </item>
@@ -75,7 +75,7 @@
       <title>Azure for Students：$100 云额度</title>
       <link>https://azure.microsoft.com/en-us/free/students</link>
       <guid isPermaLink="true">https://azure.microsoft.com/en-us/free/students</guid>
-      <pubDate>Mon, 21 Dec 2026 03:37:13 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 03:39:43 GMT</pubDate>
       <description>18 岁以上在校学生可免费获得 $100 Azure 额度，12 个月内使用，无需信用卡；还可使用部分免费 Azure 服务。 · 额度：$100</description>
       <category>学生认证</category>
     </item>
@@ -83,7 +83,7 @@
       <title>百度千帆：17 个模型各 100 万 Token</title>
       <link>https://cloud.baidu.com/doc/qianfan/s/Imi2rpirg</link>
       <guid isPermaLink="true">https://cloud.baidu.com/doc/qianfan/s/Imi2rpirg</guid>
-      <pubDate>Mon, 21 Dec 2026 03:28:13 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 03:30:43 GMT</pubDate>
       <description>首次开通千帆并同意协议，自动发放 17 个预置模型各 100 万 Tokens，有效期 3 个月；覆盖 ERNIE、DeepSeek、Kimi、Qwen 等。 · 额度：1700 万</description>
       <category>新用户</category>
     </item>
@@ -91,7 +91,7 @@
       <title>Google Cloud 免费试用：$300</title>
       <link>https://cloud.google.com/free/docs/free-cloud-features</link>
       <guid isPermaLink="true">https://cloud.google.com/free/docs/free-cloud-features</guid>
-      <pubDate>Mon, 21 Dec 2026 03:36:13 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 03:38:43 GMT</pubDate>
       <description>新客户可获 $300 欢迎额度，90 天内用于 Google Cloud 产品；同时可使用永久免费层。 · 额度：$300</description>
       <category>新用户</category>
     </item>
@@ -99,7 +99,7 @@
       <title>火山方舟：新用户免费推理额度</title>
       <link>https://ark.volcengine.com/region:cn-beijing/docs/free-inference-quota</link>
       <guid isPermaLink="true">https://ark.volcengine.com/region:cn-beijing/docs/free-inference-quota</guid>
-      <pubDate>Mon, 21 Dec 2026 03:27:13 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 03:29:43 GMT</pubDate>
       <description>注册火山引擎后，新用户可获得按模型计算的免费推理额度，仅抵扣按 Token 后付费的在线推理费用。 · 额度：按模型赠送</description>
       <category>新用户</category>
     </item>
@@ -107,7 +107,7 @@
       <title>Gemini API 免费层</title>
       <link>https://ai.google.dev/gemini-api/docs/rate-limits</link>
       <guid isPermaLink="true">https://ai.google.dev/gemini-api/docs/rate-limits</guid>
-      <pubDate>Mon, 21 Dec 2026 03:35:13 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 03:37:43 GMT</pubDate>
       <description>Google AI Studio 提供 Gemini API 免费层，按模型限制 RPM/RPD；适合原型、学习和低频调用，无需先绑定信用卡。 · 额度：免费层</description>
       <category>免费层</category>
     </item>
@@ -115,7 +115,7 @@
       <title>硅基流动：注册送 ¥14 + 免费模型</title>
       <link>https://docs.siliconflow.com/cn/faqs/billing-rules</link>
       <guid isPermaLink="true">https://docs.siliconflow.com/cn/faqs/billing-rules</guid>
-      <pubDate>Mon, 21 Dec 2026 03:26:13 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 03:28:43 GMT</pubDate>
       <description>新用户注册即得 ¥14 免费额度，另有多个模型长期免费；免费额度优先抵扣调用费用。 · 额度：¥14</description>
       <category>新用户</category>
     </item>
@@ -123,7 +123,7 @@
       <title>NVIDIA NIM：开发者免费 API</title>
       <link>https://docs.api.nvidia.com/nim/docs/product</link>
       <guid isPermaLink="true">https://docs.api.nvidia.com/nim/docs/product</guid>
-      <pubDate>Mon, 21 Dec 2026 03:34:13 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 03:36:43 GMT</pubDate>
       <description>加入 NVIDIA Developer Program 可免费访问 NIM API 端点做原型开发，也可下载 NIM 微服务在最多 16 块 GPU 上自托管实验。 · 额度：免费 API</description>
       <category>免费层</category>
     </item>
@@ -131,7 +131,7 @@
       <title>智谱 BigModel：新用户 2000 万 Tokens</title>
       <link>https://bigmodel.cn/</link>
       <guid isPermaLink="true">https://bigmodel.cn/</guid>
-      <pubDate>Mon, 21 Dec 2026 03:25:13 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 03:27:43 GMT</pubDate>
       <description>新用户注册可获约 2000 万 Tokens 体验包（分多个资源包发放），同时 GLM-4.7-Flash 等 Flash 系列模型长期免费。 · 额度：2000 万</description>
       <category>新用户</category>
     </item>
@@ -139,7 +139,7 @@
       <title>OpenRouter 免费模型池</title>
       <link>https://openrouter.ai/collections/free-models</link>
       <guid isPermaLink="true">https://openrouter.ai/collections/free-models</guid>
-      <pubDate>Mon, 21 Dec 2026 03:33:13 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 03:35:43 GMT</pubDate>
       <description>OpenRouter 提供一批 $0 输入/输出的免费模型，适合测试和轻量项目；免费模型通常有每分钟/每天请求限制。 · 额度：$0</description>
       <category>免费层</category>
     </item>
@@ -147,7 +147,7 @@
       <title>魔搭 ModelScope：每日 250 魔粒</title>
       <link>https://www.modelscope.cn/docs/magicube/intro.md</link>
       <guid isPermaLink="true">https://www.modelscope.cn/docs/magicube/intro.md</guid>
-      <pubDate>Mon, 21 Dec 2026 03:23:13 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 03:25:43 GMT</pubDate>
       <description>注册并登录每日得 200 魔粒，绑定阿里云账号再得 50 魔粒；可用于 API-Inference、AIGC 推理和训练，轻量模型约 0.5 魔粒/次。 · 额度：250 魔粒/天</description>
       <category>免费层</category>
     </item>
@@ -155,7 +155,7 @@
       <title>Groq 免费层：每天 1,000 次请求</title>
       <link>https://console.groq.com/docs/rate-limits</link>
       <guid isPermaLink="true">https://console.groq.com/docs/rate-limits</guid>
-      <pubDate>Mon, 21 Dec 2026 03:32:13 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 03:34:43 GMT</pubDate>
       <description>Groq Free 计划无需绑卡，聊天模型约 30 次/分钟、1,000 次/天、200K tokens/天；适合高频低延迟推理测试。 · 额度：1000 次/天</description>
       <category>免费层</category>
     </item>
@@ -163,7 +163,7 @@
       <title>Zed Pro 学生计划：免费 1 年</title>
       <link>https://zed.dev/education</link>
       <guid isPermaLink="true">https://zed.dev/education</guid>
-      <pubDate>Mon, 21 Dec 2026 03:20:13 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 03:22:43 GMT</pubDate>
       <description>全球认证大学生可免费用 Zed Pro 12 个月，每月含 $10 AI credits（仅 GPT Luna）和不限次编辑预测；需 GitHub 账号满 30 天和学校邮箱。 · 额度：$120</description>
       <category>学生认证</category>
     </item>
@@ -171,7 +171,7 @@
       <title>Cloudflare Workers AI：每天 10,000 Neurons</title>
       <link>https://developers.cloudflare.com/workers-ai/platform/pricing/</link>
       <guid isPermaLink="true">https://developers.cloudflare.com/workers-ai/platform/pricing/</guid>
-      <pubDate>Mon, 21 Dec 2026 03:31:13 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 03:33:43 GMT</pubDate>
       <description>Workers AI 免费计划每天提供 10,000 Neurons 推理额度，按模型计算消耗；支持 OpenAI 兼容调用，部分模型需要付费方式。 · 额度：10k Neurons/天</description>
       <category>免费层</category>
     </item>
@@ -179,7 +179,7 @@
       <title>复旦 CFFF：每周 1 亿 Token</title>
       <link>https://news.fudan.edu.cn/2026/1127/c45a151298/page.htm</link>
       <guid isPermaLink="true">https://news.fudan.edu.cn/2026/1127/c45a151298/page.htm</guid>
-      <pubDate>Mon, 21 Dec 2026 03:21:13 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 03:23:43 GMT</pubDate>
       <description>复旦大学国家人工智能产教融合创新平台为校内师生提供免费大模型 API，每人每周初始配额 1 亿 Tokens，支持 DeepSeek、GLM、Qwen 等模型。 · 额度：1 亿/周</description>
       <category>免费额度</category>
     </item>
@@ -187,7 +187,7 @@
       <title>Kiro for Students：每月 1,000 Credits</title>
       <link>https://kiro.dev/students</link>
       <guid isPermaLink="true">https://kiro.dev/students</guid>
-      <pubDate>Mon, 21 Dec 2026 03:19:13 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 03:21:43 GMT</pubDate>
       <description>符合条件的大学在校生可免费获得 Kiro 12 个月，每月 1,000 credits；需 18 岁以上、在 Kiro 合作院校名单内并通过 SheerID 验证。 · 额度：1000/月</description>
       <category>学生认证</category>
     </item>
@@ -195,7 +195,7 @@
       <title>小米 MiMo：邀请得 ¥10 体验金</title>
       <link>https://mimo.mi.com/docs/zh-CN/quick-start/faq/promotions</link>
       <guid isPermaLink="true">https://mimo.mi.com/docs/zh-CN/quick-start/faq/promotions</guid>
-      <pubDate>Mon, 21 Dec 2026 03:22:13 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 03:24:43 GMT</pubDate>
       <description>注册 3 天内的新用户绑定邀请码，双方各得 ¥10 体验金；体验金 40 天内有效，仅抵扣按量计费 API。 · 额度：¥10</description>
       <category>新用户</category>
     </item>
@@ -203,7 +203,7 @@
       <title>Cohere Trial Key：每月 1,000 次调用</title>
       <link>https://docs.cohere.com/docs/rate-limits</link>
       <guid isPermaLink="true">https://docs.cohere.com/docs/rate-limits</guid>
-      <pubDate>Mon, 21 Dec 2026 03:30:13 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 03:32:43 GMT</pubDate>
       <description>Cohere 提供免费 Trial API key，适合测试 Command 等模型；通常限制每月 1,000 次调用、20 次/分钟。 · 额度：1000 次/月</description>
       <category>免费层</category>
     </item>
@@ -211,7 +211,7 @@
       <title>JetBrains 学生包：免费 IDE + AI Free</title>
       <link>https://www.jetbrains.com/student/</link>
       <guid isPermaLink="true">https://www.jetbrains.com/student/</guid>
-      <pubDate>Mon, 21 Dec 2026 03:18:13 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 03:20:43 GMT</pubDate>
       <description>在校学生可免费使用 JetBrains 专业 IDE 一年（可续），并含 AI Free 每月 3 个 AI credits；不含 AI Pro。 · 额度：免费</description>
       <category>学生认证</category>
     </item>
@@ -272,6 +272,14 @@
       <category>模型发布</category>
     </item>
     <item>
+      <title>溪砾科技RTX-117完成中国Ⅰ期临床试验并取得积极初步结果，全国首款AI+RNA小分子创新药迈向临床 II 期</title>
+      <link>https://www.leiphone.com/category/industrynews/NgBKHSGLhWaj4us7.html</link>
+      <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/NgBKHSGLhWaj4us7.html</guid>
+      <pubDate>Mon, 21 Dec 2026 01:41:00 GMT</pubDate>
+      <description>2026年12月21日，溪砾科技（ReviR Therapeutics）宣布，公司自主研发的口服小分子1类创新药RTX-117已顺利完成中国Ⅰ期临床试验。这是国内首个进入临床阶段的“AI+RNA”小分子创新药，也是国内首款获批临床的CMT 1类创新药。初步研究结果显示，RTX-117在已评估剂量范围内表现出良好的安全性、耐受性及药代动力学特征。基于积极的I期临床数据，公司计划于2027年上半年启动RTX-117治疗腓骨肌萎缩症（CMT…</description>
+      <category>研究前沿</category>
+    </item>
+    <item>
       <title>AI 计算领域首例：Anthropic 贴息支持数据中心“房东”Terawulf 建设债券</title>
       <link>https://www.ithome.com/1/044/889.htm</link>
       <guid isPermaLink="true">https://www.ithome.com/1/044/889.htm</guid>
@@ -318,14 +326,6 @@
       <pubDate>Mon, 21 Dec 2026 01:03:10 GMT</pubDate>
       <description>&lt;p data-vmark=&quot;424e&quot;&gt;IT之家 12 月 21 日消息，鸿擎科技（北京蓝箭鸿擎科技有限公司）今日宣布，近日，由其自主研发的首颗“雄安造”卫星 ——&lt;strong&gt;“雄安一号”（鸿鹄 03 星）圆满完成“天基智算载荷 1.0”在轨测试&lt;/strong&gt;。&lt;/p&gt;&lt;p data-vmark=&quot;920c&quot; style=&quot;text-align: center;&quot;&gt;&lt;img src=&quot;https://img.ithome.c…</description>
       <category>行业动态</category>
-    </item>
-    <item>
-      <title>In India, astrology apps have overtaken dating apps, with a boost from AI</title>
-      <link>https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/</guid>
-      <pubDate>Mon, 21 Dec 2026 01:00:00 GMT</pubDate>
-      <description>Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.</description>
-      <category>工具更新</category>
     </item>
   </channel>
 </rss>
