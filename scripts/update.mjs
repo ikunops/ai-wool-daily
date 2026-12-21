@@ -962,6 +962,10 @@ async function main() {
     if (Array.isArray(result)) allRelays.push(...result);
   }
 
+  const todayMidnight = new Date(
+    `${formatShanghai(NOW.toISOString()).slice(0, 10)}T00:00:00+08:00`,
+  ).toISOString();
+
   // Curated offers
   const curated = curatedOffers.map((offer, index) => ({
     ...offer,
@@ -974,7 +978,9 @@ async function main() {
     featured: offer.featured || null,
     risk: offer.risk || "low",
     score: offer.score ?? 60,
-    publishedAt: new Date(NOW.getTime() - index * 60_000).toISOString(),
+    publishedAt: offer.verifiedAt
+      ? new Date(`${offer.verifiedAt}T00:00:00+08:00`).toISOString()
+      : todayMidnight,
     discoveredAt: NOW.toISOString(),
     curated: true,
   }));
@@ -989,7 +995,7 @@ async function main() {
     featured: null,
     risk: "high",
     score: item.score ?? 38,
-    publishedAt: new Date(NOW.getTime() - index * 60_000).toISOString(),
+    publishedAt: todayMidnight,
     discoveredAt: NOW.toISOString(),
     curated: true,
   }));
