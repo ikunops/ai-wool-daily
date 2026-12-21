@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+    body {
+      position: relative;
+      color: #11110f;
+      background:
+        radial-gradient(560px 360px at 92% 0%, rgba(217, 255, 67, .75), transparent 68%),
+        radial-gradient(520px 320px at 0% 100%, rgba(255, 90, 42, .18), transparent 65%),
+        #f3efe6;
+      font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+    }
+    body::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      opacity: .28;
+      background-image: radial-gradient(rgba(17,17,15,.3) .7px, transparent .7px);
+      background-size: 6px 6px;
+    }
+    .frame {
+      position: absolute;
+      inset: 32px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 34px 38px;
+      border: 1px solid #11110f;
+      background: rgba(243, 239, 230, .82);
+      box-shadow: 12px 12px 0 #ff5a2a;
+    }
+    .top { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { display: flex; align-items: center; gap: 14px; }
+    .mark {
+      display: grid; place-items: center; width: 62px; height: 62px;
+      color: #d9ff43; background: #11110f; font-family: "SimSun", serif;
+      font-size: 38px; font-weight: 800; transform: rotate(-3deg);
+    }
+    .brand strong { display: block; font-family: "SimSun", "Songti SC", serif; font-size: 34px; line-height: 1; }
+    .brand small { display: block; margin-top: 5px; color: #777064; font-family: Consolas, monospace; font-size: 11px; letter-spacing: .22em; }
+    .tag { padding: 8px 13px; color: #11110f; background: #d9ff43; border: 1px solid #11110f; border-radius: 999px; font-family: Consolas, monospace; font-size: 12px; letter-spacing: .08em; }
+    h1 { margin: 26px 0 0; font-family: "SimSun", "Songti SC", serif; font-size: 94px; line-height: 1.02; letter-spacing: -.06em; }
+    h1 em { display: inline-block; padding: 0 .08em; color: #ff5a2a; background: #d9ff43; font-style: normal; transform: rotate(-2deg); }
+    p { max-width: 720px; margin: 18px 0 0; color: #3e3b34; font-size: 22px; line-height: 1.7; }
+    .bottom { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; padding-top: 18px; border-top: 1px solid rgba(17,17,15,.28); }
+    .stats { display: flex; gap: 28px; font-family: Consolas, monospace; font-size: 12px; color: #777064; }
+    .stats strong { display: block; color: #11110f; font-family: "SimSun", serif; font-size: 32px; line-height: 1; }
+    .url { font-family: Consolas, monospace; font-size: 13px; letter-spacing: .04em; }
+    .url b { display: block; margin-bottom: 5px; color: #ff5a2a; font-weight: 500; }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <div class="top">
+      <div class="brand">
+        <span class="mark">羊</span>
+        <span><strong>AI 羊毛日报</strong><small>FREE TOKEN DAILY</small></span>
+      </div>
+      <span class="tag">每天 07:30 自动更新</span>
+    </div>
+    <div>
+      <h1>今天，AI 又能<br><em>白嫖</em>点什么？</h1>
+      <p>全球 + 国内的免费额度、学生认证、限时活动和社区中转站情报。官方来源优先，风险单独标注。</p>
+    </div>
+    <div class="bottom">
+      <div class="stats">
+        <span><strong>100+</strong>今日情报</span>
+        <span><strong>26</strong>人工核验</span>
+        <span><strong>12</strong>中转站线索</span>
+      </div>
+      <div class="url"><b>ikunops.github.io/ai-wool-daily</b>每天 07:30，把羊毛摆上早餐桌。</div>
+    </div>
+  </div>
+</body>
+</html>

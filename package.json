@@ -1,0 +1,23 @@
+{
+  "name": "ai-wool-daily",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AI 羊毛日报：每天自动汇总全球与国内的 AI 免费额度、学生福利和社区中转站情报。",
+  "scripts": {
+    "update": "node scripts/update.mjs",
+    "build": "node scripts/build-site.mjs",
+    "preview": "node scripts/serve.mjs",
+    "test": "node --test tests/content.test.mjs tests/site-data.test.mjs"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "fast-xml-parser": "^4.5.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1"
+  }
+}

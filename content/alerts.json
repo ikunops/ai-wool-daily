@@ -1,0 +1,56 @@
+[
+  {
+    "id": "cursor-student-ended",
+    "verdict": "已结束",
+    "title": "Cursor 学生免费年卡：已经结束",
+    "summary": "Cursor 已更名为 Grok Build，官方学生页目前只写“Anyone can get started for free”，不再提供此前的学生免费 Pro 年卡。看到“Cursor 学生免费一年”的旧帖，别照着操作。",
+    "source": "Cursor / Grok Build",
+    "url": "https://cursor.com/students",
+    "date": "2026-12-21"
+  },
+  {
+    "id": "chatgpt-plus-students-ended",
+    "verdict": "已结束",
+    "title": "ChatGPT Plus 学生免费活动：已结束",
+    "summary": "OpenAI 面向美国部分高校的 ChatGPT Plus 免费活动已于 2026-10-31 结束，目前没有看到同规格的替代活动。Codex for Students 的 $100 credits 是另一项福利。",
+    "source": "OpenAI",
+    "url": "https://developers.openai.com/community/students",
+    "date": "2026-12-21"
+  },
+  {
+    "id": "mistral-no-api-free",
+    "verdict": "不免费",
+    "title": "Mistral 免费模式：不再含 API 用量",
+    "summary": "Mistral 的 Free 模式仍提供 Vibe 和 Studio 的月度体验额度，但官方文档明确写了 “no API usage”。把 Mistral 当成免费 API 的旧教程已经过时。",
+    "source": "Mistral Docs",
+    "url": "https://docs.mistral.ai/admin/billing-usage/usage-limits",
+    "date": "2026-12-21"
+  },
+  {
+    "id": "huggingface-free-no-credits",
+    "verdict": "不免费",
+    "title": "Hugging Face 免费用户：没有月度 Inference credits",
+    "summary": "Hugging Face 的 Inference Providers 月度 credits 只给 PRO/Team/Enterprise；免费用户需要自行购买 credits 或升级 PRO。",
+    "source": "Hugging Face Docs",
+    "url": "https://huggingface.co/docs/inference-providers/pricing",
+    "date": "2026-12-21"
+  },
+  {
+    "id": "xai-no-free-api",
+    "verdict": "不免费",
+    "title": "xAI：没有免费 Grok API 额度",
+    "summary": "xAI API 目前需要预付费 credits；此前的 $150/月数据共享额度已经结束，$25/月公测额度也早已取消。不要相信“注册就送 $150”的截图。",
+    "source": "xAI / 社区核验",
+    "url": "https://docs.x.ai/docs/overview",
+    "date": "2026-12-21"
+  },
+  {
+    "id": "aliyun-70m-misleading",
+    "verdict": "注意口径",
+    "title": "阿里云百炼“7000 万 Token”：是合计，不是单池",
+    "summary": "这是 70+ 个模型各自约 100 万 Token 的合计值。每个模型额度独立、不能跨模型使用，且只有华北 2（北京）地域有额度，有效期 90 天。",
+    "source": "阿里云百炼文档",
+    "url": "https://help.aliyun.com/zh/model-studio/new-free-quota",
+    "date": "2026-12-21"
+  }
+]

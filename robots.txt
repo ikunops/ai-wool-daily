@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ikunops.github.io/ai-wool-daily/sitemap.xml

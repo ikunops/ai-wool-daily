@@ -1,0 +1,83 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import fs from "node:fs/promises";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const DATA_DIR = path.join(ROOT, "data");
+
+async function readSite() {
+  return JSON.parse(await fs.readFile(path.join(DATA_DIR, "site.json"), "utf8"));
+}
+
+test("generated site data is internally consistent", async () => {
+  const site = await readSite();
+  assert.ok(site.meta?.stats, "meta.stats missing");
+  assert.ok(site.meta.updatedAt, "meta.updatedAt missing");
+  assert.ok(site.meta.nextUpdateAt, "meta.nextUpdateAt missing");
+  assert.equal(site.items.length, site.offers.length + site.news.length + site.community.length);
+  assert.equal(site.meta.stats.total, site.items.length);
+  assert.equal(site.meta.stats.offers, site.offers.length);
+  assert.equal(site.meta.stats.news, site.news.length);
+  assert.equal(site.meta.stats.community, site.community.length);
+  assert.ok(site.featured.length >= 3, "expected at least 3 featured items");
+  assert.ok(site.featured.every((item) => item.curated && item.featured));
+  assert.ok(site.relays.length >= 5, "expected relay leads");
+  assert.ok(site.sources.some((source) => source.id === "openai"));
+  assert.ok(site.sources.some((source) => source.id === "v2ex"));
+});
+
+test("items have stable ids, safe URLs, and required display fields", async () => {
+  const site = await readSite();
+  const ids = new Set();
+  const titles = new Map();
+  for (const item of site.items) {
+    assert.ok(item.id, "item id missing");
+    assert.ok(!ids.has(item.id), `duplicate item id: ${item.id}`);
+    ids.add(item.id);
+    for (const field of ["title", "summary", "url", "type", "category", "region", "source", "sourceType"]) {
+      assert.ok(item[field], `${item.id} missing ${field}`);
+    }
+    assert.match(item.url, /^https?:\/\//, `${item.id} has non-http url`);
+    assert.ok(!/javascript:/i.test(item.url), `${item.id} has javascript url`);
+    const titleKey = item.title.toLowerCase().replace(/\s+/g, " ").trim();
+    assert.ok(!titles.has(titleKey), `duplicate title: ${item.title}`);
+    titles.set(titleKey, item.id);
+  }
+});
+
+test("every offer has an official or clearly-labelled source", async () => {
+  const site = await readSite();
+  for (const offer of site.offers) {
+    assert.ok(["official", "media", "community"].includes(offer.sourceType));
+    if (offer.curated) {
+      assert.equal(offer.sourceType, "official");
+      assert.equal(offer.verified, true);
+      assert.ok(offer.steps.length > 0);
+    } else {
+      assert.equal(offer.verified, false);
+      assert.equal(offer.valueNote, "自动发现 · 待核实");
+    }
+  }
+});
+
+test("relay leads never expose referral query parameters as their source", async () => {
+  const site = await readSite();
+  for (const relay of site.relays) {
+    assert.equal(relay.risk, "high");
+    assert.match(relay.sourceUrl, /^https:\/\/github\.com\//);
+    assert.ok(!/[?&](aff|ref|invite|inviteCode)=/i.test(relay.sourceUrl));
+    assert.ok(relay.name && relay.claim);
+  }
+});
+
+test("site.js and RSS output exist and are shaped correctly", async () => {
+  const js = await fs.readFile(path.join(DATA_DIR, "site.js"), "utf8");
+  const feed = await fs.readFile(path.join(DATA_DIR, "feed.xml"), "utf8");
+  assert.match(js, /^window\.__SITE_DATA__ = \{/);
+  assert.match(feed, /<rss version="2\.0"/);
+  assert.match(feed, /<channel>/);
+  assert.match(feed, /<title>AI 羊毛日报<\/title>/);
+  assert.match(feed, /<item>/);
+});
