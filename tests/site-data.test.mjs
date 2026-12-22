@@ -81,3 +81,34 @@ test("site.js and RSS output exist and are shaped correctly", async () => {
   assert.match(feed, /<title>AI 羊毛日报<\/title>/);
   assert.match(feed, /<item>/);
 });
+
+test("AI consumption dashboard data is present, sourced, and internally consistent", async () => {
+  const raw = await fs.readFile(path.join(DATA_DIR, "consumption.js"), "utf8");
+  assert.match(raw, /^\/\*[\s\S]*?\*\/\s*window\.__AI_CONSUMPTION__ = \{/);
+  const scope = {};
+  new Function("window", raw)(scope);
+  const market = scope.__AI_CONSUMPTION__;
+  assert.ok(market, "consumption data missing");
+  assert.ok(market.updatedAt, "updatedAt missing");
+  assert.ok(market.note, "scope note missing");
+  assert.ok(market.kpis.length >= 3, "expected at least 3 KPIs");
+  assert.ok(market.signals.length >= 3, "expected at least 3 signals");
+  assert.ok(market.forecasts.length >= 3, "expected at least 3 forecasts");
+  assert.ok(market.matrix.length >= 3, "expected at least 3 matrix rows");
+  assert.ok(market.sources.length >= 3, "expected at least 3 sources");
+  const sourced = [
+    ...market.kpis,
+    ...market.signals,
+    ...market.forecasts,
+    ...market.matrix,
+    ...market.sources,
+    market.spend,
+    market.agentShare,
+    market.priceNote,
+  ];
+  for (const entry of sourced) {
+    assert.match(entry.url, /^https?:\/\//, `bad or missing source URL: ${entry.url}`);
+  }
+  const spendShares = market.spend.items.reduce((sum, item) => sum + item.share, 0);
+  assert.equal(spendShares, 100, "spend shares should add up to 100%");
+});

@@ -7,16 +7,16 @@
   <meta name="robots" content="noindex">
   <link rel="icon" type="image/svg+xml" href="./favicon.svg">
   <style>
-    :root { --paper:#f3efe6; --ink:#11110f; --lime:#d9ff43; --orange:#ff5a2a; --serif:"Songti SC","SimSun",Georgia,serif; --mono:Consolas,monospace; }
+    :root { --bg:#eef3f6; --ink:#0c1a28; --ink-2:#2b3f52; --teal:#0b7a75; --mint:#7fe3d4; --amber:#f0a33c; --serif:"Noto Serif SC","Songti SC","SimSun",Georgia,serif; --mono:Consolas,monospace; }
     * { box-sizing:border-box; }
-    body { margin:0; min-height:100vh; display:grid; place-items:center; padding:24px; color:var(--ink); background:radial-gradient(700px 400px at 90% 0%,rgba(217,255,67,.35),transparent 60%),var(--paper); font-family:system-ui,"Microsoft YaHei",sans-serif; }
-    main { max-width:640px; padding:34px; border:1px solid var(--ink); background:rgba(243,239,230,.85); box-shadow:10px 10px 0 var(--orange); }
-    .mark { display:inline-grid; width:46px; height:46px; place-items:center; color:var(--lime); background:var(--ink); font-family:var(--serif); font-size:26px; font-weight:800; transform:rotate(-3deg); }
-    .kicker { margin:20px 0 8px; color:var(--orange); font-family:var(--mono); font-size:10px; letter-spacing:.18em; }
+    body { margin:0; min-height:100vh; display:grid; place-items:center; padding:24px; color:var(--ink); background:radial-gradient(700px 400px at 90% 0%,rgba(127,227,212,.38),transparent 60%),radial-gradient(600px 360px at 0% 100%,rgba(240,163,60,.16),transparent 60%),var(--bg); font-family:system-ui,"Microsoft YaHei",sans-serif; }
+    main { width:min(640px,100%); padding:36px; border:1px solid var(--ink); border-radius:18px; background:rgba(255,255,255,.86); box-shadow:12px 12px 0 var(--amber); }
+    .mark { display:inline-grid; width:48px; height:48px; place-items:center; color:var(--mint); background:var(--ink); border-radius:10px; font-family:var(--serif); font-size:26px; font-weight:800; }
+    .kicker { margin:22px 0 8px; color:var(--teal); font-family:var(--mono); font-size:10px; letter-spacing:.18em; }
     h1 { margin:0 0 12px; font-family:var(--serif); font-size:clamp(42px,8vw,72px); line-height:1; letter-spacing:-.04em; }
-    p { margin:0 0 24px; color:#3e3b34; font-size:13px; line-height:1.8; }
-    a { display:inline-flex; padding:11px 18px; color:var(--paper); background:var(--ink); border:1px solid var(--ink); border-radius:999px; text-decoration:none; font-size:12px; }
-    a:hover { color:var(--ink); background:var(--lime); }
+    p { margin:0 0 26px; color:var(--ink-2); font-size:13px; line-height:1.85; }
+    a { display:inline-flex; padding:12px 20px; color:#fff; background:var(--ink); border:1px solid var(--ink); border-radius:999px; text-decoration:none; font-size:12px; }
+    a:hover { background:var(--teal); border-color:var(--teal); }
   </style>
 </head>
 <body>

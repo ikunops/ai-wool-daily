@@ -1,11 +1,11 @@
 {
   "name": "AI 羊毛日报",
   "short_name": "AI 羊毛",
-  "description": "每天自动汇总全球与国内的 AI 免费额度、学生福利和社区中转站情报。",
+  "description": "每天自动汇总全球与国内的 AI 免费额度、学生福利和社区中转站情报，并附 AI 消费风向看板。",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#f3efe6",
-  "theme_color": "#11110f",
+  "background_color": "#eef3f6",
+  "theme_color": "#0c1a28",
   "lang": "zh-CN",
   "icons": [
     {

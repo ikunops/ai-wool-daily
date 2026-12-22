@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>AI 羊毛日报 — 每天自动汇总全球 AI 免费额度与学生福利</title>
-  <meta name="description" content="每日自动汇总全球与国内的 AI 免费额度、学生认证福利、新用户赠送、限时活动和第三方中转站情报。官方来源优先，社区线索单独标注风险。">
-  <meta name="theme-color" content="#11110f">
+  <meta name="description" content="每日自动汇总全球与国内的 AI 免费额度、学生认证福利、新用户赠送、限时活动和第三方中转站情报；并附 AI 消费风向看板，看 Token 消耗增速最快的领域与未来增势。官方来源优先，社区线索单独标注风险。">
+  <meta name="theme-color" content="#0c1a28">
   <meta name="color-scheme" content="light">
   <link rel="canonical" href="https://ikunops.github.io/ai-wool-daily/">
   <meta property="og:type" content="website">
@@ -23,6 +23,7 @@
   <link rel="alternate" type="application/rss+xml" title="AI 羊毛日报 RSS" href="./feed.xml">
   <link rel="stylesheet" href="./assets/styles.css">
   <script src="./data/site.js" defer></script>
+  <script src="./data/consumption.js" defer></script>
   <script src="./assets/app.js" defer></script>
 </head>
 <body>
@@ -78,6 +79,7 @@
       </a>
       <nav class="main-nav" aria-label="主导航">
         <a href="#featured">今日精选</a>
+        <a href="#market">消费风向</a>
         <a href="#feed">全部情报</a>
         <a href="#feed" data-filter="student">学生专区</a>
         <a href="#relays">中转站</a>
@@ -110,7 +112,7 @@
           <span class="live-dot" aria-hidden="true"></span>
           MORNING EDITION · <span id="heroDate">每日更新</span>
         </div>
-        <h1>今天，AI 又能<br><em>白嫖</em>点什么？</h1>
+        <h1>今天，<br class="br-mobile">AI 又能<br><em>白嫖</em>点什么？</h1>
         <p class="hero-lead">每天 07:30，自动汇总全球 + 国内的免费额度、学生认证、限时活动和社区中转站情报。官方来源优先，风险单独标注。</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="#featured">
@@ -159,6 +161,24 @@
         <p>人工核过官方页面的高价值福利。先看这些，再往下翻。</p>
       </div>
       <div class="featured-grid" id="featuredGrid"></div>
+    </section>
+
+    <section class="market-section" id="market">
+      <div class="market-inner">
+        <div class="market-head">
+          <div>
+            <span class="section-kicker section-kicker--light">TOKEN ECONOMY</span>
+            <h2>AI 消费风向</h2>
+          </div>
+          <div class="market-head-side">
+            <p>Token 烧向哪里：当前增速最快的领域，和未来 2-3 年增势最明显的方向。</p>
+            <span class="market-updated" id="marketUpdated">数据截至 --</span>
+          </div>
+        </div>
+        <div id="marketBoard">
+          <p class="market-loading">正在读取 AI 消费风向…</p>
+        </div>
+      </div>
     </section>
 
     <section class="section feed-section" id="feed">
@@ -308,7 +328,7 @@
         <div class="how-copy">
           <span class="section-kicker">HOW IT WORKS</span>
           <h2>每天 07:30，<br>自动更新。</h2>
-          <p>这是一套跑在 GitHub Actions 上的静态站点流水线：抓取公开源、按关键词筛选、去重，再生成页面数据和 RSS。没有后台服务器，也没有付费 API 依赖。</p>
+          <p>这是一套跑在 GitHub Actions 上的静态站点流水线：抓取公开源、按关键词筛选、去重，再生成页面数据和 RSS。没有后台服务器，也没有付费 API 依赖。上面的“AI 消费风向”是人工维护的第三方研究摘要，不参与每日抓取。</p>
           <div class="source-panel">
             <h3>今日数据源</h3>
             <div class="source-grid" id="sourceGrid"></div>
@@ -352,6 +372,7 @@
       </div>
       <div class="footer-links">
         <a href="#featured">今日精选</a>
+        <a href="#market">消费风向</a>
         <a href="#feed">全部情报</a>
         <a href="#relays">中转站</a>
         <a href="#alerts">避坑</a>
@@ -368,7 +389,7 @@
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <noscript>
-    <div style="padding:24px;border-top:1px solid #111;background:#f3efe6">
+    <div style="padding:24px;border-top:1px solid #0c1a28;background:#eef3f6;color:#0c1a28">
       <strong>需要启用 JavaScript。</strong>
       <p>本站的筛选、搜索和收藏需要 JavaScript。你也可以直接阅读 <a href="./feed.xml">RSS</a> 或查看 <a href="./data/site.json">原始数据</a>。</p>
     </div>

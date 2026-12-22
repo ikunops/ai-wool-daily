@@ -41,6 +41,7 @@
   };
 
   let DATA = null;
+  let MARKET = null;
   let revealObserver = null;
   let toastTimer = null;
   let searchTimer = null;
@@ -247,6 +248,10 @@
         return `⏳ ${escapeHtml(item.title)}${info ? ` · ${info.label}` : ""}`;
       }),
     ];
+    if (MARKET?.kpis?.[0]) {
+      const kpi = MARKET.kpis[0];
+      parts.push(`AI 消费 · ${kpi.label} ${kpi.value}${kpi.unit}（${kpi.delta}）`);
+    }
     const group = parts
       .map((text) => `<span><i class="ticker-dot"></i>${text}</span>`)
       .join("");
@@ -378,6 +383,177 @@
           </a>`;
       })
       .join("");
+  }
+
+  function renderMarket() {
+    const board = $("#marketBoard");
+    if (!board) return;
+    const market = MARKET;
+    if (!market) {
+      board.innerHTML = `<p class="market-loading">AI 消费风向数据暂未加载。</p>`;
+      return;
+    }
+    const updated = $("#marketUpdated");
+    if (updated) updated.textContent = `数据截至 ${market.updatedAt || "--"}`;
+
+    const kpis = (market.kpis || [])
+      .map(
+        (kpi) => `
+          <div class="market-kpi">
+            <span class="mk-label">${escapeHtml(kpi.label)}</span>
+            <div class="mk-value">${escapeHtml(kpi.value)}<span class="mk-unit">${escapeHtml(kpi.unit)}</span></div>
+            <span class="mk-delta">${escapeHtml(kpi.delta)}</span>
+            <div class="mk-source"><a href="${safeUrl(kpi.url)}" target="_blank" rel="noopener noreferrer nofollow">${escapeHtml(kpi.source)}</a> · ${escapeHtml(kpi.date)}</div>
+          </div>`,
+      )
+      .join("");
+
+    const spend = market.spend || {};
+    const spendRows = (spend.items || [])
+      .map((item) => {
+        const share = Math.max(0, Math.min(100, Number(item.share) || 0));
+        return `
+          <div class="spend-row">
+            <div class="spend-top">
+              <span class="spend-name">${escapeHtml(item.name)}</span>
+              <span class="spend-val">$${Number(item.value || 0).toFixed(1)}B · ${share}%</span>
+            </div>
+            <div class="spend-track"><i class="spend-fill" style="width:${share}%"></i></div>
+            <span class="spend-note">${escapeHtml(item.note)}</span>
+          </div>`;
+      })
+      .join("");
+
+    const agent = market.agentShare || {};
+    const agentShare = agent.label
+      ? `
+        <div class="agent-share">
+          <span class="agent-share-label">${escapeHtml(agent.label)}</span>
+          <div class="agent-bar">
+            <span>${escapeHtml(agent.fromLabel)}</span>
+            <div class="agent-track"><i style="width:${Math.max(0, Math.min(100, Number(agent.from) || 0))}%"></i></div>
+            <b>${escapeHtml(agent.from)}%</b>
+          </div>
+          <div class="agent-bar agent-bar--to">
+            <span>${escapeHtml(agent.toLabel)}</span>
+            <div class="agent-track"><i style="width:${Math.max(0, Math.min(100, Number(agent.to) || 0))}%"></i></div>
+            <b>${escapeHtml(agent.to)}%</b>
+          </div>
+          <span class="agent-share-source"><a href="${safeUrl(agent.url)}" target="_blank" rel="noopener noreferrer nofollow">${escapeHtml(agent.source)}</a> · ${escapeHtml(agent.date)}</span>
+        </div>`
+      : "";
+
+    const signals = (market.signals || [])
+      .map(
+        (signal, index) => `
+          <div class="signal-item">
+            <span class="signal-rank">${String(index + 1).padStart(2, "0")}</span>
+            <div class="signal-body">
+              <div class="signal-top">
+                <h4>${escapeHtml(signal.title)}</h4>
+                <span class="signal-tag">${escapeHtml(signal.tag)}</span>
+              </div>
+              <p>${escapeHtml(signal.text)}</p>
+              <span class="signal-meta">来源：<a href="${safeUrl(signal.url)}" target="_blank" rel="noopener noreferrer nofollow">${escapeHtml(signal.source)}</a> · ${escapeHtml(signal.date)}</span>
+            </div>
+          </div>`,
+      )
+      .join("");
+
+    const forecasts = (market.forecasts || [])
+      .map(
+        (item) => `
+          <div class="forecast-card">
+            <span class="forecast-tag">${escapeHtml(item.tag)}</span>
+            <div class="forecast-value">${escapeHtml(item.value)}</div>
+            <div class="forecast-label">${escapeHtml(item.label)}</div>
+            <p class="forecast-detail">${escapeHtml(item.detail)}</p>
+            <span class="forecast-source"><a href="${safeUrl(item.url)}" target="_blank" rel="noopener noreferrer nofollow">${escapeHtml(item.source)}</a> · ${escapeHtml(item.date)}</span>
+          </div>`,
+      )
+      .join("");
+
+    const matrix = (market.matrix || [])
+      .map(
+        (row) => `
+          <tr>
+            <td data-label="领域">${escapeHtml(row.domain)}</td>
+            <td data-label="当前消费信号">${escapeHtml(row.now)}</td>
+            <td data-label="未来 2-3 年"><span class="matrix-kind">${escapeHtml(row.futureKind)}</span>${escapeHtml(row.future)}</td>
+            <td data-label="依据"><a href="${safeUrl(row.url)}" target="_blank" rel="noopener noreferrer nofollow">${escapeHtml(row.source)}</a></td>
+          </tr>`,
+      )
+      .join("");
+
+    const sources = (market.sources || [])
+      .map(
+        (source) => `
+          <span><a href="${safeUrl(source.url)}" target="_blank" rel="noopener noreferrer nofollow">${escapeHtml(source.name)}</a><span>${escapeHtml(source.date)}</span></span>`,
+      )
+      .join("");
+
+    const price = market.priceNote || {};
+    const priceNote = price.text
+      ? `<div class="market-price-note"><strong>价格</strong><span>${escapeHtml(price.text)} <a href="${safeUrl(price.url)}" target="_blank" rel="noopener noreferrer nofollow">${escapeHtml(price.source)} · ${escapeHtml(price.date)}</a></span></div>`
+      : "";
+
+    board.innerHTML = `
+      <div class="market-kpis">${kpis}</div>
+      <div class="market-grid">
+        <div class="market-panel">
+          <div class="mp-head">
+            <div>
+              <span class="mp-kicker">SPEND</span>
+              <h3>${escapeHtml(spend.title)}</h3>
+            </div>
+            <span class="mp-total">${escapeHtml(spend.total)}</span>
+          </div>
+          <p class="mp-sub">${escapeHtml(spend.subtitle)}</p>
+          <div class="spend-bars">${spendRows}</div>
+          ${spend.takeaway ? `<p class="mp-takeaway">${escapeHtml(spend.takeaway)}</p>` : ""}
+          ${agentShare}
+          <p class="mp-sub mp-foot">来源：<a href="${safeUrl(spend.url)}" target="_blank" rel="noopener noreferrer nofollow">${escapeHtml(spend.source)}</a> · ${escapeHtml(spend.date)}</p>
+        </div>
+        <div class="market-panel">
+          <div class="mp-head">
+            <div>
+              <span class="mp-kicker">SIGNAL</span>
+              <h3>当前增速信号</h3>
+            </div>
+          </div>
+          <div class="signal-list">${signals}</div>
+        </div>
+      </div>
+      <div class="market-forecast-head">
+        <div>
+          <span class="mp-kicker">NEXT 2–3 YEARS</span>
+          <h3>未来增势：机构怎么押注</h3>
+        </div>
+        <p>预测口径不同，仅用于看方向，不构成投资建议。</p>
+      </div>
+      <div class="market-forecasts">${forecasts}</div>
+      <div class="market-panel market-matrix">
+        <div class="mp-head">
+          <div>
+            <span class="mp-kicker">MATRIX</span>
+            <h3>领域矩阵：当前 vs 未来</h3>
+          </div>
+        </div>
+        <div class="matrix-scroll">
+          <table class="matrix-table">
+            <thead>
+              <tr><th>领域</th><th>当前消费信号</th><th>未来 2-3 年</th><th>依据</th></tr>
+            </thead>
+            <tbody>${matrix}</tbody>
+          </table>
+        </div>
+      </div>
+      ${priceNote}
+      <div class="market-sources">
+        <span class="mp-kicker">SOURCES</span>
+        <div class="market-source-list">${sources}</div>
+        <p class="market-note">${escapeHtml(market.note)}</p>
+      </div>`;
   }
 
   function renderChips() {
@@ -757,6 +933,7 @@
     renderHero();
     renderDeadlines();
     renderFeatured();
+    renderMarket();
     renderChips();
     renderFeed();
     renderSidebar();
@@ -777,6 +954,7 @@
   async function init() {
     try {
       DATA = await loadData();
+      MARKET = window.__AI_CONSUMPTION__ || null;
       if (!DATA || !Array.isArray(DATA.items)) throw new Error("site data is empty");
       bindEvents();
       renderAll();
