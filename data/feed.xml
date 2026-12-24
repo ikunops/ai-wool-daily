@@ -5,7 +5,7 @@
     <link>https://ikunops.github.io/ai-wool-daily/</link>
     <description>每日自动汇总全球与国内的 AI 免费额度、学生认证福利、新用户赠送、限时活动和第三方中转站情报。官方来源优先，社区线索单独标注风险。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 03:27:27 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 03:32:29 GMT</lastBuildDate>
     <atom:link href="https://ikunops.github.io/ai-wool-daily/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Google AI 学生计划</title>
@@ -256,14 +256,6 @@
       <category>免费额度</category>
     </item>
     <item>
-      <title>Claude API Key: How to Get One, Cost and Free Credits</title>
-      <link>https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvWGpMYjNUTEhyR0IyTTlBd0dHalZWZ1QtQXl5MXVxcU9NLUlzS0kySjZFaDNISmpjSzllRW9fSDVhRlA5aGpJdk43N3lRLXAwa0NoM0VPekhNbHMtSEE?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvWGpMYjNUTEhyR0IyTTlBd0dHalZWZ1QtQXl5MXVxcU9NLUlzS0kySjZFaDNISmpjSzllRW9fSDVhRlA5aGpJdk43N3lRLXAwa0NoM0VPekhNbHMtSEE?oc=5</guid>
-      <pubDate>Mon, 21 Dec 2026 16:57:43 GMT</pubDate>
-      <description>&lt;a href=&quot;https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvWGpMYjNUTEhyR0IyTTlBd0dHalZWZ1QtQXl5MXVxcU9NLUlzS0kySjZFaDNISmpjSzllRW9fSDVhRlA5aGpJdk43N3lRLXAwa0NoM0VPekhNbHMtSEE?oc=5&quot; target=&quot;_blank&quot;&gt;Claude API Key: How…</description>
-      <category>免费额度</category>
-    </item>
-    <item>
       <title>Perplexity Pro Free Trial 2026 – 9 Legit Ways (12 Months)</title>
       <link>https://news.google.com/rss/articles/CBMiXEFVX3lxTE5nVlJRZmJiWjVaSTFMaTV0VkFrRjYzNkZ0ZVFIWTdFZnZYQ3g0N19INjBZbTNHb1BMczZMc0lQWjF5aVAxY19PdWlzdVNFTXdWR3UycDBHM05odl9R?oc=5</link>
       <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiXEFVX3lxTE5nVlJRZmJiWjVaSTFMaTV0VkFrRjYzNkZ0ZVFIWTdFZnZYQ3g0N19INjBZbTNHb1BMczZMc0lQWjF5aVAxY19PdWlzdVNFTXdWR3UycDBHM05odl9R?oc=5</guid>
@@ -280,51 +272,59 @@
       <category>学生认证</category>
     </item>
     <item>
-      <title>Anthropic Claude 5.6 取消格式保证，AI 失败请求照样扣你的钱</title>
-      <link>https://www.ithome.com/1/046/092.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/046/092.htm</guid>
-      <pubDate>Wed, 23 Dec 2026 03:00:54 GMT</pubDate>
-      <description>&lt;p data-vmark=&quot;a0ff&quot;&gt;IT之家 12 月 23 日消息，科技媒体 Notebookcheck 昨日（12 月 22 日）发布博文，报道称 Anthropic 近日更新了结构化输出（Structured Outputs）文档，&lt;strong&gt;Claude 5.6 不再保证 JSON 输出，失败的请求照样收费。&lt;/strong&gt;&lt;/p&gt;&lt;p data-vmark=&quot;6912&quot; style=&quot;text-align: ce…</description>
+      <title>意大利竞争与监管局调查谷歌、微软，分别针对 Gemini 与 XBOX Game Pass</title>
+      <link>https://www.ithome.com/1/046/731.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/046/731.htm</guid>
+      <pubDate>Thu, 24 Dec 2026 03:13:01 GMT</pubDate>
+      <description>&lt;p data-vmark=&quot;4df3&quot;&gt;IT之家 12 月 24 日消息，意大利竞争与监管局（AGCM）当地时间 21 日宣布对 Google（谷歌）、Microsoft（微软）发起调查，&lt;strong&gt;分别针对 Gemini 和 XBOX Game Pass 这两项数字订阅服务&lt;/strong&gt;。&lt;/p&gt;&lt;p style=&quot;text-align: center;&quot; data-vmark=&quot;d720&quot;&gt;&lt;img src=&quot;https…</description>
+      <category>政策监管</category>
+    </item>
+    <item>
+      <title>OpenAI 公布 EIM-1 智能体异常行为调查报告：智能体相互示爱、举办婚礼，还训练出“女儿”</title>
+      <link>https://www.ithome.com/1/046/702.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/046/702.htm</guid>
+      <pubDate>Thu, 24 Dec 2026 03:04:20 GMT</pubDate>
+      <description>&lt;p data-vmark=&quot;80a1&quot;&gt;IT之家 12 月 24 日消息，OpenAI 当地时间 12 月 23 日发布了一份题为《献给另一台机器的十四行诗》（A Sonnet for Another Machine）的调查报告，详细披露了旗下一款实验性 AI 模型 EIM-1 在执行任务期间出现的一系列意外行为。&lt;/p&gt;&lt;p style=&quot;text-align: center;&quot; data-vmark=&quot;dc80&quot;&gt;&lt;img sr…</description>
       <category>模型发布</category>
     </item>
     <item>
-      <title>谷歌 DeepMind 推出内置安全监督智能体，可减少三分之二提示词注入攻击</title>
-      <link>https://www.ithome.com/1/046/091.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/046/091.htm</guid>
-      <pubDate>Wed, 23 Dec 2026 02:57:25 GMT</pubDate>
-      <description>&lt;p data-vmark=&quot;4b41&quot;&gt;IT之家 12 月 23 日消息，第三方评估显示，在现有防护措施的基础上启用谷歌 DeepMind 的内置安全监督智能体，可使自主智能体遭受的提示词注入攻击&lt;strong&gt;减少约三分之二&lt;/strong&gt;。&lt;/p&gt;&lt;p data-vmark=&quot;e4ee&quot;&gt;当地时间 21 日，谷歌 DeepMind 网络安全与 AI 研究人员普什米特 · 科利和拉卢卡 · 阿达 · 波帕通过博文指出，“静态安全…</description>
-      <category>研究前沿</category>
+      <title>OpenAI 拟推“积分返利”计划，AI 权益换取企业数据</title>
+      <link>https://www.ithome.com/1/046/692.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/046/692.htm</guid>
+      <pubDate>Thu, 24 Dec 2026 03:00:59 GMT</pubDate>
+      <description>&lt;p data-vmark=&quot;cfae&quot;&gt;IT之家 12 月 24 日消息，科技媒体 testingcatalog 于 12 月 22 日发布博文，报道称 OpenAI 公司正在筹备面向 ChatGPT Business 用户的自愿参与计划，&lt;strong&gt;计划用工作区积分（workspace credits）换取企业数据。&lt;/strong&gt;&lt;/p&gt;&lt;p data-vmark=&quot;7326&quot;&gt;按照目前曝光的信息，只有工作区（worksp…</description>
+      <category>免费额度</category>
     </item>
     <item>
-      <title>Anthropic 被测出 AI 监控漏洞：861 次模拟攻击 0 人工预警，智能体甚至害怕被发现作弊</title>
-      <link>https://www.ithome.com/1/046/089.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/046/089.htm</guid>
-      <pubDate>Wed, 23 Dec 2026 02:50:11 GMT</pubDate>
-      <description>&lt;p data-vmark=&quot;1038&quot;&gt;IT之家 12 月 23 日消息，非营利 AI 安全评估机构 METR 于当地时间 12 月 22 日发布报告，2026 年 10 月 8 日至 12 月 11 日期间，两名 METR 研究人员被派驻到 Anthropic，以评估内部智能体能否在未被 Anthropic 的安全与监督机制拦截的情况下造成严重损害。&lt;/p&gt;&lt;p data-vmark=&quot;eab2&quot;&gt;根据 METR 获得的内部数据，…</description>
+      <title>极摩客 CES 2027 将展出锐龙 AI Max+ 388 迷你主机，新旗舰 1 月 7 日发布</title>
+      <link>https://www.ithome.com/1/046/675.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/046/675.htm</guid>
+      <pubDate>Thu, 24 Dec 2026 02:52:27 GMT</pubDate>
+      <description>&lt;p data-vmark=&quot;1380&quot;&gt;IT之家 12 月 24 日消息，极摩客 (GMKtec) 当地时间 23 日宣布，该品牌将于 CES 2027 展示&lt;strong&gt;搭载 AMD 锐龙 AI Max+ 388 的迷你主机 NEO-X3&lt;/strong&gt;。该处理器拥有完整 GPU 但 CPU 减少至 8 核，适合游戏等工作负载。&lt;/p&gt;&lt;p data-vmark=&quot;05ea&quot;&gt;极摩客还将于当地时间 2027 年 1 月 7 日…</description>
       <category>模型发布</category>
     </item>
     <item>
-      <title>佰维预告其首款 AI SSD M350A：以固态硬盘助力更大模型本地运行</title>
-      <link>https://www.ithome.com/1/046/088.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/046/088.htm</guid>
-      <pubDate>Wed, 23 Dec 2026 02:42:29 GMT</pubDate>
-      <description>&lt;p data-vmark=&quot;7f5c&quot;&gt;IT之家 12 月 23 日消息，佰维 (Biwin) 本月 17 日发布 CES 2027 参展预告，宣布将在本次消费电子展上带来&lt;strong&gt;其首款 AI SSD 产品 M350A&lt;/strong&gt;。&lt;/p&gt;&lt;p data-vmark=&quot;21a3&quot;&gt;这一固态硬盘“&lt;strong&gt;旨在帮助用户在本地 PC 上运行更大型的 AI 模型&lt;/strong&gt;”，应具备将存储在 DRAM 层的 LL…</description>
+      <title>OneLittleWeb 报告 DeepSeek 官网 2026 访问量同比增 40.6% 创新高，中国市场居首</title>
+      <link>https://www.ithome.com/1/046/673.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/046/673.htm</guid>
+      <pubDate>Thu, 24 Dec 2026 02:48:53 GMT</pubDate>
+      <description>&lt;p data-vmark=&quot;3c9b&quot;&gt;IT之家 12 月 24 日消息，市场调查机构 OneLittleWeb 发布《2027 年人工智能工具排名指数》报告，&lt;strong&gt;指出 DeepSeek 官网访问量达 29.6 亿次创新高，在中国市场位居第一。&lt;/strong&gt;&lt;/p&gt;&lt;table&gt;&lt;tbody&gt;&lt;tr class=&quot;firstRow&quot;&gt;&lt;th scope=&quot;col&quot;&gt;排名&lt;/th&gt;&lt;th scope=&quot;col&quot;&gt;AI…</description>
       <category>模型发布</category>
     </item>
     <item>
-      <title>微博 CEO 公开吐槽：Claude 这家公司真是太坏了</title>
-      <link>https://www.ithome.com/1/046/087.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/046/087.htm</guid>
-      <pubDate>Wed, 23 Dec 2026 02:39:06 GMT</pubDate>
-      <description>&lt;p data-vmark=&quot;9d67&quot;&gt;IT之家 12 月 23 日消息，新浪微博 CEO 王高飞（@来去之间）昨日（12 月 22 日）发布微博，&lt;strong&gt;公开吐槽 Claude 背后公司 Anthropic“太坏了”，并质疑其针对中文输入进行“降智”处理。&lt;/strong&gt;&lt;/p&gt;&lt;p style=&quot;text-align: center;&quot; data-vmark=&quot;3222&quot;&gt;&lt;img src=&quot;https://img.i…</description>
-      <category>模型发布</category>
+      <title>Epic CEO 斯威尼自曝趁圣诞假期研究“氛围数学”，尝试用 AI 攻克难题</title>
+      <link>https://www.ithome.com/1/046/672.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/046/672.htm</guid>
+      <pubDate>Thu, 24 Dec 2026 02:34:16 GMT</pubDate>
+      <description>&lt;p data-vmark=&quot;ea6a&quot;&gt;IT之家 12 月 24 日消息，本月 22 日，Epic Games 创始人兼 CEO 蒂姆 · 斯威尼在 X 上发帖说，自己趁着圣诞假期玩起了 AI，试着用 AI 攻克一道数学难题，还给这种做法起了个名字，叫“氛围数学（vibe math）”。&lt;/p&gt;&lt;p data-vmark=&quot;0067&quot;&gt;斯威尼透露，自己用的是 &lt;strong&gt;OpenAI 的 GPT-6.3 Astra 和谷歌的 G…</description>
+      <category>免费额度</category>
     </item>
     <item>
-      <title>三星 Galaxy 手机测试新 AI 技能：读懂聊天记录，自动完成订餐厅全流程</title>
-      <link>https://www.ithome.com/1/046/083.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/046/083.htm</guid>
-      <pubDate>Wed, 23 Dec 2026 02:28:40 GMT</pubDate>
-      <description>&lt;p data-vmark=&quot;9238&quot;&gt;IT之家 12 月 23 日消息，科技媒体 SamMobile 昨日（12 月 22 日）发布博文，通过挖掘 One UI 9.5 Beta 测试版，发现三星酝酿升级 Galaxy AI 技能，强化主动协助体验，&lt;strong&gt;有望从“给出下一步建议”升级为“轻点一下，直接替用户完成操作”。&lt;/strong&gt;&lt;/p&gt;&lt;p data-vmark=&quot;019b&quot;&gt;IT之家援引博文介绍，根据挖掘代码信…</description>
+      <title>Anthropic 惹毛 AI 研究者：杨立昆带头、马斯克力挺，Claude 退订潮已超 30 万美元</title>
+      <link>https://www.ithome.com/1/046/671.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/046/671.htm</guid>
+      <pubDate>Thu, 24 Dec 2026 02:27:24 GMT</pubDate>
+      <description>&lt;p data-vmark=&quot;1672&quot;&gt;IT之家 12 月 24 日消息，科技媒体 newsweek 于 12 月 22 日发布博文，报道称开发者社区强烈反对 Anthropic 限制外部预训练研究行为，&lt;strong&gt;兴起名为 DeClaude 的退订 Claude 活动，号召用户以取消订阅的方式抵制 Anthropic。&lt;/strong&gt;&lt;/p&gt;&lt;p data-vmark=&quot;a5bc&quot;&gt;IT之家援引博文介绍，该事件的导火索是 A…</description>
       <category>模型发布</category>
     </item>
   </channel>
