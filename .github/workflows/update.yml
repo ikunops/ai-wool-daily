@@ -5,6 +5,13 @@ on:
     # Every hour at minute 0 (UTC)
     - cron: "0 * * * *"
   workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - "data/**"
+      - "README.md"
+      - ".gitignore"
 
 permissions:
   contents: write
@@ -48,6 +55,7 @@ jobs:
           git add data
           if ! git diff --cached --quiet; then
             git commit -m "chore: hourly update $(TZ=Asia/Shanghai date +'%F %H:%M')"
+            git pull --rebase origin main
             git push
           fi
 
