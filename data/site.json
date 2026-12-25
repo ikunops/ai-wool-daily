@@ -8,9 +8,9 @@
     "pagesUrl": "https://ikunops.github.io/ai-wool-daily/",
     "timezone": "Asia/Shanghai",
     "refreshIntervalMinutes": 60,
-    "generatedAt": "2026-12-25T08:22:16.763Z",
-    "updatedAt": "2026-12-25T08:22:16.763Z",
-    "updatedLabel": "2026-12-25 16:22",
+    "generatedAt": "2026-12-25T08:24:13.762Z",
+    "updatedAt": "2026-12-25T08:24:13.762Z",
+    "updatedLabel": "2026-12-25 16:24",
     "nextUpdateAt": "2026-12-25T09:00:00.000Z",
     "nextUpdateLabel": "2026-12-25 17:00",
     "edition": "2026.12.25",
@@ -453,41 +453,6 @@
       "firstSeenLabel": "2026-12-25 16:17"
     },
     {
-      "id": "community-7963b166660a",
-      "type": "community",
-      "category": "community",
-      "categoryLabel": "社区线索",
-      "title": "赠送2周 Grok bot",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTFBkUkhfY2NoUjB3QWJiS1ZYVUtXRHNsNXVJR3hMZ2paZjRIVzZjWml1ODFidnZTMjZYVXFsYVJXZk5oZHBrYWdv?oc=5\" target=\"_blank\">赠送2周 Grok bot</a>&nbsp;&nbsp;<font color=\"#6f6f6f\"…",
-      "value": "免费 2 周",
-      "valueNote": "社区线报 · 自辨风险",
-      "region": "cn",
-      "tags": [
-        "社区线索",
-        "第三方"
-      ],
-      "eligibility": [],
-      "deadline": null,
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBkUkhfY2NoUjB3QWJiS1ZYVUtXRHNsNXVJR3hMZ2paZjRIVzZjWml1ODFidnZTMjZYVXFsYVJXZk5oZHBrYWdv?oc=5",
-      "officialUrl": null,
-      "source": "LINUX DO",
-      "sourceName": "Google News",
-      "sourceDetail": "LINUX DO",
-      "sourceType": "community",
-      "verified": false,
-      "verifiedAt": null,
-      "featured": null,
-      "risk": "high",
-      "score": 38,
-      "steps": [],
-      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-23T09:47:19.000Z",
-      "discoveredAt": "2026-12-25T08:20:28.348Z",
-      "curated": false,
-      "firstSeenAt": "2026-12-25T08:20:28.348Z",
-      "firstSeenLabel": "2026-12-25 16:20"
-    },
-    {
       "id": "offer-d74ff87516c7",
       "type": "offer",
       "category": "free_quota",
@@ -867,9 +832,44 @@
       "steps": [],
       "warning": "自动抓取的优惠线索，领取前请以官方页面为准。",
       "publishedAt": "2026-11-19T08:00:00.000Z",
-      "discoveredAt": "2026-12-25T07:36:17.300Z",
+      "discoveredAt": "2026-12-25T08:24:00.718Z",
       "curated": false,
-      "firstSeenAt": "2026-12-25T07:36:17.300Z",
+      "firstSeenAt": "2026-12-25T08:24:00.718Z",
+      "firstSeenLabel": "2026-12-25 16:24"
+    },
+    {
+      "id": "offer-b6744aba7968",
+      "type": "offer",
+      "category": "free_quota",
+      "categoryLabel": "免费额度",
+      "title": "Google AI Studio Now Offers Free Cloud Credits for",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdHU0MTFwbF94b29mQkIweVRyRDVmMS1uR0haRVNXTU5zTERKTnJ1X2drLTRtMEFreGpPOEhuWk5SR3BoaWV2MjFmcHgtQnZSQjJJd1ZwZlIwcWZ1bjZLUUFmMEhYazJKTERzNE1nd2Q?oc=5\" target=\"_bl…",
+      "value": "免费额度",
+      "valueNote": "自动发现 · 待核实",
+      "region": "global",
+      "tags": [
+        "自动发现",
+        "待核实"
+      ],
+      "eligibility": [],
+      "deadline": null,
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdHU0MTFwbF94b29mQkIweVRyRDVmMS1uR0haRVNXTU5zTERKTnJ1X2drLTRtMEFreGpPOEhuWk5SR3BoaWV2MjFmcHgtQnZSQjJJd1ZwZlIwcWZ1bjZLUUFmMEhYazJKTERzNE1nd2Q?oc=5",
+      "officialUrl": null,
+      "source": "Emergent",
+      "sourceName": "Google News",
+      "sourceDetail": "Emergent",
+      "sourceType": "media",
+      "verified": false,
+      "verifiedAt": null,
+      "featured": null,
+      "risk": "medium",
+      "score": 50,
+      "steps": [],
+      "warning": "自动抓取的优惠线索，领取前请以官方页面为准。",
+      "publishedAt": "2026-11-15T08:00:00.000Z",
+      "discoveredAt": "2026-12-25T07:36:17.624Z",
+      "curated": false,
+      "firstSeenAt": "2026-12-25T07:36:17.624Z",
       "firstSeenLabel": "2026-12-25 15:36"
     }
   ],
@@ -1167,6 +1167,41 @@
       "curated": false,
       "firstSeenAt": "2026-12-25T07:26:36.805Z",
       "firstSeenLabel": "2026-12-25 15:26"
+    },
+    {
+      "id": "community-a565e6db43ad",
+      "type": "community",
+      "category": "community",
+      "categoryLabel": "社区线索",
+      "title": "收到马斯克的Grok两周优惠邮件了",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE5peEpCd2xfVTFOYkhTUzlUSUhydG9uQ3liYVNiZ2RVTTRYcmxjVnlnQ0daWEFYbkhrVmlNRVU2TTNjTFIzb2FV?oc=5\" target=\"_blank\">收到马斯克的Grok两周优惠邮件了- 福利羊毛</a>&nbsp;&nbsp;<font color…",
+      "value": "免费福利",
+      "valueNote": "社区线报 · 自辨风险",
+      "region": "cn",
+      "tags": [
+        "社区线索",
+        "第三方"
+      ],
+      "eligibility": [],
+      "deadline": null,
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5peEpCd2xfVTFOYkhTUzlUSUhydG9uQ3liYVNiZ2RVTTRYcmxjVnlnQ0daWEFYbkhrVmlNRVU2TTNjTFIzb2FV?oc=5",
+      "officialUrl": null,
+      "source": "LINUX DO",
+      "sourceName": "Google News",
+      "sourceDetail": "LINUX DO",
+      "sourceType": "community",
+      "verified": false,
+      "verifiedAt": null,
+      "featured": null,
+      "risk": "high",
+      "score": 38,
+      "steps": [],
+      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
+      "publishedAt": "2026-12-25T06:38:12.000Z",
+      "discoveredAt": "2026-12-25T08:24:03.492Z",
+      "curated": false,
+      "firstSeenAt": "2026-12-25T08:24:03.492Z",
+      "firstSeenLabel": "2026-12-25 16:24"
     },
     {
       "id": "news-0d1b32e988d4",
@@ -1626,41 +1661,6 @@
       "steps": [],
       "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
       "publishedAt": "2026-12-25T02:55:38.000Z",
-      "discoveredAt": "2026-12-25T08:17:27.524Z",
-      "curated": false,
-      "firstSeenAt": "2026-12-25T08:17:27.524Z",
-      "firstSeenLabel": "2026-12-25 16:17"
-    },
-    {
-      "id": "community-055ee765e943",
-      "type": "community",
-      "category": "community",
-      "categoryLabel": "社区线索",
-      "title": "geeksforgeeks的gpt一个月优惠码",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE04VE9FSjM0VWtESTdtcnJ5WEdZbVRKd0RZRWtiN3A1NGstVmVPTkNHQllYZE5KZ05xLVJlZUpFSWwxazAzYXNN?oc=5\" target=\"_blank\">geeksforgeeks的gpt一个月优惠码- 搞七捻三</a>&nbsp;&nbsp;<font…",
-      "value": "优惠码",
-      "valueNote": "社区线报 · 自辨风险",
-      "region": "cn",
-      "tags": [
-        "社区线索",
-        "第三方"
-      ],
-      "eligibility": [],
-      "deadline": null,
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE04VE9FSjM0VWtESTdtcnJ5WEdZbVRKd0RZRWtiN3A1NGstVmVPTkNHQllYZE5KZ05xLVJlZUpFSWwxazAzYXNN?oc=5",
-      "officialUrl": null,
-      "source": "LINUX DO",
-      "sourceName": "Google News",
-      "sourceDetail": "LINUX DO",
-      "sourceType": "community",
-      "verified": false,
-      "verifiedAt": null,
-      "featured": null,
-      "risk": "high",
-      "score": 38,
-      "steps": [],
-      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-25T02:29:07.000Z",
       "discoveredAt": "2026-12-25T08:17:27.524Z",
       "curated": false,
       "firstSeenAt": "2026-12-25T08:17:27.524Z",
@@ -3072,41 +3072,6 @@
       "firstSeenLabel": "2026-12-25 15:26"
     },
     {
-      "id": "offer-695f12228607",
-      "type": "offer",
-      "category": "free_quota",
-      "categoryLabel": "免费额度",
-      "title": "黄龙岛推国内首个「Token Free」海岛 旅居创业者全年可免费申领约10亿千问办公Token",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5HY25GZWRmbjZFNU1kZUJqVHVLQ2lnWl84S3NNdHZyYnloUDNnbFgwQmNoVVFsYUxBTDFOYng4VFF2Y3lpeG9GMHFjN0Z4b09nNDNNQ3NKeXNmYmNCZGJ2VUQ1aE9RLW9YUi1aeXBEYl8?oc=5\" target=\"_bl…",
-      "value": "免费额度",
-      "valueNote": "自动发现 · 待核实",
-      "region": "cn",
-      "tags": [
-        "自动发现",
-        "待核实"
-      ],
-      "eligibility": [],
-      "deadline": null,
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HY25GZWRmbjZFNU1kZUJqVHVLQ2lnWl84S3NNdHZyYnloUDNnbFgwQmNoVVFsYUxBTDFOYng4VFF2Y3lpeG9GMHFjN0Z4b09nNDNNQ3NKeXNmYmNCZGJ2VUQ1aE9RLW9YUi1aeXBEYl8?oc=5",
-      "officialUrl": null,
-      "source": "AASTOCKS.com",
-      "sourceName": "Google News",
-      "sourceDetail": "AASTOCKS.com",
-      "sourceType": "media",
-      "verified": false,
-      "verifiedAt": null,
-      "featured": null,
-      "risk": "medium",
-      "score": 50,
-      "steps": [],
-      "warning": "自动抓取的优惠线索，领取前请以官方页面为准。",
-      "publishedAt": "2026-12-22T08:18:00.000Z",
-      "discoveredAt": "2026-12-25T07:26:45.682Z",
-      "curated": false,
-      "firstSeenAt": "2026-12-25T07:26:45.682Z",
-      "firstSeenLabel": "2026-12-25 15:26"
-    },
-    {
       "id": "offer-a52450c1d1ba",
       "type": "offer",
       "category": "free_quota",
@@ -3282,12 +3247,47 @@
       "firstSeenLabel": "2026-12-25 15:36"
     },
     {
-      "id": "offer-695f12228607",
+      "id": "offer-27aad57cbfa6",
       "type": "offer",
       "category": "free_quota",
       "categoryLabel": "免费额度",
       "title": "Qwen4-Max 在 Nous Portal 和 vLLM 上免费开放五天",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxQem5obzNRU3R2SHpBQXQ0OXJzX1gzUUlaN2FScGdnWDJUZnRrcEdoUng0ZFpBMjZCblNESU1aYS1QcUJ1QTRUaUVhV0wxUHVqUmJkNTZVOXVyVGc4c2NtZEw0OTdwNnBZVW9EUnp5TUtvV0w1NTZ0dUZ0YlZQb…",
+      "value": "免费额度",
+      "valueNote": "自动发现 · 待核实",
+      "region": "cn",
+      "tags": [
+        "自动发现",
+        "待核实"
+      ],
+      "eligibility": [],
+      "deadline": null,
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQem5obzNRU3R2SHpBQXQ0OXJzX1gzUUlaN2FScGdnWDJUZnRrcEdoUng0ZFpBMjZCblNESU1aYS1QcUJ1QTRUaUVhV0wxUHVqUmJkNTZVOXVyVGc4c2NtZEw0OTdwNnBZVW9EUnp5TUtvV0w1NTZ0dUZ0YlZQb0NRR0F6bnQ?oc=5",
+      "officialUrl": null,
+      "source": "OrcaRouter",
+      "sourceName": "Google News",
+      "sourceDetail": "OrcaRouter",
+      "sourceType": "media",
+      "verified": false,
+      "verifiedAt": null,
+      "featured": null,
+      "risk": "medium",
+      "score": 50,
+      "steps": [],
+      "warning": "自动抓取的优惠线索，领取前请以官方页面为准。",
+      "publishedAt": "2026-11-19T08:00:00.000Z",
+      "discoveredAt": "2026-12-25T08:24:00.718Z",
+      "curated": false,
+      "firstSeenAt": "2026-12-25T08:24:00.718Z",
+      "firstSeenLabel": "2026-12-25 16:24"
+    },
+    {
+      "id": "offer-695f12228607",
+      "type": "offer",
+      "category": "free_quota",
+      "categoryLabel": "免费额度",
+      "title": "黄龙岛推国内首个「Token Free」海岛 旅居创业者全年可免费申领约10亿千问办公Token",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5HY25GZWRmbjZFNU1kZUJqVHVLQ2lnWl84S3NNdHZyYnloUDNnbFgwQmNoVVFsYUxBTDFOYng4VFF2Y3lpeG9GMHFjN0Z4b09nNDNNQ3NKeXNmYmNCZGJ2VUQ1aE9RLW9YUi1aeXBEYl8?oc=5\" target=\"_bl…",
       "value": "免费额度",
       "valueNote": "自动发现 · 待核实",
       "region": "cn",
@@ -3678,23 +3678,20 @@
       "value": "快讯",
       "valueNote": null,
       "region": "cn",
-      "tags": [
-        "自动发现",
-        "待核实"
-      ],
+      "tags": [],
       "eligibility": [],
       "deadline": null,
       "url": "https://www.ithome.com/1/047/520.htm",
       "officialUrl": null,
-      "source": "新浪财经",
-      "sourceName": "Google News",
-      "sourceDetail": "新浪财经",
+      "source": "IT之家",
+      "sourceName": "IT之家",
+      "sourceDetail": null,
       "sourceType": "media",
       "verified": false,
       "verifiedAt": null,
       "featured": null,
       "risk": "medium",
-      "score": 50,
+      "score": 42,
       "steps": [],
       "warning": null,
       "publishedAt": "2026-12-25T07:48:39.000Z",
@@ -3726,7 +3723,7 @@
       "verifiedAt": null,
       "featured": null,
       "risk": "medium",
-      "score": 50,
+      "score": 42,
       "steps": [],
       "warning": null,
       "publishedAt": "2026-12-25T07:33:54.000Z",
@@ -4006,8 +4003,8 @@
       "deadline": null,
       "url": "https://www.ifanr.com/1704530?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign",
       "officialUrl": null,
-      "source": "IT之家",
-      "sourceName": "IT之家",
+      "source": "爱范儿",
+      "sourceName": "爱范儿",
       "sourceDetail": null,
       "sourceType": "media",
       "verified": false,
@@ -5984,6 +5981,41 @@
       "firstSeenLabel": "2026-12-25 16:17"
     },
     {
+      "id": "community-a565e6db43ad",
+      "type": "community",
+      "category": "community",
+      "categoryLabel": "社区线索",
+      "title": "收到马斯克的Grok两周优惠邮件了",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE5peEpCd2xfVTFOYkhTUzlUSUhydG9uQ3liYVNiZ2RVTTRYcmxjVnlnQ0daWEFYbkhrVmlNRVU2TTNjTFIzb2FV?oc=5\" target=\"_blank\">收到马斯克的Grok两周优惠邮件了- 福利羊毛</a>&nbsp;&nbsp;<font color…",
+      "value": "免费福利",
+      "valueNote": "社区线报 · 自辨风险",
+      "region": "cn",
+      "tags": [
+        "社区线索",
+        "第三方"
+      ],
+      "eligibility": [],
+      "deadline": null,
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5peEpCd2xfVTFOYkhTUzlUSUhydG9uQ3liYVNiZ2RVTTRYcmxjVnlnQ0daWEFYbkhrVmlNRVU2TTNjTFIzb2FV?oc=5",
+      "officialUrl": null,
+      "source": "LINUX DO",
+      "sourceName": "Google News",
+      "sourceDetail": "LINUX DO",
+      "sourceType": "community",
+      "verified": false,
+      "verifiedAt": null,
+      "featured": null,
+      "risk": "high",
+      "score": 38,
+      "steps": [],
+      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
+      "publishedAt": "2026-12-25T06:38:12.000Z",
+      "discoveredAt": "2026-12-25T08:24:03.492Z",
+      "curated": false,
+      "firstSeenAt": "2026-12-25T08:24:03.492Z",
+      "firstSeenLabel": "2026-12-25 16:24"
+    },
+    {
       "id": "community-5848d3000be7",
       "type": "community",
       "category": "community",
@@ -6547,41 +6579,6 @@
       "firstSeenLabel": "2026-12-25 16:17"
     },
     {
-      "id": "community-7963b166660a",
-      "type": "community",
-      "category": "community",
-      "categoryLabel": "社区线索",
-      "title": "赠送2周 Grok bot",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTFBkUkhfY2NoUjB3QWJiS1ZYVUtXRHNsNXVJR3hMZ2paZjRIVzZjWml1ODFidnZTMjZYVXFsYVJXZk5oZHBrYWdv?oc=5\" target=\"_blank\">赠送2周 Grok bot</a>&nbsp;&nbsp;<font color=\"#6f6f6f\"…",
-      "value": "免费 2 周",
-      "valueNote": "社区线报 · 自辨风险",
-      "region": "cn",
-      "tags": [
-        "社区线索",
-        "第三方"
-      ],
-      "eligibility": [],
-      "deadline": null,
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBkUkhfY2NoUjB3QWJiS1ZYVUtXRHNsNXVJR3hMZ2paZjRIVzZjWml1ODFidnZTMjZYVXFsYVJXZk5oZHBrYWdv?oc=5",
-      "officialUrl": null,
-      "source": "LINUX DO",
-      "sourceName": "Google News",
-      "sourceDetail": "LINUX DO",
-      "sourceType": "community",
-      "verified": false,
-      "verifiedAt": null,
-      "featured": null,
-      "risk": "high",
-      "score": 38,
-      "steps": [],
-      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-23T09:47:19.000Z",
-      "discoveredAt": "2026-12-25T08:20:28.348Z",
-      "curated": false,
-      "firstSeenAt": "2026-12-25T08:20:28.348Z",
-      "firstSeenLabel": "2026-12-25 16:20"
-    },
-    {
       "id": "community-07b21c38cdd2",
       "type": "community",
       "category": "community",
@@ -7051,6 +7048,41 @@
       "curated": false,
       "firstSeenAt": "2026-12-25T07:26:36.805Z",
       "firstSeenLabel": "2026-12-25 15:26"
+    },
+    {
+      "id": "community-a565e6db43ad",
+      "type": "community",
+      "category": "community",
+      "categoryLabel": "社区线索",
+      "title": "收到马斯克的Grok两周优惠邮件了",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE5peEpCd2xfVTFOYkhTUzlUSUhydG9uQ3liYVNiZ2RVTTRYcmxjVnlnQ0daWEFYbkhrVmlNRVU2TTNjTFIzb2FV?oc=5\" target=\"_blank\">收到马斯克的Grok两周优惠邮件了- 福利羊毛</a>&nbsp;&nbsp;<font color…",
+      "value": "免费福利",
+      "valueNote": "社区线报 · 自辨风险",
+      "region": "cn",
+      "tags": [
+        "社区线索",
+        "第三方"
+      ],
+      "eligibility": [],
+      "deadline": null,
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5peEpCd2xfVTFOYkhTUzlUSUhydG9uQ3liYVNiZ2RVTTRYcmxjVnlnQ0daWEFYbkhrVmlNRVU2TTNjTFIzb2FV?oc=5",
+      "officialUrl": null,
+      "source": "LINUX DO",
+      "sourceName": "Google News",
+      "sourceDetail": "LINUX DO",
+      "sourceType": "community",
+      "verified": false,
+      "verifiedAt": null,
+      "featured": null,
+      "risk": "high",
+      "score": 38,
+      "steps": [],
+      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
+      "publishedAt": "2026-12-25T06:38:12.000Z",
+      "discoveredAt": "2026-12-25T08:24:03.492Z",
+      "curated": false,
+      "firstSeenAt": "2026-12-25T08:24:03.492Z",
+      "firstSeenLabel": "2026-12-25 16:24"
     },
     {
       "id": "news-0d1b32e988d4",
@@ -8864,41 +8896,6 @@
       "firstSeenLabel": "2026-12-25 15:26"
     },
     {
-      "id": "community-7963b166660a",
-      "type": "community",
-      "category": "community",
-      "categoryLabel": "社区线索",
-      "title": "赠送2周 Grok bot",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTFBkUkhfY2NoUjB3QWJiS1ZYVUtXRHNsNXVJR3hMZ2paZjRIVzZjWml1ODFidnZTMjZYVXFsYVJXZk5oZHBrYWdv?oc=5\" target=\"_blank\">赠送2周 Grok bot</a>&nbsp;&nbsp;<font color=\"#6f6f6f\"…",
-      "value": "免费 2 周",
-      "valueNote": "社区线报 · 自辨风险",
-      "region": "cn",
-      "tags": [
-        "社区线索",
-        "第三方"
-      ],
-      "eligibility": [],
-      "deadline": null,
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBkUkhfY2NoUjB3QWJiS1ZYVUtXRHNsNXVJR3hMZ2paZjRIVzZjWml1ODFidnZTMjZYVXFsYVJXZk5oZHBrYWdv?oc=5",
-      "officialUrl": null,
-      "source": "LINUX DO",
-      "sourceName": "Google News",
-      "sourceDetail": "LINUX DO",
-      "sourceType": "community",
-      "verified": false,
-      "verifiedAt": null,
-      "featured": null,
-      "risk": "high",
-      "score": 38,
-      "steps": [],
-      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-23T09:47:19.000Z",
-      "discoveredAt": "2026-12-25T08:20:28.348Z",
-      "curated": false,
-      "firstSeenAt": "2026-12-25T08:20:28.348Z",
-      "firstSeenLabel": "2026-12-25 16:20"
-    },
-    {
       "id": "offer-d74ff87516c7",
       "type": "offer",
       "category": "free_quota",
@@ -9424,41 +9421,6 @@
       "curated": false,
       "firstSeenAt": "2026-12-25T08:19:20.438Z",
       "firstSeenLabel": "2026-12-25 16:19"
-    },
-    {
-      "id": "offer-695f12228607",
-      "type": "offer",
-      "category": "free_quota",
-      "categoryLabel": "免费额度",
-      "title": "黄龙岛推国内首个「Token Free」海岛 旅居创业者全年可免费申领约10亿千问办公Token",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5HY25GZWRmbjZFNU1kZUJqVHVLQ2lnWl84S3NNdHZyYnloUDNnbFgwQmNoVVFsYUxBTDFOYng4VFF2Y3lpeG9GMHFjN0Z4b09nNDNNQ3NKeXNmYmNCZGJ2VUQ1aE9RLW9YUi1aeXBEYl8?oc=5\" target=\"_bl…",
-      "value": "免费额度",
-      "valueNote": "自动发现 · 待核实",
-      "region": "cn",
-      "tags": [
-        "自动发现",
-        "待核实"
-      ],
-      "eligibility": [],
-      "deadline": null,
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HY25GZWRmbjZFNU1kZUJqVHVLQ2lnWl84S3NNdHZyYnloUDNnbFgwQmNoVVFsYUxBTDFOYng4VFF2Y3lpeG9GMHFjN0Z4b09nNDNNQ3NKeXNmYmNCZGJ2VUQ1aE9RLW9YUi1aeXBEYl8?oc=5",
-      "officialUrl": null,
-      "source": "AASTOCKS.com",
-      "sourceName": "Google News",
-      "sourceDetail": "AASTOCKS.com",
-      "sourceType": "media",
-      "verified": false,
-      "verifiedAt": null,
-      "featured": null,
-      "risk": "medium",
-      "score": 50,
-      "steps": [],
-      "warning": "自动抓取的优惠线索，领取前请以官方页面为准。",
-      "publishedAt": "2026-12-22T08:18:00.000Z",
-      "discoveredAt": "2026-12-25T07:26:45.682Z",
-      "curated": false,
-      "firstSeenAt": "2026-12-25T07:26:45.682Z",
-      "firstSeenLabel": "2026-12-25 15:26"
     },
     {
       "id": "news-0eb0699e1351",
@@ -11195,12 +11157,47 @@
       "firstSeenLabel": "2026-12-25 15:36"
     },
     {
-      "id": "offer-695f12228607",
+      "id": "offer-27aad57cbfa6",
       "type": "offer",
       "category": "free_quota",
       "categoryLabel": "免费额度",
       "title": "Qwen4-Max 在 Nous Portal 和 vLLM 上免费开放五天",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxQem5obzNRU3R2SHpBQXQ0OXJzX1gzUUlaN2FScGdnWDJUZnRrcEdoUng0ZFpBMjZCblNESU1aYS1QcUJ1QTRUaUVhV0wxUHVqUmJkNTZVOXVyVGc4c2NtZEw0OTdwNnBZVW9EUnp5TUtvV0w1NTZ0dUZ0YlZQb…",
+      "value": "免费额度",
+      "valueNote": "自动发现 · 待核实",
+      "region": "cn",
+      "tags": [
+        "自动发现",
+        "待核实"
+      ],
+      "eligibility": [],
+      "deadline": null,
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQem5obzNRU3R2SHpBQXQ0OXJzX1gzUUlaN2FScGdnWDJUZnRrcEdoUng0ZFpBMjZCblNESU1aYS1QcUJ1QTRUaUVhV0wxUHVqUmJkNTZVOXVyVGc4c2NtZEw0OTdwNnBZVW9EUnp5TUtvV0w1NTZ0dUZ0YlZQb0NRR0F6bnQ?oc=5",
+      "officialUrl": null,
+      "source": "OrcaRouter",
+      "sourceName": "Google News",
+      "sourceDetail": "OrcaRouter",
+      "sourceType": "media",
+      "verified": false,
+      "verifiedAt": null,
+      "featured": null,
+      "risk": "medium",
+      "score": 50,
+      "steps": [],
+      "warning": "自动抓取的优惠线索，领取前请以官方页面为准。",
+      "publishedAt": "2026-11-19T08:00:00.000Z",
+      "discoveredAt": "2026-12-25T08:24:00.718Z",
+      "curated": false,
+      "firstSeenAt": "2026-12-25T08:24:00.718Z",
+      "firstSeenLabel": "2026-12-25 16:24"
+    },
+    {
+      "id": "offer-695f12228607",
+      "type": "offer",
+      "category": "free_quota",
+      "categoryLabel": "免费额度",
+      "title": "黄龙岛推国内首个「Token Free」海岛 旅居创业者全年可免费申领约10亿千问办公Token",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5HY25GZWRmbjZFNU1kZUJqVHVLQ2lnWl84S3NNdHZyYnloUDNnbFgwQmNoVVFsYUxBTDFOYng4VFF2Y3lpeG9GMHFjN0Z4b09nNDNNQ3NKeXNmYmNCZGJ2VUQ1aE9RLW9YUi1aeXBEYl8?oc=5\" target=\"_bl…",
       "value": "免费额度",
       "valueNote": "自动发现 · 待核实",
       "region": "cn",
@@ -11764,26 +11761,6 @@
   ],
   "sources": [
     {
-      "id": "huggingface",
-      "name": "Hugging Face Blog",
-      "type": "rss",
-      "url": "https://huggingface.co/blog/feed.xml",
-      "region": "global",
-      "ok": true,
-      "count": 8,
-      "lastFetchedAt": "2026-12-25T08:21:45.421Z"
-    },
-    {
-      "id": "openai",
-      "name": "OpenAI News",
-      "type": "rss",
-      "url": "https://openai.com/news/rss.xml",
-      "region": "global",
-      "ok": true,
-      "count": 10,
-      "lastFetchedAt": "2026-12-25T08:21:46.498Z"
-    },
-    {
       "id": "deepmind",
       "name": "Google DeepMind",
       "type": "rss",
@@ -11791,17 +11768,27 @@
       "region": "global",
       "ok": true,
       "count": 8,
-      "lastFetchedAt": "2026-12-25T08:21:46.570Z"
+      "lastFetchedAt": "2026-12-25T08:23:55.286Z"
     },
     {
-      "id": "openai",
-      "name": "OpenAI News",
+      "id": "huggingface",
+      "name": "Hugging Face Blog",
       "type": "rss",
-      "url": "https://openai.com/news/rss.xml",
+      "url": "https://huggingface.co/blog/feed.xml",
       "region": "global",
       "ok": true,
       "count": 8,
-      "lastFetchedAt": "2026-12-25T08:21:46.926Z"
+      "lastFetchedAt": "2026-12-25T08:23:55.339Z"
+    },
+    {
+      "id": "techcrunch-ai",
+      "name": "TechCrunch AI",
+      "type": "rss",
+      "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "region": "global",
+      "ok": true,
+      "count": 10,
+      "lastFetchedAt": "2026-12-25T08:23:55.997Z"
     },
     {
       "id": "the-verge-ai",
@@ -11811,47 +11798,7 @@
       "region": "global",
       "ok": true,
       "count": 8,
-      "lastFetchedAt": "2026-12-25T08:21:47.139Z"
-    },
-    {
-      "id": "qbitai",
-      "name": "量子位",
-      "type": "rss",
-      "url": "https://www.qbitai.com/feed",
-      "region": "cn",
-      "ok": true,
-      "count": 8,
-      "lastFetchedAt": "2026-12-25T08:21:47.328Z"
-    },
-    {
-      "id": "google-ai",
-      "name": "Google AI Blog",
-      "type": "rss",
-      "url": "https://blog.google/technology/ai/rss/",
-      "region": "global",
-      "ok": true,
-      "count": 10,
-      "lastFetchedAt": "2026-12-25T08:21:47.379Z"
-    },
-    {
-      "id": "ithome",
-      "name": "IT之家",
-      "type": "rss",
-      "url": "https://www.ithome.com/rss/",
-      "region": "cn",
-      "ok": true,
-      "count": 8,
-      "lastFetchedAt": "2026-12-25T08:21:47.618Z"
-    },
-    {
-      "id": "jiqizhixin",
-      "name": "机器之心",
-      "type": "rss",
-      "url": "https://www.jiqizhixin.com/rss",
-      "region": "cn",
-      "ok": true,
-      "count": 0,
-      "lastFetchedAt": "2026-12-25T08:21:47.775Z"
+      "lastFetchedAt": "2026-12-25T08:23:56.146Z"
     },
     {
       "id": "github-ai",
@@ -11861,17 +11808,67 @@
       "region": "global",
       "ok": true,
       "count": 8,
-      "lastFetchedAt": "2026-12-25T08:21:48.029Z"
+      "lastFetchedAt": "2026-12-25T08:23:56.169Z"
     },
     {
-      "id": "ifanr",
-      "name": "爱范儿",
+      "id": "openai",
+      "name": "OpenAI News",
       "type": "rss",
-      "url": "https://www.ifanr.com/feed",
+      "url": "https://openai.com/news/rss.xml",
+      "region": "global",
+      "ok": true,
+      "count": 10,
+      "lastFetchedAt": "2026-12-25T08:23:56.580Z"
+    },
+    {
+      "id": "qbitai",
+      "name": "量子位",
+      "type": "rss",
+      "url": "https://www.qbitai.com/feed",
       "region": "cn",
       "ok": true,
-      "count": 6,
-      "lastFetchedAt": "2026-12-25T08:21:48.043Z"
+      "count": 8,
+      "lastFetchedAt": "2026-12-25T08:23:56.589Z"
+    },
+    {
+      "id": "ithome",
+      "name": "IT之家",
+      "type": "rss",
+      "url": "https://www.ithome.com/rss/",
+      "region": "cn",
+      "ok": true,
+      "count": 8,
+      "lastFetchedAt": "2026-12-25T08:23:56.880Z"
+    },
+    {
+      "id": "nvidia",
+      "name": "NVIDIA Blog",
+      "type": "rss",
+      "url": "https://blogs.nvidia.com/feed/",
+      "region": "global",
+      "ok": true,
+      "count": 8,
+      "lastFetchedAt": "2026-12-25T08:23:56.968Z"
+    },
+    {
+      "id": "jiqizhixin",
+      "name": "机器之心",
+      "type": "rss",
+      "url": "https://www.jiqizhixin.com/rss",
+      "region": "cn",
+      "ok": true,
+      "count": 0,
+      "lastFetchedAt": "2026-12-25T08:23:57.002Z"
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI Blog",
+      "type": "rss",
+      "url": "https://blog.google/technology/ai/rss/",
+      "region": "global",
+      "ok": true,
+      "count": 10,
+      "lastFetchedAt": "2026-12-25T08:23:57.021Z"
     },
     {
       "id": "mit-ai",
@@ -11881,7 +11878,7 @@
       "region": "global",
       "ok": true,
       "count": 8,
-      "lastFetchedAt": "2026-12-25T08:21:48.143Z"
+      "lastFetchedAt": "2026-12-25T08:23:57.198Z"
     },
     {
       "id": "sspai",
@@ -11891,27 +11888,17 @@
       "region": "cn",
       "ok": true,
       "count": 3,
-      "lastFetchedAt": "2026-12-25T08:21:48.306Z"
+      "lastFetchedAt": "2026-12-25T08:23:57.246Z"
     },
     {
-      "id": "ars-ai",
-      "name": "Ars Technica AI",
+      "id": "ifanr",
+      "name": "爱范儿",
       "type": "rss",
-      "url": "https://arstechnica.com/ai/feed/",
-      "region": "global",
+      "url": "https://www.ifanr.com/feed",
+      "region": "cn",
       "ok": true,
-      "count": 8,
-      "lastFetchedAt": "2026-12-25T08:21:48.323Z"
-    },
-    {
-      "id": "producthunt",
-      "name": "Product Hunt",
-      "type": "rss",
-      "url": "https://www.producthunt.com/feed",
-      "region": "global",
-      "ok": true,
-      "count": 2,
-      "lastFetchedAt": "2026-12-25T08:21:49.253Z"
+      "count": 6,
+      "lastFetchedAt": "2026-12-25T08:23:57.259Z"
     },
     {
       "id": "leiphone",
@@ -11922,97 +11909,27 @@
       "ok": false,
       "count": 0,
       "error": "HTTP 502",
-      "lastFetchedAt": "2026-12-25T08:21:49.427Z"
+      "lastFetchedAt": "2026-12-25T08:23:58.431Z"
     },
     {
-      "id": "techcrunch-ai",
-      "name": "TechCrunch AI",
+      "id": "producthunt",
+      "name": "Product Hunt",
       "type": "rss",
-      "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "url": "https://www.producthunt.com/feed",
       "region": "global",
       "ok": true,
-      "count": 10,
-      "lastFetchedAt": "2026-12-25T08:21:49.664Z"
+      "count": 2,
+      "lastFetchedAt": "2026-12-25T08:23:58.500Z"
     },
     {
-      "id": "gnews-zh-free-token",
-      "name": "Google News · AI 免费 token",
-      "type": "search",
-      "url": "https://news.google.com/rss/search?q=AI%20%E5%85%8D%E8%B4%B9%20token",
-      "region": "cn",
-      "ok": true,
-      "count": 6,
-      "lastFetchedAt": "2026-12-25T08:21:51.171Z"
-    },
-    {
-      "id": "gnews-zh-ark",
-      "name": "Google News · 火山方舟 免费",
-      "type": "search",
-      "url": "https://news.google.com/rss/search?q=%E7%81%AB%E5%B1%B1%E6%96%B9%E8%88%9F%20%E5%85%8D%E8%B4%B9",
-      "region": "cn",
-      "ok": true,
-      "count": 0,
-      "lastFetchedAt": "2026-12-25T08:21:52.501Z"
-    },
-    {
-      "id": "gnews-zh-tencent",
-      "name": "Google News · 腾讯云 免费 token",
-      "type": "search",
-      "url": "https://news.google.com/rss/search?q=%E8%85%BE%E8%AE%AF%E4%BA%91%20%E5%85%8D%E8%B4%B9%20token",
-      "region": "cn",
-      "ok": true,
-      "count": 0,
-      "lastFetchedAt": "2026-12-25T08:21:52.856Z"
-    },
-    {
-      "id": "gnews-zh-relay",
-      "name": "Google News · AI 中转站 免费 API",
-      "type": "search",
-      "url": "https://news.google.com/rss/search?q=AI%20%E4%B8%AD%E8%BD%AC%E7%AB%99%20%E5%85%8D%E8%B4%B9%20API",
-      "region": "cn",
-      "ok": true,
-      "count": 0,
-      "lastFetchedAt": "2026-12-25T08:21:53.497Z"
-    },
-    {
-      "id": "gnews-zh-public",
-      "name": "Google News · 公益站 免费 API",
-      "type": "search",
-      "url": "https://news.google.com/rss/search?q=%E5%85%AC%E7%9B%8A%E7%AB%99%20%E5%85%8D%E8%B4%B9%20API",
-      "region": "cn",
-      "ok": true,
-      "count": 0,
-      "lastFetchedAt": "2026-12-25T08:21:53.948Z"
-    },
-    {
-      "id": "gnews-en-credits",
-      "name": "Google News · free AI credits",
-      "type": "search",
-      "url": "https://news.google.com/rss/search?q=free%20AI%20credits",
+      "id": "ars-ai",
+      "name": "Ars Technica AI",
+      "type": "rss",
+      "url": "https://arstechnica.com/ai/feed/",
       "region": "global",
       "ok": true,
       "count": 8,
-      "lastFetchedAt": "2026-12-25T08:21:54.792Z"
-    },
-    {
-      "id": "gnews-en-llm",
-      "name": "Google News · free LLM API",
-      "type": "search",
-      "url": "https://news.google.com/rss/search?q=free%20LLM%20API",
-      "region": "global",
-      "ok": true,
-      "count": 0,
-      "lastFetchedAt": "2026-12-25T08:21:55.720Z"
-    },
-    {
-      "id": "gnews-en-student",
-      "name": "Google News · AI student discount free",
-      "type": "search",
-      "url": "https://news.google.com/rss/search?q=AI%20student%20discount%20free",
-      "region": "global",
-      "ok": true,
-      "count": 0,
-      "lastFetchedAt": "2026-12-25T08:21:56.535Z"
+      "lastFetchedAt": "2026-12-25T08:23:58.919Z"
     },
     {
       "id": "gnews-zh-student",
@@ -12022,27 +11939,7 @@
       "region": "cn",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-25T08:21:57.084Z"
-    },
-    {
-      "id": "gnews-en-copilot",
-      "name": "Google News · GitHub Copilot students",
-      "type": "search",
-      "url": "https://news.google.com/rss/search?q=GitHub%20Copilot%20students",
-      "region": "global",
-      "ok": true,
-      "count": 0,
-      "lastFetchedAt": "2026-12-25T08:21:57.115Z"
-    },
-    {
-      "id": "gnews-zh-quota",
-      "name": "Google News · 大模型 免费额度",
-      "type": "search",
-      "url": "https://news.google.com/rss/search?q=%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E5%85%8D%E8%B4%B9%E9%A2%9D%E5%BA%A6",
-      "region": "cn",
-      "ok": true,
-      "count": 3,
-      "lastFetchedAt": "2026-12-25T08:21:57.547Z"
+      "lastFetchedAt": "2026-12-25T08:23:59.882Z"
     },
     {
       "id": "gnews-zh-bailian",
@@ -12052,7 +11949,57 @@
       "region": "cn",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-25T08:21:58.108Z"
+      "lastFetchedAt": "2026-12-25T08:24:00.095Z"
+    },
+    {
+      "id": "gnews-zh-ark",
+      "name": "Google News · 火山方舟 免费",
+      "type": "search",
+      "url": "https://news.google.com/rss/search?q=%E7%81%AB%E5%B1%B1%E6%96%B9%E8%88%9F%20%E5%85%8D%E8%B4%B9",
+      "region": "cn",
+      "ok": true,
+      "count": 0,
+      "lastFetchedAt": "2026-12-25T08:24:00.522Z"
+    },
+    {
+      "id": "gnews-zh-free-token",
+      "name": "Google News · AI 免费 token",
+      "type": "search",
+      "url": "https://news.google.com/rss/search?q=AI%20%E5%85%8D%E8%B4%B9%20token",
+      "region": "cn",
+      "ok": true,
+      "count": 6,
+      "lastFetchedAt": "2026-12-25T08:24:00.719Z"
+    },
+    {
+      "id": "gnews-zh-relay",
+      "name": "Google News · AI 中转站 免费 API",
+      "type": "search",
+      "url": "https://news.google.com/rss/search?q=AI%20%E4%B8%AD%E8%BD%AC%E7%AB%99%20%E5%85%8D%E8%B4%B9%20API",
+      "region": "cn",
+      "ok": true,
+      "count": 0,
+      "lastFetchedAt": "2026-12-25T08:24:01.011Z"
+    },
+    {
+      "id": "gnews-zh-tencent",
+      "name": "Google News · 腾讯云 免费 token",
+      "type": "search",
+      "url": "https://news.google.com/rss/search?q=%E8%85%BE%E8%AE%AF%E4%BA%91%20%E5%85%8D%E8%B4%B9%20token",
+      "region": "cn",
+      "ok": true,
+      "count": 0,
+      "lastFetchedAt": "2026-12-25T08:24:01.134Z"
+    },
+    {
+      "id": "gnews-zh-public",
+      "name": "Google News · 公益站 免费 API",
+      "type": "search",
+      "url": "https://news.google.com/rss/search?q=%E5%85%AC%E7%9B%8A%E7%AB%99%20%E5%85%8D%E8%B4%B9%20API",
+      "region": "cn",
+      "ok": true,
+      "count": 0,
+      "lastFetchedAt": "2026-12-25T08:24:01.159Z"
     },
     {
       "id": "gnews-en-credits",
@@ -12061,78 +12008,38 @@
       "url": "https://news.google.com/rss/search?q=free%20AI%20credits",
       "region": "global",
       "ok": true,
-      "count": 0,
-      "lastFetchedAt": "2026-12-25T08:21:58.710Z"
+      "count": 8,
+      "lastFetchedAt": "2026-12-25T08:24:01.815Z"
     },
     {
-      "id": "gnews-en-openrouter",
-      "name": "Google News · OpenRouter free models",
+      "id": "gnews-en-student",
+      "name": "Google News · AI student discount free",
       "type": "search",
-      "url": "https://news.google.com/rss/search?q=OpenRouter%20free%20models",
+      "url": "https://news.google.com/rss/search?q=AI%20student%20discount%20free",
       "region": "global",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-25T08:21:58.852Z"
+      "lastFetchedAt": "2026-12-25T08:24:01.836Z"
     },
     {
-      "id": "gnews-en-relay",
-      "name": "Google News · free AI API relay credits",
+      "id": "gnews-en-llm",
+      "name": "Google News · free LLM API",
       "type": "search",
-      "url": "https://news.google.com/rss/search?q=free%20AI%20API%20relay%20credits",
+      "url": "https://news.google.com/rss/search?q=free%20LLM%20API",
       "region": "global",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-25T08:21:58.978Z"
+      "lastFetchedAt": "2026-12-25T08:24:01.891Z"
     },
     {
-      "id": "gnews-en-nvidia",
-      "name": "Google News · NVIDIA NIM free API credits",
+      "id": "gnews-en-copilot",
+      "name": "Google News · GitHub Copilot students",
       "type": "search",
-      "url": "https://news.google.com/rss/search?q=NVIDIA%20NIM%20free%20API%20credits",
+      "url": "https://news.google.com/rss/search?q=GitHub%20Copilot%20students",
       "region": "global",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-25T08:21:59.133Z"
-    },
-    {
-      "id": "gnews-zh-linuxdo-welfare",
-      "name": "Google News · site:linux.do \"福利羊毛\" (免费 OR 白嫖 OR 赠送 OR 体验金 OR 送 OR 额度 OR 优惠码) (API OR token OR Claude OR GPT OR Gemini OR Grok)",
-      "type": "search",
-      "url": "https://news.google.com/rss/search?q=site%3Alinux.do%20%22%E7%A6%8F%E5%88%A9%E7%BE%8A%E6%AF%9B%22%20(%E5%85%8D%E8%B4%B9%20OR%20%E7%99%BD%E5%AB%96%20OR%20%E8%B5%A0%E9%80%81%20OR%20%E4%BD%93%E9%AA%8C%E9%87%91%20OR%20%E9%80%81%20OR%20%E9%A2%9D%E5%BA%A6%20OR%20%E4%BC%98%E6%83%A0%E7%A0%81)%20(API%20OR%20token%20OR%20Claude%20OR%20GPT%20OR%20Gemini%20OR%20Grok)",
-      "region": "cn",
-      "ok": true,
-      "count": 12,
-      "lastFetchedAt": "2026-12-25T08:21:59.665Z"
-    },
-    {
-      "id": "gnews-zh-linuxdo-trial",
-      "name": "Google News · site:linux.do (免费使用 OR 免费试用 OR 注册送 OR 体验金 OR 白嫖 OR 额度重置) (GPT OR Claude OR Gemini OR Grok OR API)",
-      "type": "search",
-      "url": "https://news.google.com/rss/search?q=site%3Alinux.do%20(%E5%85%8D%E8%B4%B9%E4%BD%BF%E7%94%A8%20OR%20%E5%85%8D%E8%B4%B9%E8%AF%95%E7%94%A8%20OR%20%E6%B3%A8%E5%86%8C%E9%80%81%20OR%20%E4%BD%93%E9%AA%8C%E9%87%91%20OR%20%E7%99%BD%E5%AB%96%20OR%20%E9%A2%9D%E5%BA%A6%E9%87%8D%E7%BD%AE)%20(GPT%20OR%20Claude%20OR%20Gemini%20OR%20Grok%20OR%20API)",
-      "region": "cn",
-      "ok": true,
-      "count": 5,
-      "lastFetchedAt": "2026-12-25T08:21:59.748Z"
-    },
-    {
-      "id": "gnews-zh-nodeseek-benefit",
-      "name": "Google News · site:nodeseek.com (免费领取 OR 免费 OR 白嫖 OR 赠送 OR 体验金) (API OR token OR AI OR Claude OR GPT)",
-      "type": "search",
-      "url": "https://news.google.com/rss/search?q=site%3Anodeseek.com%20(%E5%85%8D%E8%B4%B9%E9%A2%86%E5%8F%96%20OR%20%E5%85%8D%E8%B4%B9%20OR%20%E7%99%BD%E5%AB%96%20OR%20%E8%B5%A0%E9%80%81%20OR%20%E4%BD%93%E9%AA%8C%E9%87%91)%20(API%20OR%20token%20OR%20AI%20OR%20Claude%20OR%20GPT)",
-      "region": "cn",
-      "ok": true,
-      "count": 9,
-      "lastFetchedAt": "2026-12-25T08:22:00.523Z"
-    },
-    {
-      "id": "hn-free-credits",
-      "name": "Hacker News · free AI credits",
-      "type": "search",
-      "url": "https://hn.algolia.com/?query=free%20AI%20credits",
-      "region": "global",
-      "ok": true,
-      "count": 2,
-      "lastFetchedAt": "2026-12-25T08:22:03.603Z"
+      "lastFetchedAt": "2026-12-25T08:24:02.433Z"
     },
     {
       "id": "gnews-en-gemini",
@@ -12142,7 +12049,77 @@
       "region": "global",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-25T08:22:04.474Z"
+      "lastFetchedAt": "2026-12-25T08:24:02.713Z"
+    },
+    {
+      "id": "gnews-zh-quota",
+      "name": "Google News · 大模型 免费额度",
+      "type": "search",
+      "url": "https://news.google.com/rss/search?q=%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E5%85%8D%E8%B4%B9%E9%A2%9D%E5%BA%A6",
+      "region": "cn",
+      "ok": true,
+      "count": 3,
+      "lastFetchedAt": "2026-12-25T08:24:02.838Z"
+    },
+    {
+      "id": "gnews-en-relay",
+      "name": "Google News · free AI API relay credits",
+      "type": "search",
+      "url": "https://news.google.com/rss/search?q=free%20AI%20API%20relay%20credits",
+      "region": "global",
+      "ok": true,
+      "count": 0,
+      "lastFetchedAt": "2026-12-25T08:24:03.161Z"
+    },
+    {
+      "id": "gnews-en-openrouter",
+      "name": "Google News · OpenRouter free models",
+      "type": "search",
+      "url": "https://news.google.com/rss/search?q=OpenRouter%20free%20models",
+      "region": "global",
+      "ok": true,
+      "count": 0,
+      "lastFetchedAt": "2026-12-25T08:24:03.270Z"
+    },
+    {
+      "id": "gnews-en-nvidia",
+      "name": "Google News · NVIDIA NIM free API credits",
+      "type": "search",
+      "url": "https://news.google.com/rss/search?q=NVIDIA%20NIM%20free%20API%20credits",
+      "region": "global",
+      "ok": true,
+      "count": 0,
+      "lastFetchedAt": "2026-12-25T08:24:03.308Z"
+    },
+    {
+      "id": "gnews-zh-linuxdo-welfare",
+      "name": "Google News · site:linux.do \"福利羊毛\" (免费 OR 白嫖 OR 赠送 OR 体验金 OR 送 OR 额度 OR 优惠码) (API OR token OR Claude OR GPT OR Gemini OR Grok)",
+      "type": "search",
+      "url": "https://news.google.com/rss/search?q=site%3Alinux.do%20%22%E7%A6%8F%E5%88%A9%E7%BE%8A%E6%AF%9B%22%20(%E5%85%8D%E8%B4%B9%20OR%20%E7%99%BD%E5%AB%96%20OR%20%E8%B5%A0%E9%80%81%20OR%20%E4%BD%93%E9%AA%8C%E9%87%91%20OR%20%E9%80%81%20OR%20%E9%A2%9D%E5%BA%A6%20OR%20%E4%BC%98%E6%83%A0%E7%A0%81)%20(API%20OR%20token%20OR%20Claude%20OR%20GPT%20OR%20Gemini%20OR%20Grok)",
+      "region": "cn",
+      "ok": true,
+      "count": 12,
+      "lastFetchedAt": "2026-12-25T08:24:03.495Z"
+    },
+    {
+      "id": "gnews-zh-nodeseek-benefit",
+      "name": "Google News · site:nodeseek.com (免费领取 OR 免费 OR 白嫖 OR 赠送 OR 体验金) (API OR token OR AI OR Claude OR GPT)",
+      "type": "search",
+      "url": "https://news.google.com/rss/search?q=site%3Anodeseek.com%20(%E5%85%8D%E8%B4%B9%E9%A2%86%E5%8F%96%20OR%20%E5%85%8D%E8%B4%B9%20OR%20%E7%99%BD%E5%AB%96%20OR%20%E8%B5%A0%E9%80%81%20OR%20%E4%BD%93%E9%AA%8C%E9%87%91)%20(API%20OR%20token%20OR%20AI%20OR%20Claude%20OR%20GPT)",
+      "region": "cn",
+      "ok": true,
+      "count": 9,
+      "lastFetchedAt": "2026-12-25T08:24:03.924Z"
+    },
+    {
+      "id": "gnews-zh-linuxdo-trial",
+      "name": "Google News · site:linux.do (免费使用 OR 免费试用 OR 注册送 OR 体验金 OR 白嫖 OR 额度重置) (GPT OR Claude OR Gemini OR Grok OR API)",
+      "type": "search",
+      "url": "https://news.google.com/rss/search?q=site%3Alinux.do%20(%E5%85%8D%E8%B4%B9%E4%BD%BF%E7%94%A8%20OR%20%E5%85%8D%E8%B4%B9%E8%AF%95%E7%94%A8%20OR%20%E6%B3%A8%E5%86%8C%E9%80%81%20OR%20%E4%BD%93%E9%AA%8C%E9%87%91%20OR%20%E7%99%BD%E5%AB%96%20OR%20%E9%A2%9D%E5%BA%A6%E9%87%8D%E7%BD%AE)%20(GPT%20OR%20Claude%20OR%20Gemini%20OR%20Grok%20OR%20API)",
+      "region": "cn",
+      "ok": true,
+      "count": 5,
+      "lastFetchedAt": "2026-12-25T08:24:04.533Z"
     },
     {
       "id": "hn-student",
@@ -12152,7 +12129,27 @@
       "region": "global",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-25T08:22:07.160Z"
+      "lastFetchedAt": "2026-12-25T08:24:07.185Z"
+    },
+    {
+      "id": "hn-free-credits",
+      "name": "Hacker News · free AI credits",
+      "type": "search",
+      "url": "https://hn.algolia.com/?query=free%20AI%20credits",
+      "region": "global",
+      "ok": true,
+      "count": 2,
+      "lastFetchedAt": "2026-12-25T08:24:07.302Z"
+    },
+    {
+      "id": "hn-free-api",
+      "name": "Hacker News · free LLM API",
+      "type": "search",
+      "url": "https://hn.algolia.com/?query=free%20LLM%20API",
+      "region": "global",
+      "ok": true,
+      "count": 0,
+      "lastFetchedAt": "2026-12-25T08:24:08.156Z"
     },
     {
       "id": "v2ex",
@@ -12162,17 +12159,7 @@
       "region": "cn",
       "ok": true,
       "count": 2,
-      "lastFetchedAt": "2026-12-25T08:22:08.189Z"
-    },
-    {
-      "id": "v2ex-openai",
-      "name": "V2EX · OpenAI",
-      "type": "community",
-      "url": "https://www.v2ex.com/feed/openai.xml",
-      "region": "cn",
-      "ok": true,
-      "count": 1,
-      "lastFetchedAt": "2026-12-25T08:22:08.617Z"
+      "lastFetchedAt": "2026-12-25T08:24:09.158Z"
     },
     {
       "id": "v2ex-claude",
@@ -12182,17 +12169,7 @@
       "region": "cn",
       "ok": true,
       "count": 1,
-      "lastFetchedAt": "2026-12-25T08:22:08.752Z"
-    },
-    {
-      "id": "v2ex-deepseek",
-      "name": "V2EX · DeepSeek",
-      "type": "community",
-      "url": "https://www.v2ex.com/feed/deepseek.xml",
-      "region": "cn",
-      "ok": true,
-      "count": 0,
-      "lastFetchedAt": "2026-12-25T08:22:09.141Z"
+      "lastFetchedAt": "2026-12-25T08:24:09.396Z"
     },
     {
       "id": "v2ex-gemini",
@@ -12202,7 +12179,27 @@
       "region": "cn",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-25T08:22:09.256Z"
+      "lastFetchedAt": "2026-12-25T08:24:10.292Z"
+    },
+    {
+      "id": "v2ex-deepseek",
+      "name": "V2EX · DeepSeek",
+      "type": "community",
+      "url": "https://www.v2ex.com/feed/deepseek.xml",
+      "region": "cn",
+      "ok": true,
+      "count": 0,
+      "lastFetchedAt": "2026-12-25T08:24:10.529Z"
+    },
+    {
+      "id": "v2ex-openai",
+      "name": "V2EX · OpenAI",
+      "type": "community",
+      "url": "https://www.v2ex.com/feed/openai.xml",
+      "region": "cn",
+      "ok": true,
+      "count": 1,
+      "lastFetchedAt": "2026-12-25T08:24:10.748Z"
     },
     {
       "id": "nodeseek",
@@ -12212,7 +12209,7 @@
       "region": "cn",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-25T08:22:15.777Z"
+      "lastFetchedAt": "2026-12-25T08:24:10.755Z"
     },
     {
       "id": "jliushi-ai-relay",
@@ -12222,7 +12219,7 @@
       "region": "global",
       "ok": true,
       "count": 5,
-      "lastFetchedAt": "2026-12-25T08:22:16.477Z"
+      "lastFetchedAt": "2026-12-25T08:24:11.652Z"
     },
     {
       "id": "panxunying-welfare",
@@ -12232,7 +12229,7 @@
       "region": "global",
       "ok": true,
       "count": 10,
-      "lastFetchedAt": "2026-12-25T08:22:16.711Z"
+      "lastFetchedAt": "2026-12-25T08:24:13.710Z"
     }
   ],
   "guides": [
