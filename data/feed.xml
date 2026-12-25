@@ -5,7 +5,7 @@
     <link>https://ikunops.github.io/ai-wool-daily/</link>
     <description>每小时自动汇总全球与国内的 AI 免费额度、学生认证福利、新用户赠送、限时活动和第三方中转站情报。官方来源优先，社区线索单独标注风险。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 10:24:29 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 10:25:56 GMT</lastBuildDate>
     <atom:link href="https://ikunops.github.io/ai-wool-daily/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>AI 录音设备公司 Plaud 回应中国区业务生变：“已全面退出中国市场”与目前事实不符</title>
@@ -150,6 +150,14 @@
       <pubDate>Fri, 25 Dec 2026 03:37:53 GMT</pubDate>
       <description>方言也没问题 · 额度：快讯</description>
       <category>行业动态</category>
+    </item>
+    <item>
+      <title>grok 免费使用两周</title>
+      <link>https://news.google.com/rss/articles/CBMiR0FVX3lxTE16VERWSi11NGViM2RCNTRBRk41R3JFbzN4d1RTR3NaQWRvYmp1NGxsQXpNUzBCbzJBYjNmVm5CUzlONW1qcHJ3?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiR0FVX3lxTE16VERWSi11NGViM2RCNTRBRk41R3JFbzN4d1RTR3NaQWRvYmp1NGxsQXpNUzBCbzJBYjNmVm5CUzlONW1qcHJ3?oc=5</guid>
+      <pubDate>Fri, 25 Dec 2026 03:30:16 GMT</pubDate>
+      <description>LINUX DO 社区免费福利线报，点击查看原帖确认领取条件。 · 额度：免费福利</description>
+      <category>社区线索</category>
     </item>
     <item>
       <title>崇澈 Api ｜100+ 模型 · 0.1x倍，L站新用户可领取体验金，圣诞节充值多送10% 【可对公，可开票】</title>
@@ -318,14 +326,6 @@
       <pubDate>Thu, 24 Dec 2026 10:00:00 GMT</pubDate>
       <description>Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Cla… · 额度：快讯</description>
       <category>学生认证</category>
-    </item>
-    <item>
-      <title>今年最让我心动的 AI 手机，没有应用商店，连电话都打不了</title>
-      <link>https://www.ifanr.com/1704327?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign</link>
-      <guid isPermaLink="true">https://www.ifanr.com/1704327?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign</guid>
-      <pubDate>Thu, 24 Dec 2026 07:49:27 GMT</pubDate>
-      <description>AI 越无所不能，越应该成全人的自由自在。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。 · 额度：快讯</description>
-      <category>工具更新</category>
     </item>
   </channel>
 </rss>
