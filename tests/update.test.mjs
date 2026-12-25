@@ -14,6 +14,7 @@ import {
   isCommunityFreebieLead,
   cleanCommunityTitle,
   inferBenefitValue,
+  htmlToText,
 } from "../scripts/update.mjs";
 
 async function makeTempDir(t) {
@@ -155,7 +156,7 @@ test("buildFeaturedItems filters question-only community threads and dedupes cro
   const base = Date.UTC(2026, 11, 25, 8, 0, 0);
   const items = [
     { id: "q", type: "community", curated: false, title: "看看你们的GPT有免费优惠吗", publishedAt: new Date(base).toISOString() },
-    { id: "c1", type: "community", curated: false, title: "今天 GPT 没有重置 但是可以白嫖一个月 team", publishedAt: new Date(base - 60_000).toISOString() },
+    { id: "c1", type: "community", curated: false, title: "GPT 活动：新用户免费领一个月 Team 会员", publishedAt: new Date(base - 60_000).toISOString() },
     { id: "d1", type: "offer", curated: false, title: "全国首个Token自由岛落地浙江黄龙岛！登岛即可免费申领一年千问办公会员", publishedAt: new Date(base - 120_000).toISOString() },
     { id: "d2", type: "offer", curated: false, title: "黄龙岛推国内首个「Token Free」海岛 旅居创业者全年可免费申领Token", publishedAt: new Date(base - 180_000).toISOString() },
     { id: "n1", type: "news", curated: false, title: "某大厂因 AI 算力涨价调整数据中心建设计划", publishedAt: new Date(base - 30_000).toISOString() },
@@ -263,6 +264,12 @@ test("isCommunityFreebieLead keeps real AI freebies and rejects forum noise", ()
   ];
   for (const title of good) {
     assert.equal(isCommunityFreebieLead(title, "AI GPT Claude token"), true, title);
+    assert.equal(
+      isCommunityFreebieLead(title, "AI GPT Claude token"),
+      true,
+      `no-extra-text must not be required: ${title}`,
+    );
+    assert.equal(isCommunityFreebieLead(title, ""), true, `title-only AI context: ${title}`);
   }
 
   const noise = [
@@ -277,12 +284,31 @@ test("isCommunityFreebieLead keeps real AI freebies and rejects forum noise", ()
     // 非 AI 羊毛
     "EPIC 喜+1：免费领取《星之海》！",
     "肯德基疯狂星期四免费领汉堡",
+    "Gear浏览器Pro高级版免费1年，兑换码先到先得【无aff】",
+    // 免费加速不是送额度（且没有给会员/额度）
+    "官方活动GPT 1.5倍免费加速",
+    // 没重置找人白嫖：非确定性可领福利
+    "今天 GPT 没有重置 但是可以白嫖一个月 team 有条件的可以试试看",
     // 版块落地页
     "使用 福利羊毛 标记的话题 - LINUX DO",
   ];
   for (const title of noise) {
-    assert.equal(isCommunityFreebieLead(title, "AI GPT Claude token"), false, title);
+    assert.equal(
+      isCommunityFreebieLead(title, "AI额度 AI额度 token 我建了个频道每天汇总免费福利 AI GPT"),
+      false,
+      title,
+    );
   }
+});
+
+test("htmlToText strips Google News double-escaped <a>/<font> markup", () => {
+  const encoded =
+    '&lt;a href="https://news.google.com/rss/articles/abc?oc=5" target="_blank"&gt;官方活动GPT 免费领&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color="#6f6f6f"&gt;NodeSeek&lt;/font&gt;';
+  const text = htmlToText(encoded);
+  assert.ok(!text.includes("<a"), `unexpected markup: ${text}`);
+  assert.ok(text.includes("官方活动GPT 免费领"));
+  assert.ok(text.includes("NodeSeek"));
+  assert.equal(htmlToText("<div>Plain text</div>"), "Plain text");
 });
 
 test("cleanCommunityTitle strips source suffixes and board labels", () => {

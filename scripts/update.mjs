@@ -149,7 +149,7 @@ function matchesAny(text, keywords) {
   return keywords.some((keyword) => hasKeyword(text, keyword));
 }
 
-function htmlToText(html) {
+export function htmlToText(html) {
   if (!html) return "";
   const safe = String(html)
     .replace(/<script[\s\S]*?<\/script>/gi, " ")
@@ -158,10 +158,11 @@ function htmlToText(html) {
     .first()
     .text()
     .trim();
-  // Google News RSS escapes its inner HTML (&lt;a ...&gt; &amp;nbsp;), so a
-  // single cheerio pass returns literal "<a ...>" strings. Unescape and strip
-  // tags a second time when escaped tags are present.
-  if (/&lt;\s*\/?\s*[a-z]/i.test(safe) || /&nbsp;|&#160;/i.test(safe)) {
+  // Google News RSS encodes its inner HTML (`&lt;a ...&gt;&amp;nbsp;...`), so one
+  // cheerio pass returns literal `<a ...>` markup. Keep unescaping/stripping
+  // until real tags stop appearing (up to 3 passes) — never judge from `safe`,
+  // because after pass 1 `safe` still holds the original `&lt;`.
+  for (let pass = 0; pass < 3 && /<\s*\/?\s*(?:a|span|font|div|br|p)\b[^>]*>/i.test(text); pass += 1) {
     text = cheerio.load(`<div>${text}</div>`)("div")
       .first()
       .text();
@@ -348,7 +349,7 @@ const COMMUNITY_BENEFIT_PATTERN =
 
 // Non-AI giveaways that frequently appear on community "福利羊毛" boards.
 const NON_AI_GIVEAWAY_PATTERN =
-  /EPIC|喜\+|喜➕|Steam|游戏|黑胶|网易云|QQ音乐|酷狗|牛奶|奶茶|肯德基|麦当劳|汉堡|话费|流量卡|手机卡|电话卡|KVM|独服|VPS|家宽|奈飞|Netflix|Disney\+?|Spotify|星之海|Win\s*11|Office/i;
+  /EPIC|喜\+|喜➕|Steam|游戏|黑胶|网易云|QQ音乐|酷狗|牛奶|奶茶|肯德基|麦当劳|汉堡|话费|流量卡|手机卡|电话卡|KVM|独服|VPS|家宽|奈飞|Netflix|Disney\+?|Spotify|星之海|Win\s*11|Office|杀毒|Gear\s*浏览器|浏览器Pro/i;
 const BOARD_LANDING_PATTERN =
   /^使用.+标记的话题|^热门.*话题$|^最新.*话题$|^(?:福利羊毛|搞七捻三|开发调优|资源荟萃|前沿快讯|人工智能)$|新的理想型社区/i;
 
@@ -400,7 +401,10 @@ export function isCommunityFreebieLead(title, extraText = "") {
   ) {
     return false;
   }
-  if (/没有重置|没重置/.test(clean) && !/可以白嫖|免费领|教你|方法/.test(clean)) return false;
+  if (/没有重置|没重置/.test(clean) && !/免费领.{0,6}(?:team|plus|pro|会员)/i.test(clean)) return false;
+  // Pure bandwidth/speed-up promos ("GPT 1.5倍免费加速") are not quota/freebie
+  // benefits — skip them unless they also hand out credit/tokens/membership.
+  if (/免费加速/.test(clean) && !/token|额度|credits?|会员|plus|pro|team|送.{0,4}(?:天|月)/i.test(clean)) return false;
   // Must describe an actual benefit being given (赠送/领取/免费使用/免费试用/
   // $X credit), not merely the word "重置" or a generic "免费加速".
   if (/重置/.test(clean) && !/送|赠|免费|领取|白嫖|credit|额度\s*\d/i.test(clean)) return false;
@@ -410,8 +414,10 @@ export function isCommunityFreebieLead(title, extraText = "") {
   // "上线送额度" / "平台发布免费福利" (OFFER_EXCLUDE_PATTERN blocks 上线/发布).
   if (EXPLAINER_PATTERN.test(clean) && !COMMUNITY_BENEFIT_PATTERN.test(clean)) return false;
   if (/(跑路|骗局|避雷|风控|封号|测评|评测|横向对比|收费细则|涨价|缩水|割韭菜)/.test(clean)) return false;
-  const context = `${clean} ${String(extraText || "")}`;
-  return matchesAny(context, AI_KEYWORDS) || AI_DEAL_CONTEXT_PATTERN.test(context);
+  // Require the AI context to be in the title itself, not only in forum body
+  // signatures ("我建了个频道每天汇总 AI额度/游戏限免/VPS") which otherwise let
+  // non-AI software giveaways (Gear 浏览器 etc.) slip into the AI board.
+  return matchesAny(clean, AI_KEYWORDS) || AI_DEAL_CONTEXT_PATTERN.test(clean);
 }
 
 /**
