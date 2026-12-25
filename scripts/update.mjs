@@ -405,6 +405,16 @@ export function isCommunityFreebieLead(title, extraText = "") {
   // Pure bandwidth/speed-up promos ("GPT 1.5倍免费加速") are not quota/freebie
   // benefits — skip them unless they also hand out credit/tokens/membership.
   if (/免费加速/.test(clean) && !/token|额度|credits?|会员|plus|pro|team|送.{0,4}(?:天|月)/i.test(clean)) return false;
+  // Tool self-promotion ("做了一个开源免费的 XX 工具" / "纯本地生成 XX 小工具")
+  // is not a claimable token/quota freebie; keep it in `latest` news feed only.
+  if (
+    /(?:做了|开发|写|开源)(?:了|一个|个)|纯本地(?:生成|运行|部署)?|开源免费|免费工具|免费神器|工具箱|在线(?:工具|检测|生成)/i.test(
+      clean,
+    ) &&
+    !/(?:送|赠|领|白嫖).{0,8}(?:额度|token|credits?|积分|会员|月|天|周|元|\$)/i.test(clean)
+  ) {
+    return false;
+  }
   // Must describe an actual benefit being given (赠送/领取/免费使用/免费试用/
   // $X credit), not merely the word "重置" or a generic "免费加速".
   if (/重置/.test(clean) && !/送|赠|免费|领取|白嫖|credit|额度\s*\d/i.test(clean)) return false;

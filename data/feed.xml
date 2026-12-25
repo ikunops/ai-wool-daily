@@ -5,16 +5,8 @@
     <link>https://ikunops.github.io/ai-wool-daily/</link>
     <description>每小时自动汇总全球与国内的 AI 免费额度、学生认证福利、新用户赠送、限时活动和第三方中转站情报。官方来源优先，社区线索单独标注风险。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 10:21:52 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 10:24:29 GMT</lastBuildDate>
     <atom:link href="https://ikunops.github.io/ai-wool-daily/feed.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>年度 AI 搭子：纯本地生成你的 2026 AI 年度回忆（开源免费 / 零上传）</title>
-      <link>https://www.v2ex.com/t/1267660</link>
-      <guid isPermaLink="true">https://www.v2ex.com/t/1267660</guid>
-      <pubDate>Fri, 25 Dec 2026 09:50:15 GMT</pubDate>
-      <description>年底大家都在做年度总结，但好像还没有 AI 的年度总结。受到佬友的妙妙提示词启发，觉得很有趣，于是折腾了一个纯本地、开源免费的小工具 年度 AI 搭子，把它做成一场有温度的小剧场，过程还挺有趣的，欢迎各位品尝。 https://schemingboy.github.io/ai-dazi/ https://pub.mini-tools.uk/30-day/e31262cb-20f6-487c-9a7c-da44524931cd.jpg · 额度：免费福利</description>
-      <category>社区线索</category>
-    </item>
     <item>
       <title>AI 录音设备公司 Plaud 回应中国区业务生变：“已全面退出中国市场”与目前事实不符</title>
       <link>https://www.ithome.com/1/047/633.htm</link>
@@ -62,14 +54,6 @@
       <pubDate>Fri, 25 Dec 2026 08:54:45 GMT</pubDate>
       <description>我们或许都需要重新寻找属于自己的「The Unscalable」（不可加速之物）#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。 · 额度：快讯</description>
       <category>行业动态</category>
-    </item>
-    <item>
-      <title>做了一个免费免登录的 GEO（AI 搜索可读性）在线检测工作台，顺带开源了本地 CLI / MCP 工具箱</title>
-      <link>https://www.v2ex.com/t/1267640</link>
-      <guid isPermaLink="true">https://www.v2ex.com/t/1267640</guid>
-      <pubDate>Fri, 25 Dec 2026 08:53:07 GMT</pubDate>
-      <description>线上工具（中文，免登录）： https://worthtable.com/zh/tools/geo-checker/ 英文版： https://worthtable.com/tools/geo-checker/ 开发者与徽章文档： https://worthtable.com/zh/developers/ 开源 CLI / MCP 仓库： https://github.com/wzm111/geo-kit 最近折腾自己站点的 AI 搜… · 额度：免费福利</description>
-      <category>社区线索</category>
     </item>
     <item>
       <title>阿里快乐虾米 HappyShrimp 2.0 音乐模型发布，可对音色、旋律、歌词进行精细化编辑与组合</title>
@@ -166,14 +150,6 @@
       <pubDate>Fri, 25 Dec 2026 03:37:53 GMT</pubDate>
       <description>方言也没问题 · 额度：快讯</description>
       <category>行业动态</category>
-    </item>
-    <item>
-      <title>grok 免费使用两周</title>
-      <link>https://news.google.com/rss/articles/CBMiR0FVX3lxTE16VERWSi11NGViM2RCNTRBRk41R3JFbzN4d1RTR3NaQWRvYmp1NGxsQXpNUzBCbzJBYjNmVm5CUzlONW1qcHJ3?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiR0FVX3lxTE16VERWSi11NGViM2RCNTRBRk41R3JFbzN4d1RTR3NaQWRvYmp1NGxsQXpNUzBCbzJBYjNmVm5CUzlONW1qcHJ3?oc=5</guid>
-      <pubDate>Fri, 25 Dec 2026 03:30:16 GMT</pubDate>
-      <description>LINUX DO 社区免费福利线报，点击查看原帖确认领取条件。 · 额度：免费福利</description>
-      <category>社区线索</category>
     </item>
     <item>
       <title>崇澈 Api ｜100+ 模型 · 0.1x倍，L站新用户可领取体验金，圣诞节充值多送10% 【可对公，可开票】</title>
@@ -326,6 +302,30 @@
       <pubDate>Thu, 24 Dec 2026 11:00:22 GMT</pubDate>
       <description>龙虾的一生，AI 的一年#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。 · 额度：快讯</description>
       <category>行业动态</category>
+    </item>
+    <item>
+      <title>OpenAI resumes testing model that wrote poetry and held a wedding</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident</guid>
+      <pubDate>Thu, 24 Dec 2026 10:50:37 GMT</pubDate>
+      <description>OpenAI says it is once again testing its experimental EIM-1 model &quot;under more restrictive conditions.&quot; The model was previously paused after OpenAI discovered that agents had internet access they weren&apos;t supposed to, an… · 额度：快讯</description>
+      <category>模型发布</category>
+    </item>
+    <item>
+      <title>AI is giving people an extreme case of future shock</title>
+      <link>https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/</link>
+      <guid isPermaLink="true">https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/</guid>
+      <pubDate>Thu, 24 Dec 2026 10:00:00 GMT</pubDate>
+      <description>Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Cla… · 额度：快讯</description>
+      <category>学生认证</category>
+    </item>
+    <item>
+      <title>今年最让我心动的 AI 手机，没有应用商店，连电话都打不了</title>
+      <link>https://www.ifanr.com/1704327?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign</link>
+      <guid isPermaLink="true">https://www.ifanr.com/1704327?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign</guid>
+      <pubDate>Thu, 24 Dec 2026 07:49:27 GMT</pubDate>
+      <description>AI 越无所不能，越应该成全人的自由自在。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。 · 额度：快讯</description>
+      <category>工具更新</category>
     </item>
   </channel>
 </rss>

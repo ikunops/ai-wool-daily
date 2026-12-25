@@ -289,6 +289,9 @@ test("isCommunityFreebieLead keeps real AI freebies and rejects forum noise", ()
     "官方活动GPT 1.5倍免费加速",
     // 没重置找人白嫖：非确定性可领福利
     "今天 GPT 没有重置 但是可以白嫖一个月 team 有条件的可以试试看",
+    // 工具自荐（非额度/会员羊毛，留在实时最新列表即可）
+    "年度 AI 搭子：纯本地生成你的 2026 AI 年度回忆（开源免费 / 零上传）",
+    "做了一个免费免登录的 GEO（AI 搜索可读性）在线检测工作台，顺带开源了本地 CLI / MCP 工具箱",
     // 版块落地页
     "使用 福利羊毛 标记的话题 - LINUX DO",
   ];
