@@ -5,7 +5,7 @@
     <link>https://ikunops.github.io/ai-wool-daily/</link>
     <description>每小时自动汇总全球与国内的 AI 免费额度、学生认证福利、新用户赠送、限时活动和第三方中转站情报。官方来源优先，社区线索单独标注风险。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 08:24:13 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 08:25:09 GMT</lastBuildDate>
     <atom:link href="https://ikunops.github.io/ai-wool-daily/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>MiniMax 在腾讯云上累计创建沙箱规模超十亿级，单日峰值超千万个</title>
@@ -14,30 +14,6 @@
       <pubDate>Fri, 25 Dec 2026 07:48:39 GMT</pubDate>
       <description>&lt;p data-vmark=&quot;474a&quot;&gt;IT之家 12 月 25 日消息，腾讯云今日发文，介绍与 MiniMax 在大模型研发领域的最新合作进展。&lt;/p&gt;&lt;p data-vmark=&quot;f6c1&quot;&gt;腾讯云表示，今年随着 MiniMax 从 M2.5 一路迭代至 M4，在这几代大模型的后训练过程中，MiniMax 在腾讯云上累计创建的沙箱规模超过十亿级。&lt;strong&gt;最多的一天，创建了超过上千万个&lt;/strong&gt;。&lt;/p&gt;&lt;bloc… · 额度：快讯</description>
       <category>模型发布</category>
-    </item>
-    <item>
-      <title>腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速</title>
-      <link>https://www.qbitai.com/2026/12/519501.html</link>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519501.html</guid>
-      <pubDate>Fri, 25 Dec 2026 07:33:54 GMT</pubDate>
-      <description>腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速 · 额度：快讯</description>
-      <category>模型发布</category>
-    </item>
-    <item>
-      <title>卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究</title>
-      <link>https://www.qbitai.com/2026/12/519486.html</link>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519486.html</guid>
-      <pubDate>Fri, 25 Dec 2026 07:27:55 GMT</pubDate>
-      <description>Adam之父也差点丢饭碗 · 额度：快讯</description>
-      <category>研究前沿</category>
-    </item>
-    <item>
-      <title>谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了</title>
-      <link>https://www.qbitai.com/2026/12/519467.html</link>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519467.html</guid>
-      <pubDate>Fri, 25 Dec 2026 07:24:56 GMT</pubDate>
-      <description>脏数据清洗、网页开发一句话搞定 · 额度：快讯</description>
-      <category>政策监管</category>
     </item>
     <item>
       <title>无限量免费使用 gpt-6.3-astra</title>
@@ -325,6 +301,30 @@
       <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes</guid>
       <pubDate>Thu, 24 Dec 2026 13:08:03 GMT</pubDate>
       <description>An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that… · 额度：快讯</description>
+      <category>模型发布</category>
+    </item>
+    <item>
+      <title>The night sky is not your server farm</title>
+      <link>https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky</link>
+      <guid isPermaLink="true">https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what&apos;s the solution? Why not just blast the data centers where no one is… · 额度：快讯</description>
+      <category>工具更新</category>
+    </item>
+    <item>
+      <title>我不再养虾了，因为所有 AI 都越来越像龙虾了</title>
+      <link>https://www.ifanr.com/1704413?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign</link>
+      <guid isPermaLink="true">https://www.ifanr.com/1704413?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign</guid>
+      <pubDate>Thu, 24 Dec 2026 11:00:22 GMT</pubDate>
+      <description>龙虾的一生，AI 的一年#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。 · 额度：快讯</description>
+      <category>行业动态</category>
+    </item>
+    <item>
+      <title>OpenAI resumes testing model that wrote poetry and held a wedding</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident</guid>
+      <pubDate>Thu, 24 Dec 2026 10:50:37 GMT</pubDate>
+      <description>OpenAI says it is once again testing its experimental EIM-1 model &quot;under more restrictive conditions.&quot; The model was previously paused after OpenAI discovered that agents had internet access they weren&apos;t supposed to, an… · 额度：快讯</description>
       <category>模型发布</category>
     </item>
   </channel>
