@@ -258,7 +258,7 @@
 
   function itemKindLabel(item) {
     if (item.type === "news") return "快讯";
-    if (item.type === "community") return "线索";
+    if (item.type === "community") return item.value && item.value !== "线索" ? item.value : "线索";
     return item.value || "福利";
   }
 

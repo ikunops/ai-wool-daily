@@ -154,11 +154,19 @@ function htmlToText(html) {
   const safe = String(html)
     .replace(/<script[\s\S]*?<\/script>/gi, " ")
     .replace(/<style[\s\S]*?<\/style>/gi, " ");
-  return cheerio.load(`<div>${safe}</div>`)("div")
+  let text = cheerio.load(`<div>${safe}</div>`)("div")
     .first()
     .text()
-    .replace(/\s+/g, " ")
     .trim();
+  // Google News RSS escapes its inner HTML (&lt;a ...&gt; &amp;nbsp;), so a
+  // single cheerio pass returns literal "<a ...>" strings. Unescape and strip
+  // tags a second time when escaped tags are present.
+  if (/&lt;\s*\/?\s*[a-z]/i.test(safe) || /&nbsp;|&#160;/i.test(safe)) {
+    text = cheerio.load(`<div>${text}</div>`)("div")
+      .first()
+      .text();
+  }
+  return text.replace(/\s+/g, " ").trim();
 }
 
 function textOf(value) {
@@ -781,8 +789,24 @@ async function collectGoogleNews(query) {
     if (query.deal && !query.community && !titleDeal) continue;
     if (query.community && !communityLike) continue;
     const isCommunity = Boolean(query.community);
+    const displaySource = isCommunity && isForumSource
+      ? rawSourceName.replace(/\s+/g, " ").trim()
+      : raw.sourceName || "Google News";
+    let summaryText = raw.description || "";
+    if (isCommunity) {
+      const plainDesc = htmlToText(summaryText)
+        .replace(new RegExp(escapeRegExp(titleWithoutSource), "gi"), "")
+        .replace(/福利羊毛|搞七捻三|资源荟萃|开发调优/g, " ")
+        .replace(new RegExp(escapeRegExp(displaySource), "gi"), " ")
+        .replace(/google\s*news/gi, " ")
+        .replace(/[\s|·\-—_]+/g, "")
+        .trim();
+      if (plainDesc.length < 6) {
+        summaryText = `${displaySource} 社区免费福利线报，点击查看原帖确认领取条件。`;
+      }
+    }
     const item = makeAutoItem({
-      raw: { ...raw, title: titleWithoutSource },
+      raw: { ...raw, title: titleWithoutSource, description: summaryText },
       source: { name: "Google News", sourceType: "media" },
       type: isCommunity ? "community" : offerLike ? "offer" : "news",
       category: query.category || null,
