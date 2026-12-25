@@ -15,6 +15,7 @@ import {
   cleanCommunityTitle,
   inferBenefitValue,
   htmlToText,
+  relayMirrorUrls,
 } from "../scripts/update.mjs";
 
 async function makeTempDir(t) {
@@ -330,4 +331,178 @@ test("inferBenefitValue extracts concrete freebie amounts for cards", () => {
   assert.equal(inferBenefitValue("客户端 GPT-4o 免费用，留 ID 送 3.5 元体验额度"), "送 3.5 元");
   assert.equal(inferBenefitValue("赠送2周grok bot"), "免费 2 周");
   assert.equal(inferBenefitValue("GPT Business 标准席位首月$0"), "首月免费");
+});
+
+function relayMarkdown(prefix, count = 6) {
+  const rows = Array.from({ length: count }, (_, i) => {
+    const n = i + 1;
+    return `| [${prefix}${n} 公益站](https://relay-${prefix}-${n}.example.com/reg?aff=abc123) | 正常 | \`relay-${n}.example.com\` | 注册送 $10 额度 | GPT-4o | 2026-12-25 |`;
+  });
+  return [
+    "| 站点 | 状态 | 域名 | 赠额 | 模型 | 更新日期 |",
+    "| --- | --- | --- | --- | --- | --- |",
+    ...rows,
+    "",
+  ].join("\n");
+}
+
+function assertRelayContract(relays) {
+  assert.ok(relays.length >= 5, `expected >= 5 relays, got ${relays.length}`);
+  const names = new Set();
+  for (const relay of relays) {
+    assert.equal(relay.risk, "high");
+    assert.match(relay.sourceUrl, /^https:\/\/github\.com\//);
+    assert.ok(!/[?&](aff|ref|invite|inviteCode)=/i.test(relay.sourceUrl));
+    assert.ok(relay.name && relay.claim);
+    const key = relay.name.toLowerCase();
+    assert.ok(!names.has(key), `duplicate relay name ${relay.name}`);
+    names.add(key);
+  }
+}
+
+test("relayMirrorUrls maps GitHub raw URLs to working mirrors and ignores other URLs", () => {
+  const mirrors = relayMirrorUrls("https://raw.githubusercontent.com/jliushi/ai-relay/main/README.md");
+  assert.deepEqual(mirrors, [
+    "https://cdn.jsdelivr.net/gh/jliushi/ai-relay@main/README.md",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/jliushi/ai-relay/main/README.md",
+  ]);
+  assert.deepEqual(relayMirrorUrls("https://example.com/feed.xml"), []);
+  assert.deepEqual(relayMirrorUrls(""), []);
+});
+
+test("runUpdate falls back to relay mirrors when raw.githubusercontent.com returns 503 or bad table", async (t) => {
+  for (const rawMode of ["throw503", "badTable"]) {
+    const dataDir = await makeTempDir(t);
+    const nowIso = "2026-12-25T04:00:00.000Z";
+    const baseMock = makeMockFetch({}, nowIso);
+    const mirrorHits = [];
+    const site = await runUpdate({
+      dataDir,
+      now: nowIso,
+      minHealthySources: 3,
+      fetchText: async (url, options) => {
+        const host = new URL(url).hostname;
+        if (host === "raw.githubusercontent.com") {
+          if (rawMode === "throw503") throw new Error("HTTP 503");
+          return "<html>503 Service Unavailable</html>";
+        }
+        if (host === "cdn.jsdelivr.net" || host === "gh-proxy.com") {
+          mirrorHits.push(url);
+          return url.includes("jliushi")
+            ? relayMarkdown("甲", 4)
+            : relayMarkdown("乙", 6);
+        }
+        return baseMock(url, options);
+      },
+    });
+    assert.ok(mirrorHits.some((u) => u.startsWith("https://cdn.jsdelivr.net/")), "mirror was queried");
+    assertRelayContract(site.relays);
+    assert.equal(site.meta.stats.relays, site.relays.length);
+  }
+});
+
+test("runUpdate backfills relays from previous snapshot when raw and mirrors all fail with 503", async (t) => {
+  const dataDir = await makeTempDir(t);
+  const nowIso = "2026-12-25T04:00:00.000Z";
+  const seedRelays = Array.from({ length: 7 }, (_, i) => ({
+    id: `relay-prev-${i + 1}`,
+    name: `历史公益站${i + 1}`,
+    claim: `注册送 $${10 + i} 额度`,
+    source: "AI 公益站清单",
+    sourceUrl: "https://github.com/jliushi/ai-relay",
+    risk: "high",
+    url: `https://prev-relay-${i + 1}.example.com`,
+  }));
+  // Seed a pre-existing data/site.json (previous good snapshot).
+  const first = await runUpdate({
+    dataDir,
+    now: nowIso,
+    minHealthySources: 3,
+    fetchText: makeMockFetch({}, nowIso),
+  });
+  assert.equal(first.relays.length, 0);
+  const seeded = { ...first, relays: seedRelays };
+  await fs.writeFile(path.join(dataDir, "site.json"), JSON.stringify(seeded), "utf8");
+
+  const laterIso = "2026-12-25T05:00:00.000Z";
+  const laterBase = makeMockFetch({}, laterIso);
+  const site = await runUpdate({
+    dataDir,
+    now: laterIso,
+    minHealthySources: 3,
+    fetchText: async (url, options) => {
+      const host = new URL(url).hostname;
+      if (
+        host === "raw.githubusercontent.com" ||
+        host === "cdn.jsdelivr.net" ||
+        host === "gh-proxy.com"
+      ) {
+        throw new Error("HTTP 503");
+      }
+      return laterBase(url, options);
+    },
+  });
+  assert.equal(site.meta.updatedAt, laterIso, "update still succeeds and refreshes timestamp");
+  assertRelayContract(site.relays);
+  assert.deepEqual(
+    site.relays.map((r) => r.name),
+    seedRelays.map((r) => r.name),
+    "previous relay entries keep their fields and order",
+  );
+});
+
+test("runUpdate merges partial live relays with previous snapshot without duplicates", async (t) => {
+  const dataDir = await makeTempDir(t);
+  const nowIso = "2026-12-25T04:00:00.000Z";
+  const first = await runUpdate({
+    dataDir,
+    now: nowIso,
+    minHealthySources: 3,
+    fetchText: makeMockFetch({}, nowIso),
+  });
+  const seedRelays = Array.from({ length: 6 }, (_, i) => ({
+    id: `relay-prev-${i + 1}`,
+    name: i === 0 ? "重叠站点 (备用)" : `历史站点${i + 1}`,
+    claim: "注册送 $20 额度",
+    source: "AI 公益站清单",
+    sourceUrl: "https://github.com/jliushi/ai-relay",
+    risk: "high",
+  }));
+  await fs.writeFile(
+    path.join(dataDir, "site.json"),
+    JSON.stringify({ ...first, relays: seedRelays }),
+    "utf8",
+  );
+
+  const laterIso = "2026-12-25T05:00:00.000Z";
+  const laterBase = makeMockFetch({}, laterIso);
+  const site = await runUpdate({
+    dataDir,
+    now: laterIso,
+    minHealthySources: 3,
+    fetchText: async (url, options) => {
+      const u = new URL(url);
+      if (u.hostname === "raw.githubusercontent.com" && u.pathname.includes("panxunying")) {
+        // Live source yields 2 items; "重叠站点" normalizes to the same key as snapshot item 0.
+        return [
+          "| 站点 | 状态 | 域名 | 赠额 | 模型 | 更新日期 |",
+          "| --- | --- | --- | --- | --- | --- |",
+          "| [重叠站点](https://live-dup.example.com) | 正常 | `live-dup.example.com` | 送 $5 额度 | GPT-4o | 2026-12-25 |",
+          "| [新发现甲站](https://live-new.example.com) | 正常 | `live-new.example.com` | 送 $8 额度 | GPT-4o | 2026-12-25 |",
+          "",
+        ].join("\n");
+      }
+      if (
+        u.hostname === "raw.githubusercontent.com" ||
+        u.hostname === "cdn.jsdelivr.net" ||
+        u.hostname === "gh-proxy.com"
+      ) {
+        throw new Error("HTTP 503");
+      }
+      return laterBase(url, options);
+    },
+  });
+  assertRelayContract(site.relays);
+  assert.deepEqual(site.relays.slice(0, 2).map((r) => r.name), ["重叠站点", "新发现甲站"], "live items are kept first");
+  assert.equal(site.relays.filter((r) => r.name.startsWith("重叠站点")).length, 1, "duplicate normalized name not backfilled");
 });

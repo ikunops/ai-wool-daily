@@ -1002,8 +1002,26 @@ function columnIndex(header, names) {
   return -1;
 }
 
-async function collectRelays(source) {
-  const markdown = await fetchText(source.url);
+// Fallback mirrors for raw.githubusercontent.com files (used only when the
+// primary raw URL fails or yields an unusable table, so healthy runs add 0
+// extra requests). Verified to serve identical README bytes.
+export function relayMirrorUrls(url) {
+  const match = String(url || "").match(
+    /^https:\/\/raw\.githubusercontent\.com\/([^/]+)\/([^/]+)\/([^/]+)\/(.+)$/,
+  );
+  if (!match) return [];
+  const [, owner, repo, branch, filePath] = match;
+  return [
+    `https://cdn.jsdelivr.net/gh/${owner}/${repo}@${branch}/${filePath}`,
+    `https://gh-proxy.com/${url}`,
+  ];
+}
+
+// A real relay list README always has at least a couple of rows; fewer means
+// the response was empty, truncated, or an HTML error/placeholder page.
+const MIN_RELAYS_PER_SOURCE = 2;
+
+function parseRelaysFromMarkdown(markdown, source) {
   const tables = parseMarkdownTable(markdown);
   const relays = [];
   for (const table of tables) {
@@ -1064,6 +1082,47 @@ async function collectRelays(source) {
     if (relays.length >= (source.maxItems || 10)) break;
   }
   return relays;
+}
+
+async function collectRelays(source) {
+  const candidates = [source.url, ...relayMirrorUrls(source.url)];
+  let lastError = null;
+  let bestRelays = [];
+  for (let i = 0; i < candidates.length; i += 1) {
+    const url = candidates[i];
+    try {
+      const markdown = await fetchText(url, i === 0 ? undefined : { timeout: 12000 });
+      const parsed = parseRelaysFromMarkdown(markdown, source);
+      if (parsed.length >= MIN_RELAYS_PER_SOURCE) {
+        if (i > 0) {
+          console.warn(`[relay] ${source.name}: 已从镜像源恢复 (${new URL(url).hostname})`);
+        }
+        return parsed;
+      }
+      if (parsed.length > bestRelays.length) bestRelays = parsed;
+    } catch (error) {
+      lastError = error;
+    }
+  }
+  if (bestRelays.length > 0) return bestRelays;
+  if (lastError) throw lastError;
+  return bestRelays;
+}
+
+function isSafeRelaySourceUrl(value) {
+  return (
+    typeof value === "string" &&
+    value.startsWith("https://github.com/") &&
+    !/[?&](aff|ref|invite|inviteCode)=/i.test(value)
+  );
+}
+
+function normalizeRelaySourceUrl(relay) {
+  if (isSafeRelaySourceUrl(relay?.sourceUrl)) return relay.sourceUrl;
+  const matched = relaySources.find(
+    (source) => source.name === relay?.source || source.id === relay?.source,
+  );
+  return matched && isSafeRelaySourceUrl(matched.repoUrl) ? matched.repoUrl : null;
 }
 
 async function mapLimit(items, limit, worker) {
@@ -1461,15 +1520,41 @@ async function runUpdateInner({
   const limitedNews = news.slice(0, 70);
   const limitedCommunity = community.slice(0, 24);
 
-  // Relays: dedupe by domain/name, cap total.
+  // Relays: dedupe by domain/name, cap total. If live upstreams returned fewer
+  // than 5 usable leads (e.g. raw.githubusercontent.com outage or truncated
+  // README), backfill from the previous good snapshot so the section never
+  // collapses during a transient outage.
   const seenRelays = new Set();
   const relays = [];
-  for (const relay of allRelays) {
+  const pushRelay = (relay) => {
+    if (!relay || typeof relay.name !== "string" || !relay.name.trim()) return;
+    if (typeof relay.claim !== "string" || !relay.claim.trim()) return;
     const key = normalizeTitle(relay.name);
-    if (seenRelays.has(key)) continue;
+    if (!key || seenRelays.has(key)) return;
+    const sourceUrl = normalizeRelaySourceUrl(relay);
+    if (!sourceUrl) return;
     seenRelays.add(key);
-    relays.push(relay);
+    relays.push({ ...relay, sourceUrl, risk: "high" });
+  };
+  for (const relay of allRelays) {
+    pushRelay(relay);
     if (relays.length >= 20) break;
+  }
+  if (
+    relays.length < 5 &&
+    Array.isArray(previousSite?.relays) &&
+    previousSite.relays.length >= relays.length
+  ) {
+    const before = relays.length;
+    for (const relay of previousSite.relays) {
+      pushRelay(relay);
+      if (relays.length >= 20) break;
+    }
+    if (relays.length > before) {
+      console.warn(
+        `[relay] 实时源仅 ${before} 条，已从上次快照回补 ${relays.length - before} 条公益站线索`,
+      );
+    }
   }
 
   const items = [...limitedOffers, ...limitedNews, ...limitedCommunity];
