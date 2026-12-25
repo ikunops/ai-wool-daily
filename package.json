@@ -3,12 +3,13 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "AI 羊毛日报：每天自动汇总全球与国内的 AI 免费额度、学生福利和社区中转站情报。",
+  "description": "AI 羊毛日报：每小时自动汇总全球与国内的 AI 免费额度、学生福利和社区中转站情报。",
   "scripts": {
     "update": "node scripts/update.mjs",
     "build": "node scripts/build-site.mjs",
+    "start": "node scripts/serve.mjs",
     "preview": "node scripts/serve.mjs",
-    "test": "node --test tests/content.test.mjs tests/site-data.test.mjs"
+    "test": "node --test tests/*.test.mjs"
   },
   "dependencies": {
     "cheerio": "^1.0.0",

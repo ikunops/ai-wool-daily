@@ -1,7 +1,8 @@
 import fs from "node:fs/promises";
+import { constants as fsConstants } from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
-import { fileURLToPath } from "node:url";
+import { fileURLToPath, pathToFileURL } from "node:url";
 import * as cheerio from "cheerio";
 import { XMLParser } from "fast-xml-parser";
 import {
@@ -13,7 +14,6 @@ import {
   relaySources,
   AI_KEYWORDS,
   DEAL_KEYWORDS,
-  STRONG_DEAL_KEYWORDS,
   COMMUNITY_KEYWORDS,
   COMMUNITY_STRONG_KEYWORDS,
   CATEGORY_LABELS,
@@ -22,10 +22,15 @@ import {
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DATA_DIR = path.join(ROOT, "data");
 const CONTENT_DIR = path.join(ROOT, "content");
-const NOW = new Date();
 const UA =
   "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 " +
   "(KHTML, like Gecko) Chrome/131.0 Safari/537.36 AIWoolDaily/1.0";
+
+function validIso(value) {
+  if (value == null || value === "") return null;
+  const time = new Date(value).getTime();
+  return Number.isFinite(time) ? new Date(time).toISOString() : null;
+}
 
 function normalizeSourceName(name) {
   return String(name || "")
@@ -59,7 +64,11 @@ const EXPLAINER_PATTERN =
   /(到底是什么|是什么|全解析|盘点|指南|教程|攻略|如何|怎么|为什么|一文|拆解|生命周期|报错|排查|安全指南|应用实践|全场景|全指南|使用建议|概念|获取方式|全流程解析|全攻略|深度解析|选型|甄别)/;
 
 const OFFER_EXCLUDE_PATTERN =
-  /(到头了|好日子|时代|为何|为什么|如何|怎么|盘点|指南|教程|攻略|全解析|全攻略|全场景|全指南|使用建议|概念|获取方式|深度解析|选型|甄别|报告|分析|评论|时评|观察|背后|意味着|影响|判刑|监控|网站|日报|第\s*\d+\s*期|收费细则|限额|收紧|免费端|别人家|多香|值不值|能干什么|开始|结束|退场|洗牌|真相|揭秘|横评|对比|排行|排行榜|一览|汇总|合集|大全|手册|FAQ|问答|解读|拆解|生命周期|报错|排查|安全指南|应用实践|发布|推出|上线|开源|融资|财报|收购|合作|签约|大会|峰会|论坛|演讲|访谈|专访|托底|高校|大学|学校|教育|every|guide|list|roundup|review|comparison|explained)/i;
+  /(到头了|好日子|时代|为何|为什么|如何|怎么|盘点|指南|教程|攻略|全解析|全攻略|全场景|全指南|使用建议|概念|获取方式|深度解析|选型|甄别|报告|分析|评论|时评|观察|背后|意味着|影响|判刑|监控|网站|日报|第\s*\d+\s*期|收费细则|限额|收紧|免费端|别人家|多香|值不值|能干什么|开始|结束|退场|洗牌|真相|揭秘|横评|对比|排行|排行榜|一览|汇总|合集|大全|手册|FAQ|问答|解读|拆解|生命周期|报错|排查|安全指南|应用实践|发布|推出|上线|开源|融资|财报|收购|合作|签约|大会|峰会|论坛|演讲|访谈|专访|托底|高校|大学|学校|教育|滥用|诈骗|网络犯罪|攻击|ATM|cyberattacks?|becoming\s+an?\b|are\s+becoming|becoming\s+the\b|as\s+the\s+\w+\s+(?:gives?|offers?|hands?|provides?)|gives?\s+.*\s+free\s+ai\s+credits|free\s+ai\s+credits\s+are\s+becoming|the\s+free\s+(?:ai\s+)?(?:tier|credits?)\s+(?:party|party's|is\s+(?:over|ending|dead))|免费.*(?:终结|到头|消失|成为历史)|abused|library|pools?\s+free\s+(?:llm|api)|aggregator|every|guide|list|roundup|review|comparison|explained)/i;
+
+// Vague question-style clickbait headlines ("啥岛的土特产，是免费Token啊？")
+// are explainers/commentary rather than actionable offer pages.
+const QUESTION_RHETORIC_PATTERN = /(啥|什么|哪[个里]?|为何|凭啥).{0,16}[?？]$|[啊呀呢]啊?[?？]$/;
 
 const OFFER_TITLE_PATTERNS = [
   /免费领取/,
@@ -85,6 +94,14 @@ const OFFER_TITLE_PATTERNS = [
   /giveaway|bonus|coupon|discount/i,
 ];
 
+// Specific free-quota / free-token / student-discount benefit phrasing. Generic
+// "free software" (e.g. "a free timer app") must not be filed as an AI 羊毛 offer.
+const STRICT_DEAL_PATTERN =
+  /(?:免费|限免).{0,12}(?:token|tokens|额度|api|算力|调用|积分|词元|次数|代金券|会员|套餐)|(?:token|tokens|额度|积分|算力).{0,10}(?:免费|限免|赠送|白嫖|羊毛)|白嫖|赠送|注册送|送.{0,12}(?:token|tokens|credits?|额度|积分|词元)|免费.{0,8}(?:领取|试用|体验|使用|天|个月|年|月)|学生.{0,8}(?:优惠|免费|福利|认证|折扣)|代金券|优惠券|体验金|新用户.{0,8}(?:送|赠|免费|领|福利)|free\s+(?:[\w$-]+\s+){0,2}(?:tokens?|credits?|tier|tiers|quota|trial)|(?:tokens?|credits?)\s+(?:for\s+free|giveaway|bonus)|free\s*\$\s*\d+|\$\s*\d+\s+(?:in\s+)?free\s+credits?|giveaway|student\s+(?:discount|offer|free|plan)|\b\d+\s*(?:free\s+)?credits?\b/i;
+
+const AI_DEAL_CONTEXT_PATTERN =
+  /ai|人工智能|大模型|模型|llm|gpt|claude|gemini|grok|deepseek|qwen|千问|通义|文心|豆包|混元|kimi|glm|智谱|星火|minimax|mistral|openai|anthropic|openrouter|nvidia|英伟达|copilot|cursor|agent|智能体|算力|token|tokens|llm|gpu|推理|向量|embedding|开发者|api|中转站|公益站|云\b|阿里云|腾讯云|火山|百炼|硅基流动|魔搭|modelscope|hugging\s*face|github/i;
+
 const xmlParser = new XMLParser({
   ignoreAttributes: false,
   attributeNamePrefix: "@_",
@@ -95,6 +112,21 @@ const xmlParser = new XMLParser({
 });
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+// Overridable during runUpdate({ fetchText, now }) so tests can run offline and
+// concurrent runs are serialized by the in-process mutex below.
+let fetchTextImpl = null;
+let activeNow = null;
+const LOCK_STALE_MS = 10 * 60 * 1000;
+let inProcessRun = null;
+
+function getNowMs() {
+  return (activeNow || new Date()).getTime();
+}
+
+function getNowIso() {
+  return new Date(getNowMs()).toISOString();
+}
 
 function escapeRegExp(value) {
   return value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
@@ -189,12 +221,276 @@ function toIsoDate(value) {
   return Number.isNaN(date.getTime()) ? null : date.toISOString();
 }
 
-function isRecent(iso, days) {
+function isRecent(iso, days, nowMs = getNowMs()) {
   if (!iso) return false;
   const time = new Date(iso).getTime();
   if (Number.isNaN(time)) return false;
-  const now = NOW.getTime();
-  return time <= now + 2 * 86400 * 1000 && now - time <= days * 86400 * 1000;
+  return time <= nowMs + 2 * 86400 * 1000 && nowMs - time <= days * 86400 * 1000;
+}
+
+/**
+ * Merge newly fetched entries with the previous snapshot.
+ * - Keeps the original `firstSeenAt` (and the earliest `discoveredAt`) so hourly
+ *   runs never pretend an old link was just discovered.
+ * - Keeps publishedAt monotonic for an existing id so editors updating a feed
+ *   item's timestamp cannot bump an old story to the top of "latest".
+ */
+export function mergePreviousTimes(previousSite, items) {
+  const byId = new Map();
+  const byUrl = new Map();
+  for (const old of previousSite?.items || []) {
+    if (old?.id) byId.set(old.id, old);
+    const urlKey = old?.url ? String(old.url).split("#")[0] : "";
+    if (urlKey && !byUrl.has(urlKey)) byUrl.set(urlKey, old);
+  }
+  return items.map((item) => {
+    const prev = byId.get(item.id) || byUrl.get(String(item.url || "").split("#")[0]);
+    if (!prev) {
+      const firstSeenAt = item.firstSeenAt || item.discoveredAt || item.publishedAt;
+      return { ...item, firstSeenAt, firstSeenLabel: formatShanghai(firstSeenAt) };
+    }
+    const firstSeenAt = validIso(prev.firstSeenAt) || validIso(prev.discoveredAt) || item.firstSeenAt;
+    const prevPub = validIso(prev.publishedAt);
+    const nextPub = validIso(item.publishedAt);
+    const publishedAt = prevPub && nextPub && nextPub !== prevPub
+      ? (new Date(nextPub).getTime() > new Date(prevPub).getTime() ? prevPub : nextPub)
+      : nextPub || prevPub || item.publishedAt;
+    const discoveredAt = validIso(prev.discoveredAt) || item.discoveredAt;
+    return {
+      ...item,
+      publishedAt,
+      firstSeenAt,
+      firstSeenLabel: formatShanghai(firstSeenAt),
+      discoveredAt,
+    };
+  });
+}
+
+function effectiveTime(item) {
+  const value = item?.publishedAt || item?.firstSeenAt || item?.discoveredAt;
+  const time = value ? new Date(value).getTime() : NaN;
+  return Number.isFinite(time) ? time : 0;
+}
+
+/** Milliseconds used for "latest" ordering: original publish time first, discovery time as fallback. */
+export function itemSortTime(item) {
+  return effectiveTime(item);
+}
+
+export function sortByLatest(items) {
+  return [...(items || [])].sort((a, b) => {
+    const diff = effectiveTime(b) - effectiveTime(a);
+    if (diff !== 0) return diff;
+    const firstDiff = String(b.firstSeenAt || "").localeCompare(String(a.firstSeenAt || ""));
+    if (firstDiff !== 0) return firstDiff;
+    return (b.score || 0) - (a.score || 0) || String(a.id || "").localeCompare(String(b.id || ""));
+  });
+}
+
+function titleTokens(title) {
+  const clean = String(title || "").toLowerCase();
+  const tokens = new Set();
+  // Latin words/tokens (token, api, credits, model names) stay whole words.
+  for (const match of clean.matchAll(/[a-z0-9]{2,}/g)) tokens.add(match[0]);
+  // Chinese: run bigrams only inside pure CJK runs so mixed "免费token" does
+  // not emit noisy cross-script bigrams like "费t"/"n啊".
+  for (const run of clean.matchAll(/[一-鿿]+/g)) {
+    const text = run[0];
+    if (text.length === 1) tokens.add(text);
+    for (let i = 0; i < text.length - 1; i += 1) tokens.add(text.slice(i, i + 2));
+  }
+  return tokens;
+}
+
+// Canonical event keys for the same real-world freebie event reported under
+// very different headlines across media outlets (e.g. 黄龙岛 Token 自由岛).
+const EVENT_ANCHORS = [
+  [/黄龙岛|token\s*(?:自由岛|free)|自由岛/i, "huanglongdao-token-island"],
+];
+
+function isNearDuplicate(item, kept, keptTokens) {
+  const eventKey = (title) => {
+    for (const [re, key] of EVENT_ANCHORS) if (re.test(String(title || ""))) return key;
+    return "";
+  };
+  const anchorA = eventKey(item.title);
+  const tokens = titleTokens(item.title);
+  for (let i = 0; i < kept.length; i += 1) {
+    const other = keptTokens[i];
+    const anchorB = eventKey(kept[i].title);
+    if (anchorA && anchorB && anchorA === anchorB) return true;
+    let inter = 0;
+    for (const t of tokens) if (other.has(t)) inter += 1;
+    if (
+      tokens.size &&
+      other.size &&
+      inter >= 5 &&
+      inter / Math.min(tokens.size, other.size) >= 0.5
+    ) {
+      return true;
+    }
+  }
+  return false;
+}
+
+const QUESTION_ONLY_PATTERN =
+  /[?？]|[吗嘛]\s*[?？!！]*$|[呢么]\s*[?？]*$|有没有|请问|求助|哪里|怎么(?:领|买|办|搞|用|开|刷|弄)?|如何|为啥|为什么|开什么|用什么|哪个|哪些|求.{0,4}(?:车|渠道|链接|分享|推荐|方法)|能不能|要不要|可不可以|行不行|无法(?:购买|开通|支付|领取|领|注册)|买不了/;
+const COMMUNITY_BENEFIT_PATTERN =
+  /白嫖|免费|羊毛|赠送|注册送|可领|领取|送了|优惠码|体验金|试用|重置|(?:额度|会员|福利).{0,6}(?:送|领)|发.{0,6}(?:额度|token|福利)|(?:额度|token|福利).{0,6}(?:送|领)|free\s+(?:credit|token|quota|trial|tier)|giveaway/i;
+
+// Non-AI giveaways that frequently appear on community "福利羊毛" boards.
+const NON_AI_GIVEAWAY_PATTERN =
+  /EPIC|喜\+|喜➕|Steam|游戏|黑胶|网易云|QQ音乐|酷狗|牛奶|奶茶|肯德基|麦当劳|汉堡|话费|流量卡|手机卡|电话卡|KVM|独服|VPS|家宽|奈飞|Netflix|Disney\+?|Spotify|星之海|Win\s*11|Office/i;
+const BOARD_LANDING_PATTERN =
+  /^使用.+标记的话题|^热门.*话题$|^最新.*话题$|^(?:福利羊毛|搞七捻三|开发调优|资源荟萃|前沿快讯|人工智能)$|新的理想型社区/i;
+
+export function isQuestionOnlyTitle(title) {
+  return QUESTION_ONLY_PATTERN.test(String(title || "").trim());
+}
+
+function isNonAiGiveawayTitle(title) {
+  const value = String(title || "");
+  if (!NON_AI_GIVEAWAY_PATTERN.test(value)) return false;
+  return !AI_DEAL_CONTEXT_PATTERN.test(value);
+}
+
+/**
+ * Strip Google News trailing source label and forum board suffixes, e.g.
+ * "… - 福利羊毛 - LINUX DO" / "… - LINUX DO" / "… - NodeSeek".
+ */
+export function cleanCommunityTitle(title, sourceName = "") {
+  let value = String(title || "").replace(/\s+/g, " ").trim();
+  for (let pass = 0; pass < 3; pass += 1) {
+    if (sourceName) {
+      const suffix = new RegExp(`\\s*-\\s*${escapeRegExp(sourceName.trim())}\\s*$`, "i");
+      if (suffix.test(value)) value = value.replace(suffix, "").trim();
+    }
+    value = value
+      .replace(/\s*-\s*(?:福利羊毛|搞七捻三|资源荟萃|开发调优|前沿快讯|人工智能)\s*$/i, "")
+      .replace(/\s*-\s*第\s*\d+\s*页\s*$/i, "")
+      .replace(/\s*-\s*(?:LINUX\s*DO|NodeSeek)\s*$/i, "")
+      .trim();
+  }
+  return value.replace(/^【富可敌国】\s*/, "").trim();
+}
+
+/**
+ * Community freebie lead: mentions a free quota / giveaway / trial benefit and
+ * an AI/API context, without being a pure help question or non-AI giveaway.
+ */
+export function isCommunityFreebieLead(title, extraText = "") {
+  const clean = String(title || "").trim();
+  if (!clean) return false;
+  if (BOARD_LANDING_PATTERN.test(clean) || isNonAiGiveawayTitle(clean)) return false;
+  if (isQuestionOnlyTitle(clean)) return false;
+  // Personal quota/renewal diaries ("GPT 没有重置，我不中了" / "白嫖订阅掉了"
+  // / "0元试用的心得" / "订阅更容易通过") are not claimable freebies.
+  if (
+    /掉了|白嫖订阅|试用的心得|更容易通过|过不了的|订阅更容易|学会了|真香|好好学学|留档$|我不中了|剩余\s*\d/i.test(
+      clean,
+    )
+  ) {
+    return false;
+  }
+  if (/没有重置|没重置/.test(clean) && !/可以白嫖|免费领|教你|方法/.test(clean)) return false;
+  // Must describe an actual benefit being given (赠送/领取/免费使用/免费试用/
+  // $X credit), not merely the word "重置" or a generic "免费加速".
+  if (/重置/.test(clean) && !/送|赠|免费|领取|白嫖|credit|额度\s*\d/i.test(clean)) return false;
+  if (!/免费|白嫖|赠|送|领取|可领|\$\s*\d|credit|优惠码|体验金/i.test(clean)) return false;
+  if (!COMMUNITY_BENEFIT_PATTERN.test(clean)) return false;
+  // Filter pure explainers/risk warnings without dropping posts that say
+  // "上线送额度" / "平台发布免费福利" (OFFER_EXCLUDE_PATTERN blocks 上线/发布).
+  if (EXPLAINER_PATTERN.test(clean) && !COMMUNITY_BENEFIT_PATTERN.test(clean)) return false;
+  if (/(跑路|骗局|避雷|风控|封号|测评|评测|横向对比|收费细则|涨价|缩水|割韭菜)/.test(clean)) return false;
+  const context = `${clean} ${String(extraText || "")}`;
+  return matchesAny(context, AI_KEYWORDS) || AI_DEAL_CONTEXT_PATTERN.test(context);
+}
+
+/**
+ * Short concrete benefit label for an auto-discovered card (e.g. "$200 额度",
+ * "免费 2 周", "送 3.5 元", "$0 首月"), falling back to 免费额度 / 社区福利.
+ */
+export function inferBenefitValue(title, type = "offer") {
+  const text = String(title || "");
+  const months = text.match(/(?:首月|第一个月|1\s*个?月|一个月).{0,8}(?:\$0|0\s*元|免费)/i);
+  if (months) return "首月免费";
+  if (/\$0(?!\d)|0\s*元\s*(?:试用|体验|免费)/i.test(text)) return "$0 试用";
+  const moneyCredit = text.match(/\$\s*(\d+(?:\.\d+)?)\s*(?:免费|free|Cloud\s+Credit|credits?|额度)?/i);
+  if (moneyCredit && Number(moneyCredit[1]) > 0 && /credit|额度|赠|送|领|free|claim/i.test(text)) {
+    return `$${moneyCredit[1]} 额度`;
+  }
+  const rmbGift = text.match(/送\s*(\d+(?:\.\d+)?)\s*(?:元|块)/);
+  if (rmbGift) return `送 ${rmbGift[1]} 元`;
+  const tokenMatch = text.match(/(\d+(?:\.\d+)?\s*[万wW亿]?)\s*(?:token|tokens|词元)/i);
+  if (tokenMatch) return `免费 ${tokenMatch[1].replace(/\s+/g, "")} Token`;
+  const duration = text.match(/免费.{0,6}?(\d+\s*(?:天|周|个月|月|年|小时))/);
+  if (duration) return `免费 ${duration[1].replace(/\s+/g, "")}`;
+  const weeks = text.match(/(\d+)\s*(?:周|周免费|weeks?)\s*(?:免费|试用)?/i);
+  if (weeks && /免费|试用|赠|送|trial/i.test(text)) return `免费 ${weeks[1]} 周`;
+  if (/优惠码/.test(text)) return "优惠码";
+  if (/体验金/.test(text)) return "送体验金";
+  if (/学生/.test(text)) return "学生优惠";
+  if (/试用|trial/i.test(text)) return type === "offer" ? "免费试用" : "限时试用";
+  if (type === "community") return "免费福利";
+  return "免费额度";
+}
+
+/**
+ * A `#featured` candidate: auto-discovered (non-curated) free-quota offers,
+ * genuine community freebie leads (not pure question/help posts), or news items
+ * whose title explicitly matches strict free-token/credit deal patterns.
+ */
+function isBenefitItem(item) {
+  if (!item || item.curated) return false;
+  const title = String(item.title || "");
+  if (isNonAiGiveawayTitle(title) || BOARD_LANDING_PATTERN.test(title)) return false;
+  if (item.type === "offer") {
+    if (item.sourceType === "community") {
+      if (isQuestionOnlyTitle(title) || isNonAiGiveawayTitle(title)) return false;
+      if (/(掉了|试用的心得|更容易通过|我不中了)/.test(title)) return false;
+      if (/没有重置|没重置/.test(title) && !/可以白嫖|免费领/.test(title)) return false;
+    }
+    return true;
+  }
+  if (item.type === "community") {
+    return isCommunityFreebieLead(title, item.summary || "");
+  }
+  if (item.type === "news") {
+    return STRICT_DEAL_PATTERN.test(title) && !EXPLAINER_PATTERN.test(title) && !OFFER_EXCLUDE_PATTERN.test(title);
+  }
+  return false;
+}
+
+/**
+ * `#featured` board:
+ * - `featured`: cross-source-deduplicated auto-discovered AI 羊毛福利线索
+ *   (offers + genuine community freebie leads + strict deal-title news),
+ *   **the whole array sorted strictly newest-first by `publishedAt`** so the
+ *   4 hero cards (`slice(0, 4)`) and any downstream slice are chronological.
+ *   Curated editor offers only backfill when fewer than 4 auto benefits exist
+ *   (still re-sorted together by time so order never breaks).
+ * - `latest`: all types (including news and curated), strictly newest-first by
+ *   `publishedAt` (never `firstSeenAt`/`discoveredAt`).
+ */
+export function buildFeaturedItems(items, limit = 24) {
+  const list = Array.isArray(items) ? items : [];
+  const benefitSorted = sortByLatest(list.filter(isBenefitItem));
+  const deduped = [];
+  const tokenList = [];
+  for (const item of benefitSorted) {
+    if (isNearDuplicate(item, deduped, tokenList)) continue;
+    deduped.push(item);
+    tokenList.push(titleTokens(item.title));
+  }
+  const curatedOffers = sortByLatest(list.filter((i) => i.curated && i.type === "offer"));
+  const picked =
+    deduped.length >= 4
+      ? deduped
+      : [...deduped, ...curatedOffers.filter((c) => !deduped.some((d) => d.id === c.id))];
+  return {
+    featured: sortByLatest(picked).slice(0, limit),
+    latest: sortByLatest(list).slice(0, 24),
+  };
 }
 
 function normalizeTitle(title) {
@@ -206,11 +502,24 @@ function normalizeTitle(title) {
     .trim();
 }
 
-function isOfferLike(title, sourceDetail) {
+export function isOfferLike(title, sourceDetail, extraText = "") {
   if (LOW_SIGNAL_SOURCES.has(normalizeSourceName(sourceDetail))) return false;
   if (EXPLAINER_PATTERN.test(title)) return false;
   if (OFFER_EXCLUDE_PATTERN.test(title)) return false;
-  return OFFER_TITLE_PATTERNS.some((pattern) => pattern.test(title));
+  if (BOARD_LANDING_PATTERN.test(title) || isNonAiGiveawayTitle(title)) return false;
+  if (
+    (QUESTION_RHETORIC_PATTERN.test(title) || QUESTION_ONLY_PATTERN.test(title)) &&
+    !/免费领取|注册送|立即领|现已开放/.test(title)
+  ) {
+    return false;
+  }
+  const combined = `${title} ${extraText}`;
+  if (!AI_DEAL_CONTEXT_PATTERN.test(combined)) return false;
+  if (STRICT_DEAL_PATTERN.test(title)) return true;
+  return (
+    OFFER_TITLE_PATTERNS.some((pattern) => pattern.test(title)) &&
+    /(?:token|credits?|额度|积分|算力|api)/i.test(combined)
+  );
 }
 
 function makeId(prefix, value) {
@@ -227,7 +536,7 @@ function truncate(text, max = 220) {
   return `${value.slice(0, max - 1).trim()}…`;
 }
 
-async function fetchText(url, { timeout = 22000, headers = {} } = {}) {
+async function httpFetchText(url, { timeout = 22000, headers = {} } = {}) {
   let lastError;
   for (let attempt = 0; attempt < 2; attempt += 1) {
     const controller = new AbortController();
@@ -257,6 +566,22 @@ async function fetchText(url, { timeout = 22000, headers = {} } = {}) {
   throw lastError;
 }
 
+function fetchText(url, options) {
+  return (fetchTextImpl || httpFetchText)(url, options);
+}
+
+/**
+ * Compute the next hourly refresh boundary (aligned to SITE.refreshHours /
+ * SITE.refreshMinutes, falling back to every hour on the hour).
+ */
+export function nextUpdateAt(from = new Date()) {
+  const stepMinutes =
+    (Number(SITE.refreshHours) || 0) * 60 + (Number(SITE.refreshMinutes) || 0);
+  const stepMs = Math.max(1, stepMinutes) * 60 * 1000;
+  const nowMs = from instanceof Date ? from.getTime() : new Date(from).getTime();
+  const nextMs = Math.floor(nowMs / stepMs) * stepMs + stepMs;
+  return new Date(nextMs).toISOString();
+}
 function parseFeed(xml) {
   const parsed = xmlParser.parse(xml);
   const rssItems = parsed?.rss?.channel?.item;
@@ -335,7 +660,7 @@ function makeAutoItem({
 }) {
   const title = raw.title;
   const summary = truncate(raw.description || raw.summary || title);
-  const publishedAt = raw.publishedAt || NOW.toISOString();
+  const publishedAt = raw.publishedAt || getNowIso();
   const combined = `${title} ${summary}`;
   const resolvedType = type || (community ? "community" : deal ? "offer" : "news");
   const resolvedCategory =
@@ -355,8 +680,18 @@ function makeAutoItem({
     categoryLabel: CATEGORY_LABELS[resolvedCategory] || "资讯",
     title,
     summary,
-    value: null,
-    valueNote: resolvedType === "offer" ? "自动发现 · 待核实" : null,
+    value:
+      resolvedType === "offer"
+        ? inferBenefitValue(title, "offer")
+        : resolvedType === "community"
+          ? inferBenefitValue(title, "community")
+          : "快讯",
+    valueNote:
+      resolvedType === "offer"
+        ? "自动发现 · 待核实"
+        : resolvedType === "community"
+          ? "社区线报 · 自辨风险"
+          : null,
     region: region || inferRegion(combined, "global"),
     tags: community
       ? ["社区线索", "第三方"]
@@ -371,7 +706,7 @@ function makeAutoItem({
     sourceName: source?.name || "未知来源",
     sourceDetail: sourceDetail || null,
     sourceType: resolvedSourceType,
-    verified: resolvedSourceType === "official" ? true : false,
+    verified: resolvedType === "news" && resolvedSourceType === "official",
     verifiedAt: null,
     featured: null,
     risk: community ? "high" : resolvedSourceType === "official" ? "low" : "medium",
@@ -383,14 +718,16 @@ function makeAutoItem({
         ? "自动抓取的优惠线索，领取前请以官方页面为准。"
         : null,
     publishedAt,
-    discoveredAt: NOW.toISOString(),
+    discoveredAt: getNowIso(),
     curated: false,
   };
 }
 
 async function collectRssSource(source) {
   const xml = await fetchText(source.url);
-  const rawItems = parseFeed(xml);
+  const rawItems = [...parseFeed(xml)].sort(
+    (a, b) => (new Date(b.publishedAt || 0).getTime() || 0) - (new Date(a.publishedAt || 0).getTime() || 0),
+  );
   const items = [];
   for (const raw of rawItems) {
     const combined = `${raw.title} ${raw.description}`;
@@ -400,7 +737,7 @@ async function collectRssSource(source) {
       makeAutoItem({
         raw,
         source,
-        type: "news",
+        type: isOfferLike(raw.title, source.name, raw.description) ? "offer" : "news",
         category: null,
         region: source.region || "global",
         deal: false,
@@ -418,36 +755,48 @@ async function collectGoogleNews(query) {
     query.q,
   )}&hl=${query.hl}&gl=${query.gl}&ceid=${query.ceid}`;
   const xml = await fetchText(url);
-  const rawItems = parseFeed(xml);
+  const rawItems = [...parseFeed(xml)].sort(
+    (a, b) => (new Date(b.publishedAt || 0).getTime() || 0) - (new Date(a.publishedAt || 0).getTime() || 0),
+  );
   const items = [];
+  const maxAgeDays = query.maxAgeDays || (query.community ? 7 : 90);
+  const maxItems = query.maxItems || 10;
   for (const raw of rawItems) {
-    const combined = `${raw.title} ${raw.description}`;
-    if (!isRecent(raw.publishedAt, 90)) continue;
-    const titleWithoutSource = raw.sourceName && raw.title.endsWith(` - ${raw.sourceName}`)
-      ? raw.title.slice(0, -` - ${raw.sourceName}`.length)
-      : raw.title;
-    const sourceName = raw.sourceName || "Google News";
+    if (!isRecent(raw.publishedAt, maxAgeDays)) continue;
+    const titleWithoutSource = cleanCommunityTitle(raw.title, raw.sourceName);
+    const combined = `${titleWithoutSource} ${raw.description || ""}`;
+    const rawSourceName = String(raw.sourceName || "").trim();
+    const isForumSource = /linux\.do|nodeseek/i.test(rawSourceName);
+    const sourceName = rawSourceName || "Google News";
     if (LOW_SIGNAL_SOURCES.has(normalizeSourceName(sourceName))) continue;
-    const titleDeal = matchesAny(titleWithoutSource, STRONG_DEAL_KEYWORDS);
-    const titleCommunity = matchesAny(titleWithoutSource, COMMUNITY_STRONG_KEYWORDS);
+    if (isNonAiGiveawayTitle(titleWithoutSource) || BOARD_LANDING_PATTERN.test(titleWithoutSource)) continue;
+    const offerLike = isOfferLike(titleWithoutSource, sourceName, raw.description);
+    const titleDeal = offerLike;
+    const communityLike = query.community
+      ? isCommunityFreebieLead(titleWithoutSource, combined) ||
+        (matchesAny(titleWithoutSource, COMMUNITY_STRONG_KEYWORDS) &&
+          !isQuestionOnlyTitle(titleWithoutSource) &&
+          (matchesAny(combined, AI_KEYWORDS) || AI_DEAL_CONTEXT_PATTERN.test(combined)))
+      : false;
     if (query.deal && !query.community && !titleDeal) continue;
-    if (query.community && !titleCommunity) continue;
+    if (query.community && !communityLike) continue;
     const isCommunity = Boolean(query.community);
-    const offerLike = isOfferLike(titleWithoutSource, sourceName);
     const item = makeAutoItem({
       raw: { ...raw, title: titleWithoutSource },
       source: { name: "Google News", sourceType: "media" },
-      type: isCommunity ? "community" : query.deal && offerLike ? "offer" : "news",
+      type: isCommunity ? "community" : offerLike ? "offer" : "news",
       category: query.category || null,
       region: query.region || "global",
-      deal: Boolean(query.deal),
+      deal: isCommunity ? false : Boolean(query.deal),
       community: isCommunity,
       sourceType: isCommunity ? "community" : "media",
-      sourceDetail: raw.sourceName || "Google News",
+      sourceDetail: isCommunity && isForumSource
+        ? rawSourceName.replace(/\s+/g, " ").trim()
+        : raw.sourceName || "Google News",
       score: isCommunity ? 38 : query.deal ? 50 : 40,
     });
     items.push(item);
-    if (items.length >= 10) break;
+    if (items.length >= maxItems) break;
   }
   return items;
 }
@@ -455,7 +804,7 @@ async function collectGoogleNews(query) {
 async function collectHackerNews(query) {
   const url = `https://hn.algolia.com/api/v1/search_by_date?query=${encodeURIComponent(
     query.q,
-  )}&tags=story&hitsPerPage=20`;
+  )}&tags=story&hitsPerPage=30`;
   const json = JSON.parse(await fetchText(url));
   const hits = Array.isArray(json?.hits) ? json.hits : [];
   const items = [];
@@ -465,10 +814,11 @@ async function collectHackerNews(query) {
       hit.url || `https://news.ycombinator.com/item?id=${encodeURIComponent(hit.objectID || "")}`;
     if (!title || !link) continue;
     const publishedAt = toIsoDate(hit.created_at);
-    if (!isRecent(publishedAt, 120)) continue;
+    if (!isRecent(publishedAt, 45)) continue;
     const description = htmlToText(hit.story_text || "");
     const combined = `${title} ${description}`;
-    if (!isOfferLike(title, "Hacker News")) continue;
+    const offerLike = isOfferLike(title, "Hacker News", description);
+    if (!offerLike) continue;
     items.push(
       makeAutoItem({
         raw: {
@@ -479,10 +829,10 @@ async function collectHackerNews(query) {
           sourceName: "Hacker News",
         },
         source: { name: "Hacker News", sourceType: "media" },
-        type: "news",
+        type: "offer",
         category: query.category || null,
         region: query.region || "global",
-        deal: false,
+        deal: true,
         sourceType: "media",
         sourceDetail: "Hacker News",
         score: 40,
@@ -494,17 +844,19 @@ async function collectHackerNews(query) {
 }
 
 async function collectCommunitySource(source) {
+  const maxAgeDays = source.maxAgeDays || 14;
   if (source.type === "json-v2ex") {
     const json = JSON.parse(await fetchText(source.url));
     const topics = Array.isArray(json) ? json : [];
     const items = [];
     for (const topic of topics) {
-      const title = cleanTitle(topic?.title);
+      const title = cleanCommunityTitle(topic?.title, "V2EX");
       const description = htmlToText(topic?.content || "");
       const combined = `${title} ${description}`;
       const publishedAt = toIsoDate(topic?.created);
-      if (!title || !isRecent(publishedAt, 45)) continue;
-      if (!matchesAny(title, COMMUNITY_STRONG_KEYWORDS)) continue;
+      if (!title || !isRecent(publishedAt, maxAgeDays)) continue;
+      if (isQuestionOnlyTitle(title) || isNonAiGiveawayTitle(title)) continue;
+      if (!isCommunityFreebieLead(title, description)) continue;
       if (!matchesAny(combined, AI_KEYWORDS) && !/api|token|gpt|claude|gemini|deepseek/i.test(combined)) {
         continue;
       }
@@ -534,18 +886,25 @@ async function collectCommunitySource(source) {
   }
 
   const xml = await fetchText(source.url);
-  const rawItems = parseFeed(xml);
+  const rawItems = [...parseFeed(xml)].sort(
+    (a, b) => (new Date(b.publishedAt || 0).getTime() || 0) - (new Date(a.publishedAt || 0).getTime() || 0),
+  );
   const items = [];
   for (const raw of rawItems) {
     const combined = `${raw.title} ${raw.description}`;
-    if (!isRecent(raw.publishedAt, 45)) continue;
-    if (!matchesAny(raw.title, COMMUNITY_STRONG_KEYWORDS)) continue;
-    if (!matchesAny(combined, AI_KEYWORDS) && !/api|token|gpt|claude|gemini|deepseek/i.test(combined)) {
+    if (!isRecent(raw.publishedAt, maxAgeDays)) continue;
+    const isV2exAtom = source.type === "v2ex-atom";
+    const link = isV2exAtom ? String(raw.link || "").split("#")[0] : raw.link;
+    if (!link) continue;
+    const title = cleanCommunityTitle(raw.title, source.name);
+    if (BOARD_LANDING_PATTERN.test(title) || isNonAiGiveawayTitle(title)) continue;
+    if (!isCommunityFreebieLead(title, raw.description)) continue;
+    if (!matchesAny(`${title} ${raw.description}`, AI_KEYWORDS) && !/api|token|gpt|claude|gemini|deepseek/i.test(combined)) {
       continue;
     }
     items.push(
       makeAutoItem({
-        raw,
+        raw: { ...raw, title, link },
         source: { ...source, sourceType: "community" },
         type: "community",
         category: "community",
@@ -554,7 +913,7 @@ async function collectCommunitySource(source) {
         community: true,
         sourceType: "community",
         sourceDetail: source.name,
-        score: 36,
+        score: 40,
       }),
     );
     if (items.length >= (source.maxItems || 20)) break;
@@ -685,19 +1044,6 @@ async function mapLimit(items, limit, worker) {
   return results;
 }
 
-function nextUpdateAt() {
-  const now = new Date();
-  const shanghai = new Date(now.getTime() + 8 * 3600 * 1000);
-  const year = shanghai.getUTCFullYear();
-  const month = shanghai.getUTCMonth();
-  const day = shanghai.getUTCDate();
-  let target = new Date(Date.UTC(year, month, day, SITE.updateHour - 8, SITE.updateMinute, 0));
-  if (target.getTime() <= now.getTime()) {
-    target = new Date(target.getTime() + 86400 * 1000);
-  }
-  return target.toISOString();
-}
-
 function formatShanghai(iso) {
   return new Intl.DateTimeFormat("zh-CN", {
     timeZone: "Asia/Shanghai",
@@ -706,7 +1052,7 @@ function formatShanghai(iso) {
     day: "2-digit",
     hour: "2-digit",
     minute: "2-digit",
-    hour12: false,
+    hourCycle: "h23",
   })
     .format(new Date(iso))
     .replace(/\//g, "-");
@@ -730,7 +1076,7 @@ function buildFeed(items) {
       <title>${escapeXml(item.title)}</title>
       <link>${escapeXml(item.url)}</link>
       <guid isPermaLink="true">${escapeXml(item.url)}</guid>
-      <pubDate>${new Date(item.publishedAt || NOW).toUTCString()}</pubDate>
+      <pubDate>${new Date(item.publishedAt || getNowIso()).toUTCString()}</pubDate>
       <description>${escapeXml(
         [item.summary, item.value ? `额度：${item.value}` : "", item.deadline ? `截止：${item.deadline}` : ""]
           .filter(Boolean)
@@ -747,7 +1093,7 @@ function buildFeed(items) {
     <link>${escapeXml(link)}</link>
     <description>${escapeXml(SITE.description)}</description>
     <language>zh-CN</language>
-    <lastBuildDate>${NOW.toUTCString()}</lastBuildDate>
+    <lastBuildDate>${new Date(getNowMs()).toUTCString()}</lastBuildDate>
     <atom:link href="${escapeXml(`${link}feed.xml`)}" rel="self" type="application/rss+xml" />
 ${entries}
   </channel>
@@ -756,31 +1102,57 @@ ${entries}
 }
 
 function buildSitemap() {
+  const lastmod = new Date(getNowMs()).toISOString();
   return `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>${escapeXml(SITE.pagesUrl)}</loc>
-    <lastmod>${NOW.toISOString().slice(0, 10)}</lastmod>
-    <changefreq>daily</changefreq>
+    <lastmod>${lastmod}</lastmod>
+    <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>${escapeXml(`${SITE.pagesUrl}feed.xml`)}</loc>
-    <lastmod>${NOW.toISOString().slice(0, 10)}</lastmod>
-    <changefreq>daily</changefreq>
+    <lastmod>${lastmod}</lastmod>
+    <changefreq>hourly</changefreq>
     <priority>0.6</priority>
   </url>
 </urlset>
 `;
 }
 
-async function main() {
-  await fs.mkdir(DATA_DIR, { recursive: true });
+async function writeFileAtomic(targetPath, content) {
+  const tmpPath = `${targetPath}.tmp-${process.pid}-${crypto.randomBytes(4).toString("hex")}`;
+  await fs.writeFile(tmpPath, content);
+  await fs.rename(tmpPath, targetPath);
+}
+
+async function readPreviousSite(dataDir) {
+  try {
+    return JSON.parse(await fs.readFile(path.join(dataDir, "site.json"), "utf8"));
+  } catch {
+    return null;
+  }
+}
+
+async function runUpdateInner({
+  dataDir = DATA_DIR,
+  contentDir = CONTENT_DIR,
+  minHealthySources = 3,
+  allowPartial = false,
+} = {}) {
+  await fs.mkdir(dataDir, { recursive: true });
+  const previousSite = await readPreviousSite(dataDir);
+  const previousByKey = new Map();
+  for (const old of previousSite?.items || []) {
+    if (old?.id) previousByKey.set(`id:${old.id}`, old);
+    if (old?.url) previousByKey.set(`url:${old.url.split("#")[0]}`, old);
+  }
   const [curatedOffers, curatedCommunity, guides, alerts] = await Promise.all([
-    fs.readFile(path.join(CONTENT_DIR, "offers.json"), "utf8").then(JSON.parse),
-    fs.readFile(path.join(CONTENT_DIR, "community.json"), "utf8").then(JSON.parse),
-    fs.readFile(path.join(CONTENT_DIR, "guides.json"), "utf8").then(JSON.parse),
-    fs.readFile(path.join(CONTENT_DIR, "alerts.json"), "utf8").then(JSON.parse),
+    fs.readFile(path.join(contentDir, "offers.json"), "utf8").then(JSON.parse),
+    fs.readFile(path.join(contentDir, "community.json"), "utf8").then(JSON.parse),
+    fs.readFile(path.join(contentDir, "guides.json"), "utf8").then(JSON.parse),
+    fs.readFile(path.join(contentDir, "alerts.json"), "utf8").then(JSON.parse),
   ]);
 
   const sourceRecords = [];
@@ -799,7 +1171,7 @@ async function main() {
         region: source.region,
         ok: true,
         count: items.length,
-        lastFetchedAt: NOW.toISOString(),
+        lastFetchedAt: getNowIso(),
       });
       return items;
     } catch (error) {
@@ -812,7 +1184,7 @@ async function main() {
         ok: false,
         count: 0,
         error: error.message,
-        lastFetchedAt: NOW.toISOString(),
+        lastFetchedAt: getNowIso(),
       });
       console.warn(`[feed] ${source.name}: ${error.message}`);
       return [];
@@ -834,7 +1206,7 @@ async function main() {
         region: query.region,
         ok: true,
         count: items.length,
-        lastFetchedAt: NOW.toISOString(),
+        lastFetchedAt: getNowIso(),
       });
       return items;
     } catch (error) {
@@ -847,7 +1219,7 @@ async function main() {
         ok: false,
         count: 0,
         error: error.message,
-        lastFetchedAt: NOW.toISOString(),
+        lastFetchedAt: getNowIso(),
       });
       console.warn(`[search] ${query.q}: ${error.message}`);
       return [];
@@ -869,7 +1241,7 @@ async function main() {
         region: query.region,
         ok: true,
         count: items.length,
-        lastFetchedAt: NOW.toISOString(),
+        lastFetchedAt: getNowIso(),
       });
       return items;
     } catch (error) {
@@ -882,7 +1254,7 @@ async function main() {
         ok: false,
         count: 0,
         error: error.message,
-        lastFetchedAt: NOW.toISOString(),
+        lastFetchedAt: getNowIso(),
       });
       console.warn(`[hn] ${query.q}: ${error.message}`);
       return [];
@@ -904,7 +1276,7 @@ async function main() {
         region: source.region,
         ok: true,
         count: items.length,
-        lastFetchedAt: NOW.toISOString(),
+        lastFetchedAt: getNowIso(),
       });
       return items;
     } catch (error) {
@@ -917,7 +1289,7 @@ async function main() {
         ok: false,
         count: 0,
         error: error.message,
-        lastFetchedAt: NOW.toISOString(),
+        lastFetchedAt: getNowIso(),
       });
       console.warn(`[community] ${source.name}: ${error.message}`);
       return [];
@@ -939,7 +1311,7 @@ async function main() {
         region: "global",
         ok: true,
         count: relays.length,
-        lastFetchedAt: NOW.toISOString(),
+        lastFetchedAt: getNowIso(),
       });
       return relays;
     } catch (error) {
@@ -952,7 +1324,7 @@ async function main() {
         ok: false,
         count: 0,
         error: error.message,
-        lastFetchedAt: NOW.toISOString(),
+        lastFetchedAt: getNowIso(),
       });
       console.warn(`[relay] ${source.name}: ${error.message}`);
       return [];
@@ -962,12 +1334,30 @@ async function main() {
     if (Array.isArray(result)) allRelays.push(...result);
   }
 
-  const todayMidnight = new Date(
-    `${formatShanghai(NOW.toISOString()).slice(0, 10)}T00:00:00+08:00`,
-  ).toISOString();
+  const healthyWithData = sourceRecords.filter((source) => source.ok && source.count > 0).length;
+  if (
+    !allowPartial &&
+    previousSite?.items?.length &&
+    healthyWithData < minHealthySources
+  ) {
+    throw new Error(
+      `本次抓取健康数据源过少（${healthyWithData} 个有数据，阈值 ${minHealthySources}），已保留上一次数据不覆盖。`,
+    );
+  }
+
+  const shanghaiDate = formatShanghai(getNowIso()).slice(0, 10);
+  const todayMidnight = new Date(`${shanghaiDate}T00:00:00+08:00`).toISOString();
+  const stablePublishedAt = (entry, fallbackIso) => {
+    if (entry.publishedAt && validIso(entry.publishedAt)) return validIso(entry.publishedAt);
+    const prev = previousByKey.get(`id:${entry.id || makeId("offer", entry.title)}`) ||
+      previousByKey.get(`id:${entry.id}`) ||
+      (entry.url ? previousByKey.get(`url:${entry.url.split("#")[0]}`) : null);
+    if (prev && validIso(prev.publishedAt)) return validIso(prev.publishedAt);
+    return fallbackIso;
+  };
 
   // Curated offers
-  const curated = curatedOffers.map((offer, index) => ({
+  const curated = curatedOffers.map((offer) => ({
     ...offer,
     id: offer.id || makeId("offer", offer.title),
     type: "offer",
@@ -978,15 +1368,18 @@ async function main() {
     featured: offer.featured || null,
     risk: offer.risk || "low",
     score: offer.score ?? 60,
-    publishedAt: offer.verifiedAt
+    publishedAt: stablePublishedAt(offer, offer.verifiedAt
       ? new Date(`${offer.verifiedAt}T00:00:00+08:00`).toISOString()
-      : todayMidnight,
-    discoveredAt: NOW.toISOString(),
+      : todayMidnight),
+    discoveredAt:
+      validIso(previousByKey.get(`id:${offer.id || makeId("offer", offer.title)}`)?.discoveredAt) ||
+      getNowIso(),
     curated: true,
   }));
 
-  const curatedCommunityItems = curatedCommunity.map((item, index) => ({
+  const curatedCommunityItems = curatedCommunity.map((item) => ({
     ...item,
+    id: item.id || makeId("community", item.title),
     type: "community",
     categoryLabel: CATEGORY_LABELS.community,
     sourceName: item.source,
@@ -995,8 +1388,8 @@ async function main() {
     featured: null,
     risk: "high",
     score: item.score ?? 38,
-    publishedAt: todayMidnight,
-    discoveredAt: NOW.toISOString(),
+    publishedAt: stablePublishedAt(item, todayMidnight),
+    discoveredAt: validIso(previousByKey.get(`id:${item.id || makeId("community", item.title)}`)?.discoveredAt) || getNowIso(),
     curated: true,
   }));
 
@@ -1015,19 +1408,16 @@ async function main() {
     deduped.push(item);
   }
 
-  const offers = deduped.filter((item) => item.type === "offer");
-  const news = deduped
-    .filter((item) => item.type === "news")
-    .sort((a, b) => new Date(b.publishedAt) - new Date(a.publishedAt));
-  const community = deduped
-    .filter((item) => item.type === "community")
-    .sort((a, b) => new Date(b.publishedAt) - new Date(a.publishedAt));
+  const merged = mergePreviousTimes(previousSite, deduped);
+  const offers = merged.filter((item) => item.type === "offer");
+  const news = sortByLatest(merged.filter((item) => item.type === "news"));
+  const community = sortByLatest(merged.filter((item) => item.type === "community"));
 
   // Keep the page useful, not endless.
   const limitedOffers = [
     ...offers.filter((item) => item.curated),
-    ...offers.filter((item) => !item.curated).slice(0, 20),
-  ].sort((a, b) => (b.score || 0) - (a.score || 0));
+    ...sortByLatest(offers.filter((item) => !item.curated)).slice(0, 24),
+  ];
   const limitedNews = news.slice(0, 70);
   const limitedCommunity = community.slice(0, 24);
 
@@ -1043,10 +1433,12 @@ async function main() {
   }
 
   const items = [...limitedOffers, ...limitedNews, ...limitedCommunity];
+  const sortedItems = sortByLatest(items);
+  const { featured, latest } = buildFeaturedItems(items);
   const expiring = limitedOffers.filter((item) => {
     if (!item.deadline) return false;
     const deadline = new Date(`${item.deadline}T23:59:59+08:00`).getTime();
-    return deadline >= NOW.getTime() && deadline - NOW.getTime() <= 14 * 86400 * 1000;
+    return deadline >= getNowMs() && deadline - getNowMs() <= 14 * 86400 * 1000;
   });
 
   const stats = {
@@ -1064,7 +1456,9 @@ async function main() {
     sources: sourceRecords.length,
   };
 
-  const shanghaiNow = new Date(NOW.getTime() + 8 * 3600 * 1000);
+  const nowDate = new Date(getNowMs());
+  const nowIso = getNowIso();
+  const shanghaiNow = new Date(getNowMs() + 8 * 3600 * 1000);
   const shanghaiToday = Date.UTC(
     shanghaiNow.getUTCFullYear(),
     shanghaiNow.getUTCMonth(),
@@ -1082,35 +1476,42 @@ async function main() {
       repoUrl: SITE.repoUrl,
       pagesUrl: SITE.pagesUrl,
       timezone: SITE.timezone,
-      generatedAt: NOW.toISOString(),
-      updatedAt: NOW.toISOString(),
-      updatedLabel: formatShanghai(NOW.toISOString()),
-      nextUpdateAt: nextUpdateAt(),
-      nextUpdateLabel: formatShanghai(nextUpdateAt()),
+      refreshIntervalMinutes:
+        (Number(SITE.refreshHours) || 0) * 60 + (Number(SITE.refreshMinutes) || 0) || 60,
+      generatedAt: nowIso,
+      updatedAt: nowIso,
+      updatedLabel: formatShanghai(nowIso),
+      nextUpdateAt: nextUpdateAt(nowDate),
+      nextUpdateLabel: formatShanghai(nextUpdateAt(nowDate)),
       edition: new Intl.DateTimeFormat("zh-CN", {
         timeZone: "Asia/Shanghai",
         year: "numeric",
         month: "2-digit",
         day: "2-digit",
       })
-        .format(NOW)
+        .format(nowDate)
         .replace(/\//g, "."),
       weekday: new Intl.DateTimeFormat("zh-CN", {
         timeZone: "Asia/Shanghai",
         weekday: "long",
-      }).format(NOW),
+      }).format(nowDate),
       issue: `VOL. ${String(issueNumber).padStart(3, "0")}`,
       stats,
     },
-    featured: limitedOffers
-      .filter((item) => item.featured)
-      .sort((a, b) => a.featured - b.featured)
+    // `#featured`: 4 hero cards = newest auto-discovered AI 羊毛福利 (newest first);
+    // `latest` = strict chronological feed for #latestList.
+    featured,
+    latest,
+    // Curated editor picks stay available separately for the hero card.
+    picks: limitedOffers
+      .filter((item) => item.curated && item.featured)
+      .sort((a, b) => (a.featured || 99) - (b.featured || 99))
       .slice(0, 4),
     expiring,
     offers: limitedOffers,
     news: limitedNews,
     community: limitedCommunity,
-    items,
+    items: sortedItems,
     relays,
     sources: sourceRecords,
     guides,
@@ -1118,13 +1519,13 @@ async function main() {
   };
 
   await Promise.all([
-    fs.writeFile(path.join(DATA_DIR, "site.json"), `${JSON.stringify(site, null, 2)}\n`),
-    fs.writeFile(
-      path.join(DATA_DIR, "site.js"),
+    writeFileAtomic(path.join(dataDir, "site.json"), `${JSON.stringify(site, null, 2)}\n`),
+    writeFileAtomic(
+      path.join(dataDir, "site.js"),
       `window.__SITE_DATA__ = ${JSON.stringify(site)};\n`,
     ),
-    fs.writeFile(path.join(DATA_DIR, "feed.xml"), buildFeed(items)),
-    fs.writeFile(path.join(DATA_DIR, "sitemap.xml"), buildSitemap()),
+    writeFileAtomic(path.join(dataDir, "feed.xml"), buildFeed(sortedItems)),
+    writeFileAtomic(path.join(dataDir, "sitemap.xml"), buildSitemap()),
   ]);
 
   console.log(
@@ -1135,15 +1536,130 @@ async function main() {
         sourcesOk: sourceRecords.filter((source) => source.ok).length,
         sourcesFailed: sourceRecords.filter((source) => !source.ok).length,
         relays: relays.length,
-        topPick: site.featured[0]?.title || null,
+        topFeatured: site.featured[0]?.title || null,
+        topPick: site.picks[0]?.title || null,
       },
       null,
       2,
     ),
   );
+  return site;
 }
 
-main().catch((error) => {
-  console.error(error);
-  process.exitCode = 1;
-});
+function isPidAlive(pid) {
+  if (!Number.isInteger(pid) || pid <= 0) return false;
+  try {
+    process.kill(pid, 0);
+    return true;
+  } catch (error) {
+    return error?.code !== "ESRCH";
+  }
+}
+
+async function isLockStale(lockPath) {
+  const stat = await fs.stat(lockPath);
+  if (Date.now() - stat.mtimeMs > LOCK_STALE_MS) return true;
+  try {
+    const payload = JSON.parse(await fs.readFile(lockPath, "utf8"));
+    if (Number.isInteger(payload?.pid) && payload.pid !== process.pid && !isPidAlive(payload.pid)) {
+      return true;
+    }
+  } catch {
+    // Unreadable/partial lock content: rely on mtime staleness only.
+  }
+  return false;
+}
+
+/**
+ * Acquire an exclusive cross-process update lock in `dataDir`.
+ * Returns an async `release` function, or `null` if another live run holds it.
+ * Stale locks (>10 min old or holding a dead PID) are reclaimed.
+ */
+export async function acquireUpdateLock(dataDir = DATA_DIR) {
+  await fs.mkdir(dataDir, { recursive: true });
+  const lockPath = path.join(dataDir, "update.lock");
+  const token = crypto.randomUUID();
+  for (let attempt = 0; attempt < 2; attempt += 1) {
+    try {
+      const handle = await fs.open(
+        lockPath,
+        fsConstants.O_CREAT | fsConstants.O_EXCL | fsConstants.O_WRONLY,
+        0o644,
+      );
+      await handle.writeFile(
+        JSON.stringify({ token, pid: process.pid, at: new Date().toISOString() }),
+      );
+      await handle.close();
+      return async function release() {
+        try {
+          const current = JSON.parse(await fs.readFile(lockPath, "utf8"));
+          if (current?.token === token) await fs.unlink(lockPath);
+        } catch {
+          // Already removed or reclaimed; never delete someone else's lock.
+        }
+      };
+    } catch (error) {
+      if (error?.code !== "EEXIST") throw error;
+      try {
+        if (await isLockStale(lockPath)) {
+          await fs.unlink(lockPath);
+          continue;
+        }
+      } catch {
+        // Lock disappeared concurrently: retry once.
+        continue;
+      }
+      return null;
+    }
+  }
+  return null;
+}
+
+/**
+ * Fetch all configured sources and write the site data snapshot.
+ * Serialized within the process and across processes via `update.lock`.
+ * Options (`dataDir`, `contentDir`, `fetchText`, `now`, `minHealthySources`,
+ * `allowPartial`) exist for offline tests and embedding.
+ */
+export function runUpdate(options = {}) {
+  if (inProcessRun) return inProcessRun;
+  const dataDir = options.dataDir ? path.resolve(options.dataDir) : DATA_DIR;
+  const run = (async () => {
+    const release = await acquireUpdateLock(dataDir);
+    if (!release) {
+      return { skipped: true, reason: "locked", ...(await readPreviousSite(dataDir) || {}) };
+    }
+    const prevFetch = fetchTextImpl;
+    const prevNow = activeNow;
+    try {
+      if (typeof options.fetchText === "function") fetchTextImpl = options.fetchText;
+      if (options.now != null) activeNow = new Date(options.now);
+      const site = await runUpdateInner({
+        dataDir,
+        contentDir: options.contentDir ? path.resolve(options.contentDir) : CONTENT_DIR,
+        minHealthySources: options.minHealthySources ?? 3,
+        allowPartial: Boolean(options.allowPartial),
+      });
+      return site;
+    } finally {
+      fetchTextImpl = prevFetch;
+      activeNow = prevNow;
+      await release();
+    }
+  })();
+  inProcessRun = run.finally(() => {
+    inProcessRun = null;
+  });
+  return inProcessRun;
+}
+
+const isDirectRun =
+  Boolean(process.argv[1]) &&
+  import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href;
+
+if (isDirectRun) {
+  runUpdate().catch((error) => {
+    console.error(error);
+    process.exitCode = 1;
+  });
+}

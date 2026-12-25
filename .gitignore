@@ -5,3 +5,5 @@ _site/
 Thumbs.db
 *.log
 .tmp-*
+data/update.lock
+data/update-state.json

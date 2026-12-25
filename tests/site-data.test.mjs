@@ -22,7 +22,30 @@ test("generated site data is internally consistent", async () => {
   assert.equal(site.meta.stats.news, site.news.length);
   assert.equal(site.meta.stats.community, site.community.length);
   assert.ok(site.featured.length >= 3, "expected at least 3 featured items");
-  assert.ok(site.featured.every((item) => item.curated && item.featured));
+  assert.ok(Array.isArray(site.picks), "picks (curated hero candidates) missing");
+  assert.ok(
+    site.picks.every((item) => item.curated && item.featured),
+    "picks must remain curated editor picks",
+  );
+  const featuredTimes = site.featured.map((item) =>
+    new Date(item.publishedAt || item.firstSeenAt || item.discoveredAt).getTime(),
+  );
+  for (let i = 1; i < featuredTimes.length; i += 1) {
+    assert.ok(featuredTimes[i - 1] >= featuredTimes[i], "featured items must be sorted strictly by latest time desc");
+  }
+  if (Array.isArray(site.latest)) {
+    const latestTimes = site.latest.map((i) => new Date(i.publishedAt).getTime());
+    for (let i = 1; i < latestTimes.length; i += 1) {
+      assert.ok(latestTimes[i - 1] >= latestTimes[i], "latest must be strictly sorted newest-first");
+    }
+  }
+  const autoOfferCount = site.items.filter((i) => i.type === "offer" && !i.curated).length;
+  if (autoOfferCount >= 4) {
+    assert.ok(
+      site.featured.slice(0, 4).every((i) => !i.curated && (i.type === "offer" || i.type === "community")),
+      "top 4 featured cards must be auto-discovered benefit leads when enough exist",
+    );
+  }
   assert.ok(site.relays.length >= 5, "expected relay leads");
   assert.ok(site.sources.some((source) => source.id === "openai"));
   assert.ok(site.sources.some((source) => source.id === "v2ex"));
@@ -36,7 +59,7 @@ test("items have stable ids, safe URLs, and required display fields", async () =
     assert.ok(item.id, "item id missing");
     assert.ok(!ids.has(item.id), `duplicate item id: ${item.id}`);
     ids.add(item.id);
-    for (const field of ["title", "summary", "url", "type", "category", "region", "source", "sourceType"]) {
+    for (const field of ["title", "summary", "value", "url", "type", "category", "region", "source", "sourceType"]) {
       assert.ok(item[field], `${item.id} missing ${field}`);
     }
     assert.match(item.url, /^https?:\/\//, `${item.id} has non-http url`);
@@ -80,6 +103,37 @@ test("site.js and RSS output exist and are shaped correctly", async () => {
   assert.match(feed, /<channel>/);
   assert.match(feed, /<title>AI 羊毛日报<\/title>/);
   assert.match(feed, /<item>/);
+});
+
+test("AI opportunity dashboard data is present, sourced, and internally consistent", async () => {
+  const raw = await fs.readFile(path.join(DATA_DIR, "opportunity.js"), "utf8");
+  assert.match(raw, /^\/\*[\s\S]*?\*\/\s*window\.__AI_OPPORTUNITY__ = \{/);
+  const scope = {};
+  new Function("window", raw)(scope);
+  const market = scope.__AI_OPPORTUNITY__;
+  assert.ok(market, "opportunity data missing");
+  assert.ok(market.updatedAt, "updatedAt missing");
+  assert.ok(market.note, "scope note missing");
+  assert.ok(market.kpis.length >= 3, "expected at least 3 KPIs");
+  assert.ok(market.lanes.length >= 3, "expected at least 3 opportunity lanes");
+  assert.ok(market.rows.length >= 3, "expected at least 3 industry rows");
+  assert.ok(market.trends.length >= 3, "expected at least 3 trend cards");
+  assert.ok(market.actions.length >= 2, "expected at least 2 action cards");
+  assert.ok(market.sources.length >= 3, "expected at least 3 sources");
+  const sourced = [
+    ...market.kpis,
+    ...market.lanes,
+    ...market.rows,
+    ...market.trends,
+    ...market.actions,
+    ...market.sources,
+  ];
+  for (const entry of sourced) {
+    assert.match(entry.url, /^https?:\/\//, `bad or missing source URL: ${entry.url}`);
+  }
+  for (const row of market.rows) {
+    assert.ok(row.industry && row.change && row.chance, "industry row is incomplete");
+  }
 });
 
 test("AI consumption dashboard data is present, sourced, and internally consistent", async () => {

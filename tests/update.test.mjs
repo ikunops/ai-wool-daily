@@ -1,0 +1,304 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import fs from "node:fs/promises";
+import os from "node:os";
+import path from "node:path";
+import crypto from "node:crypto";
+import {
+  runUpdate,
+  mergePreviousTimes,
+  sortByLatest,
+  nextUpdateAt,
+  isOfferLike,
+  buildFeaturedItems,
+  isCommunityFreebieLead,
+  cleanCommunityTitle,
+  inferBenefitValue,
+} from "../scripts/update.mjs";
+
+async function makeTempDir(t) {
+  const dir = await fs.mkdtemp(path.join(os.tmpdir(), "wool-update-test-"));
+  t.after(async () => {
+    await fs.rm(dir, { recursive: true, force: true }).catch(() => {});
+  });
+  return dir;
+}
+
+function rssXml(items) {
+  const body = items
+    .map(
+      (it) => `<item><title>${it.title}</title><link>${it.link}</link><description>${it.description || it.title}</description><pubDate>${new Date(it.publishedAt).toUTCString()}</pubDate></item>`,
+    )
+    .join("");
+  return `<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Mock</title>${body}</channel></rss>`;
+}
+
+function makeMockFetch(state, nowIso) {
+  return async (url) => {
+    if (state.failAll) throw new Error("network down (mock)");
+    if (url.includes("hn.algolia.com")) {
+      return JSON.stringify({
+        hits: [
+          {
+            objectID: "hn-1",
+            title: "Show HN: Free AI credits giveaway",
+            url: "https://example.com/hn-free-ai",
+            created_at: new Date(new Date(nowIso).getTime() - 20 * 60_000).toISOString(),
+            story_text: "free api credits for developers",
+          },
+        ],
+      });
+    }
+    if (url.includes("/api/topics/latest")) {
+      return JSON.stringify([]);
+    }
+    if (url.includes("raw.githubusercontent.com")) {
+      return "# mock readme\n";
+    }
+    const h = crypto.createHash("md5").update(url).digest("hex").slice(0, 6);
+    const base = new Date(nowIso).getTime();
+    const items = state.overrideItems || [
+      {
+        title: `平台${h} 限时免费领取 100 万 Token 额度`,
+        link: `https://example.com/deal-${h}`,
+        description: `免费额度详情 ${h}，新用户注册送 token`,
+        publishedAt: new Date(base - (parseInt(h, 16) % 50) * 60_000).toISOString(),
+      },
+      {
+        title: `模型厂商 ${h} 发布新一代推理模型与 API 更新`,
+        link: `https://example.com/news-${h}`,
+        description: `模型发布 ${h}`,
+        publishedAt: new Date(base - ((parseInt(h, 16) + 7) % 120) * 60_000).toISOString(),
+      },
+    ];
+    return rssXml(items);
+  };
+}
+
+test("nextUpdateAt aligns to the next hourly boundary in UTC", () => {
+  const from = new Date("2026-12-25T07:34:12.000Z");
+  assert.equal(nextUpdateAt(from), "2026-12-25T08:00:00.000Z");
+  const exact = new Date("2026-12-25T08:00:00.000Z");
+  assert.equal(nextUpdateAt(exact), "2026-12-25T09:00:00.000Z");
+});
+
+test("mergePreviousTimes keeps firstSeenAt stable and prevents publisher timestamp bumps", () => {
+  const prev = {
+    items: [
+      {
+        id: "a",
+        url: "https://example.com/a",
+        firstSeenAt: "2026-12-25T01:00:00.000Z",
+        discoveredAt: "2026-12-25T01:00:00.000Z",
+        publishedAt: "2026-12-24T10:00:00.000Z",
+      },
+    ],
+  };
+  const merged = mergePreviousTimes(prev, [
+    {
+      id: "a",
+      url: "https://example.com/a",
+      publishedAt: "2026-12-25T03:00:00.000Z",
+      discoveredAt: "2026-12-25T03:00:00.000Z",
+    },
+    {
+      id: "b",
+      url: "https://example.com/b",
+      publishedAt: "2026-12-25T02:30:00.000Z",
+      discoveredAt: "2026-12-25T03:00:00.000Z",
+    },
+  ]);
+  assert.equal(merged[0].firstSeenAt, "2026-12-25T01:00:00.000Z");
+  assert.equal(merged[0].publishedAt, "2026-12-24T10:00:00.000Z", "later bumped pubDate must not replace original");
+  assert.equal(merged[1].firstSeenAt, "2026-12-25T03:00:00.000Z");
+});
+
+test("sortByLatest sorts newest publishedAt first and breaks ties deterministically", () => {
+  const sorted = sortByLatest([
+    { id: "old", publishedAt: "2026-12-24T01:00:00Z", firstSeenAt: "2026-12-24T01:00:00Z" },
+    { id: "new", publishedAt: "2026-12-25T01:00:00Z", firstSeenAt: "2026-12-25T01:00:00Z" },
+    { id: "mid", publishedAt: "2026-12-25T00:00:00Z", firstSeenAt: "2026-12-25T00:00:00Z" },
+  ]);
+  assert.deepEqual(sorted.map((x) => x.id), ["new", "mid", "old"]);
+});
+
+test("isOfferLike accepts real free-credit offers and rejects marketing/tools/reviews", () => {
+  assert.equal(isOfferLike("Show HN: MyEnhancer – AI photo enhancer with daily free credits", "Hacker News"), true);
+  assert.equal(isOfferLike("Free LLM API credits for developers — 10M tokens free", "Hacker News"), true);
+  assert.equal(isOfferLike("某平台新用户注册送 100 万 Token 免费额度", "IT之家"), true);
+  assert.equal(isOfferLike("MacLock – a free, open-source timer to lock your Mac", "Hacker News"), false);
+  assert.equal(isOfferLike("Free tools for AI agents – polls and timers", "Hacker News"), false);
+  assert.equal(isOfferLike("Perplexity Pro Free Trial 2026 – 9 Legit Ways", "DemandSage"), false);
+  assert.equal(isOfferLike("AI free tier will be abused. Here's what we did about it", "Hacker News"), false);
+});
+
+test("buildFeaturedItems puts newest auto-discovered offers on top and keeps latest chronological", () => {
+  const items = [
+    { id: "cur-new", type: "offer", curated: true, publishedAt: "2026-12-25T10:00:00Z" },
+    { id: "auto-1", type: "offer", curated: false, publishedAt: "2026-12-25T08:00:00Z" },
+    { id: "news-1", type: "news", publishedAt: "2026-12-25T07:30:00Z" },
+    { id: "auto-2", type: "offer", curated: false, publishedAt: "2026-12-25T06:00:00Z" },
+    { id: "auto-3", type: "offer", curated: false, publishedAt: "2026-12-25T05:00:00Z" },
+    { id: "auto-4", type: "offer", curated: false, publishedAt: "2026-12-25T04:00:00Z" },
+    { id: "auto-5", type: "offer", curated: false, publishedAt: "2026-12-25T03:00:00Z" },
+  ];
+  const { featured, latest } = buildFeaturedItems(items);
+  // featured = auto-discovered benefits sorted strictly newest-first (curated
+  // backfills below them in pure time order; plain news goes to `latest`).
+  assert.deepEqual(featured.map((i) => i.id), ["auto-1", "auto-2", "auto-3", "auto-4", "auto-5"]);
+  const ftimes = featured.map((i) => new Date(i.publishedAt).getTime());
+  for (let i = 1; i < ftimes.length; i += 1) assert.ok(ftimes[i - 1] >= ftimes[i], "featured must be globally time-desc");
+  assert.deepEqual(latest.map((i) => i.id), ["cur-new", "auto-1", "news-1", "auto-2", "auto-3", "auto-4", "auto-5"]);
+});
+
+test("buildFeaturedItems filters question-only community threads and dedupes cross-source event stories", () => {
+  const base = Date.UTC(2026, 11, 25, 8, 0, 0);
+  const items = [
+    { id: "q", type: "community", curated: false, title: "看看你们的GPT有免费优惠吗", publishedAt: new Date(base).toISOString() },
+    { id: "c1", type: "community", curated: false, title: "今天 GPT 没有重置 但是可以白嫖一个月 team", publishedAt: new Date(base - 60_000).toISOString() },
+    { id: "d1", type: "offer", curated: false, title: "全国首个Token自由岛落地浙江黄龙岛！登岛即可免费申领一年千问办公会员", publishedAt: new Date(base - 120_000).toISOString() },
+    { id: "d2", type: "offer", curated: false, title: "黄龙岛推国内首个「Token Free」海岛 旅居创业者全年可免费申领Token", publishedAt: new Date(base - 180_000).toISOString() },
+    { id: "n1", type: "news", curated: false, title: "某大厂因 AI 算力涨价调整数据中心建设计划", publishedAt: new Date(base - 30_000).toISOString() },
+  ];
+  const { featured } = buildFeaturedItems(items);
+  assert.deepEqual(featured.map((i) => i.id), ["c1", "d1"]);
+});
+
+test("isOfferLike rejects security commentary, library aggregators, and rhetorical clickbait", () => {
+  assert.equal(isOfferLike("Free AI Credits are Becoming an Automated ATM for Cyberattacks", "HackerNoon"), false);
+  assert.equal(isOfferLike("‘The most powerful models sit behind subscriptions many young people can’t afford’: Ex-Meta exec Clara Shih gives Gen Z jobseekers free AI credits", "Fortune"), false);
+  assert.equal(isOfferLike("Show HN: Freelm – a library that pools free LLM API tiers, with failover", "Hacker News"), false);
+  assert.equal(isOfferLike("啥岛的土特产，是免费Token啊？", "腾讯新闻"), false);
+  assert.equal(isOfferLike("MyEnhancer – AI photo enhancer with daily free credits", "Hacker News"), true);
+  assert.equal(isOfferLike("Free credits for AI tokens, GPUs and Agentic tools", "Hacker News"), true);
+});
+
+test("runUpdate writes atomically, preserves firstSeenAt on rerun, and orders featured by time", async (t) => {
+  const dataDir = await makeTempDir(t);
+  const nowIso = "2026-12-25T04:00:00.000Z"; // 12:00 Shanghai
+  const state = {};
+  const mockFetch = makeMockFetch(state, nowIso);
+
+  const site1 = await runUpdate({
+    dataDir,
+    fetchText: mockFetch,
+    now: nowIso,
+    minHealthySources: 3,
+  });
+  assert.ok(site1.meta.updatedAt);
+  assert.ok(site1.items.length >= 5);
+  assert.ok(site1.featured.length >= 3);
+  assert.ok(site1.picks.length >= 1, "curated picks should still be present for hero");
+  assert.ok(!("lock" in site1));
+
+  const times = site1.featured.map((x) => new Date(x.publishedAt).getTime());
+  for (let i = 1; i < times.length; i += 1) assert.ok(times[i - 1] >= times[i]);
+
+  // Second run an hour later with one newly published story and an edited pubDate on an old story.
+  const nowIso2 = "2026-12-25T05:00:00.000Z";
+  const laterMock = makeMockFetch(state, nowIso2);
+  const sampleOld = site1.news[0];
+  const rerun = await runUpdate({
+    dataDir,
+    now: nowIso2,
+    minHealthySources: 3,
+    fetchText: async (url) => {
+      const xml = await laterMock(url);
+      if (!xml.includes("<rss")) return xml;
+      const injected = [
+        `<item><title>${sampleOld.title}</title><link>${sampleOld.url}</link><pubDate>${new Date(nowIso2).toUTCString()}</pubDate></item>`,
+        `<item><title>全新平台限时免费领取 500 万 Token</title><link>https://example.com/fresh-deal</link><pubDate>${new Date(nowIso2).toUTCString()}</pubDate></item>`,
+      ].join("");
+      return xml.replace("</channel>", `${injected}</channel>`);
+    },
+  });
+
+  const sameOld = rerun.items.find((x) => x.id === sampleOld.id);
+  assert.ok(sameOld, "existing item should survive rerun");
+  assert.equal(sameOld.publishedAt, sampleOld.publishedAt, "publisher bump must not rewrite original pubDate");
+  assert.equal(sameOld.firstSeenAt, sampleOld.firstSeenAt, "firstSeenAt must stay stable across hourly runs");
+  assert.equal(rerun.featured[0].url, "https://example.com/fresh-deal", "newly published deal should top #featured");
+  assert.notEqual(rerun.meta.updatedAt, site1.meta.updatedAt);
+  assert.equal(rerun.meta.nextUpdateAt, "2026-12-25T06:00:00.000Z");
+
+  const onDisk = JSON.parse(await fs.readFile(path.join(dataDir, "site.json"), "utf8"));
+  assert.equal(onDisk.meta.updatedAt, rerun.meta.updatedAt);
+  const leftovers = (await fs.readdir(dataDir)).filter((f) => f.includes(".tmp"));
+  assert.equal(leftovers.length, 0, "atomic write must leave no temp files behind");
+});
+
+test("runUpdate refuses to overwrite previous good data when too few sources are healthy", async (t) => {
+  const dataDir = await makeTempDir(t);
+  const nowIso = "2026-12-25T04:00:00.000Z";
+  const good = await runUpdate({
+    dataDir,
+    now: nowIso,
+    minHealthySources: 3,
+    fetchText: makeMockFetch({}, nowIso),
+  });
+  await assert.rejects(
+    runUpdate({
+      dataDir,
+      now: "2026-12-25T05:00:00.000Z",
+      minHealthySources: 3,
+      fetchText: makeMockFetch({ failAll: true }, nowIso),
+    }),
+    /健康数据源过少/,
+  );
+  const after = JSON.parse(await fs.readFile(path.join(dataDir, "site.json"), "utf8"));
+  assert.equal(after.meta.updatedAt, good.meta.updatedAt, "previous snapshot must be untouched");
+  assert.equal(after.items.length, good.items.length);
+  const lockExists = await fs.stat(path.join(dataDir, "update.lock")).then(() => true, () => false);
+  assert.equal(lockExists, false, "lock must be released even when update fails");
+});
+
+test("isCommunityFreebieLead keeps real AI freebies and rejects forum noise", () => {
+  const good = [
+    "【OpenLux】12/25｜客户端GPT-4o 免费用，留 ID 送 3.5 元体验额度",
+    "GPT活动免费领Team：Business标准席位首月$0",
+    "赠送2周grok bot",
+    "Claude 新用户注册送 100 万 token 额度",
+    "grok 免费使用两周",
+    "geeksforgeeks的gpt一个月优惠码",
+  ];
+  for (const title of good) {
+    assert.equal(isCommunityFreebieLead(title, "AI GPT Claude token"), true, title);
+  }
+
+  const noise = [
+    // 帮助/提问
+    "求一个能用的 Claude 中转，有没有大哥分享一下？",
+    "grok bot14天试用过不了的可以试试去grok订阅更容易通过",
+    "gpt team plus 0元试用的心得",
+    // 吐槽/个人状态
+    "Grok bot白嫖订阅掉了",
+    "今天 gpt 没有重置，我不中了，剩余 1%的额度",
+    "Gemini 额度刷新竟然没改周重置时间，真香！",
+    // 非 AI 羊毛
+    "EPIC 喜+1：免费领取《星之海》！",
+    "肯德基疯狂星期四免费领汉堡",
+    // 版块落地页
+    "使用 福利羊毛 标记的话题 - LINUX DO",
+  ];
+  for (const title of noise) {
+    assert.equal(isCommunityFreebieLead(title, "AI GPT Claude token"), false, title);
+  }
+});
+
+test("cleanCommunityTitle strips source suffixes and board labels", () => {
+  assert.equal(
+    cleanCommunityTitle("GPT 免费领 1000 次额度 - 福利羊毛 - LINUX DO - LINUX DO", "LINUX DO"),
+    "GPT 免费领 1000 次额度",
+  );
+  assert.equal(
+    cleanCommunityTitle("注册送 5 刀 API 额度 - nodeseek", "NodeSeek"),
+    "注册送 5 刀 API 额度",
+  );
+});
+
+test("inferBenefitValue extracts concrete freebie amounts for cards", () => {
+  assert.equal(inferBenefitValue("Devin AI 免费领取 $200 Cloud Credit"), "$200 额度");
+  assert.equal(inferBenefitValue("客户端 GPT-4o 免费用，留 ID 送 3.5 元体验额度"), "送 3.5 元");
+  assert.equal(inferBenefitValue("赠送2周grok bot"), "免费 2 周");
+  assert.equal(inferBenefitValue("GPT Business 标准席位首月$0"), "首月免费");
+});

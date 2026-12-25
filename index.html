@@ -3,28 +3,29 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AI 羊毛日报 — 每天自动汇总全球 AI 免费额度与学生福利</title>
-  <meta name="description" content="每日自动汇总全球与国内的 AI 免费额度、学生认证福利、新用户赠送、限时活动和第三方中转站情报；并附 AI 消费风向看板，看 Token 消耗增速最快的领域与未来增势。官方来源优先，社区线索单独标注风险。">
+  <title>AI 羊毛日报 — 每小时自动汇总全球 AI 免费额度与学生福利</title>
+  <meta name="description" content="每小时自动汇总全球与国内的 AI 免费额度、学生认证福利、新用户赠送、限时活动和第三方中转站情报；并附 AI 消费风向与机会风向看板，看 Token 消耗增速最快的领域、未来增势，以及普通人能从哪里切入。官方来源优先，社区线索单独标注风险。">
   <meta name="theme-color" content="#0c1a28">
   <meta name="color-scheme" content="light">
   <link rel="canonical" href="https://ikunops.github.io/ai-wool-daily/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="AI 羊毛日报 — 今天，AI 又能白嫖点什么？">
-  <meta property="og:description" content="每天 07:30，自动汇总全球 + 国内的 AI 免费额度、学生福利与社区中转站情报。">
+  <meta property="og:description" content="每小时自动汇总全球 + 国内的 AI 免费额度、学生福利与社区中转站情报。">
   <meta property="og:url" content="https://ikunops.github.io/ai-wool-daily/">
   <meta property="og:site_name" content="AI 羊毛日报">
   <meta property="og:image" content="https://ikunops.github.io/ai-wool-daily/assets/og.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="AI 羊毛日报 — 今天，AI 又能白嫖点什么？">
-  <meta name="twitter:description" content="每天 07:30，自动汇总全球 + 国内的 AI 免费额度、学生福利与社区中转站情报。">
+  <meta name="twitter:description" content="每小时自动汇总全球 + 国内的 AI 免费额度、学生福利与社区中转站情报。">
   <meta name="twitter:image" content="https://ikunops.github.io/ai-wool-daily/assets/og.png">
   <link rel="icon" type="image/svg+xml" href="./favicon.svg">
   <link rel="manifest" href="./site.webmanifest">
   <link rel="alternate" type="application/rss+xml" title="AI 羊毛日报 RSS" href="./feed.xml">
-  <link rel="stylesheet" href="./assets/styles.css">
+  <link rel="stylesheet" href="./assets/styles.css?v=20261225b">
   <script src="./data/site.js" defer></script>
   <script src="./data/consumption.js" defer></script>
-  <script src="./assets/app.js" defer></script>
+  <script src="./data/opportunity.js" defer></script>
+  <script src="./assets/app.js?v=20261225b" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">跳到主要内容</a>
@@ -60,26 +61,18 @@
     </symbol>
   </svg>
 
-  <div class="top-ticker" aria-hidden="true">
-    <div class="ticker-track" id="tickerTrack">
-      <span><b>AI 羊毛日报</b> 正在整理今日情报…</span>
-      <span><i class="ticker-dot"></i> 官方来源优先</span>
-      <span><i class="ticker-dot"></i> 每天 07:30 更新</span>
-    </div>
-  </div>
-
   <header class="site-header">
     <div class="masthead">
       <a class="brand" href="#top" aria-label="AI 羊毛日报首页">
         <span class="brand-mark" aria-hidden="true">羊</span>
         <span class="brand-text">
           <strong>AI 羊毛日报</strong>
-          <small>FREE TOKEN DAILY</small>
         </span>
       </a>
       <nav class="main-nav" aria-label="主导航">
-        <a href="#featured">今日精选</a>
+        <a href="#featured">最新精选</a>
         <a href="#market">消费风向</a>
+        <a href="#opportunity">机会风向</a>
         <a href="#feed">全部情报</a>
         <a href="#feed" data-filter="student">学生专区</a>
         <a href="#relays">中转站</a>
@@ -99,7 +92,6 @@
       </div>
     </div>
     <div class="issue-bar">
-      <span id="issueNumber">VOL. 001</span>
       <span id="issueDate">正在读取日期…</span>
       <span class="issue-right" id="updateLabel">更新于 --</span>
     </div>
@@ -108,15 +100,11 @@
   <main id="main">
     <section class="hero" id="top">
       <div class="hero-copy">
-        <div class="eyebrow">
-          <span class="live-dot" aria-hidden="true"></span>
-          MORNING EDITION · <span id="heroDate">每日更新</span>
-        </div>
         <h1>今天，<br class="br-mobile">AI 又能<br><em>白嫖</em>点什么？</h1>
-        <p class="hero-lead">每天 07:30，自动汇总全球 + 国内的免费额度、学生认证、限时活动和社区中转站情报。官方来源优先，风险单独标注。</p>
+        <p class="hero-lead">每小时自动抓取全球 + 国内的免费额度、学生认证、限时活动和社区中转站情报，按最新时间实时更新。</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="#featured">
-            看今日精选
+            看最新精选
             <svg><use href="#icon-arrow"></use></svg>
           </a>
           <a class="btn btn-ghost" href="#feed" data-filter="student">学生专区</a>
@@ -130,7 +118,7 @@
       </div>
       <div class="hero-card" id="heroCard" aria-live="polite">
         <div class="pick-top">
-          <span>TODAY'S TOP PICK</span>
+          <span>今日最值得</span>
           <span class="pick-live">正在整理</span>
         </div>
         <div class="pick-value">--</div>
@@ -142,9 +130,8 @@
 
     <section class="deadline-strip" aria-label="即将截止的福利">
       <div class="deadline-inner">
-        <span class="deadline-label">
+        <span class="deadline-label" aria-label="即将截止">
           <svg><use href="#icon-clock"></use></svg>
-          COUNTDOWN
         </span>
         <div class="deadline-track" id="deadlineTrack">
           <span class="deadline-item">正在检查截止日期…</span>
@@ -153,21 +140,25 @@
     </section>
 
     <section class="featured-section" id="featured">
-      <div class="section-head">
+      <div class="section-head featured-head">
         <div>
-          <span class="section-kicker">EDITOR'S PICKS</span>
-          <h2>今日精选</h2>
+          <h2>最新羊毛精选</h2>
+          <p class="featured-subtitle">脚本自动抓取最新 AI 羊毛福利与社区线索 · 按最新时间从新到旧排序 · 页面自动刷新</p>
         </div>
-        <p>人工核过官方页面的高价值福利。先看这些，再往下翻。</p>
+        <div class="featured-live-bar">
+          <span class="live-dot" id="liveDot" aria-hidden="true"></span>
+          <span id="featuredStatus" class="featured-status" aria-live="polite">正在连接自动更新…</span>
+          <button type="button" class="btn btn-ghost featured-refresh-btn" id="featuredRefreshBtn">立即抓取</button>
+        </div>
       </div>
       <div class="featured-grid" id="featuredGrid"></div>
+      <div class="latest-list" id="latestList"></div>
     </section>
 
-    <section class="market-section" id="market">
+    <section class="market-section market-section--consumption" id="market">
       <div class="market-inner">
         <div class="market-head">
           <div>
-            <span class="section-kicker section-kicker--light">TOKEN ECONOMY</span>
             <h2>AI 消费风向</h2>
           </div>
           <div class="market-head-side">
@@ -181,13 +172,28 @@
       </div>
     </section>
 
+    <section class="market-section market-section--opportunity" id="opportunity">
+      <div class="market-inner">
+        <div class="market-head">
+          <div>
+            <h2>AI 机会风向</h2>
+          </div>
+          <div class="market-head-side">
+            <p>AI 正在改变哪些行业的需求，普通人能从哪里切入。</p>
+            <span class="market-updated" id="opportunityUpdated">数据截至 --</span>
+          </div>
+        </div>
+        <div id="opportunityBoard">
+          <p class="market-loading">正在读取 AI 机会风向…</p>
+        </div>
+      </div>
+    </section>
+
     <section class="section feed-section" id="feed">
       <div class="section-head">
         <div>
-          <span class="section-kicker">THE FEED</span>
           <h2>全部情报</h2>
         </div>
-        <p id="feedSummary">官方福利、学生认证、自动发现的新线索，以及需要单独标注风险的社区中转站情报。</p>
       </div>
 
       <div class="feed-layout">
@@ -200,8 +206,8 @@
                 <input id="searchInput" type="search" placeholder="搜项目、模型、地区、学生…" autocomplete="off">
               </label>
               <select id="sortSelect" aria-label="排序方式">
+                <option value="latest" selected>最新发布</option>
                 <option value="recommended">推荐排序</option>
-                <option value="latest">最新发布</option>
                 <option value="deadline">即将截止</option>
                 <option value="official">官方优先</option>
               </select>
@@ -223,9 +229,7 @@
 
         <aside class="sidebar" aria-label="侧栏信息">
           <div class="side-card side-card--dark">
-            <span class="side-kicker">STUDENT ROUTE</span>
             <h3>学生认证，先选对赛道</h3>
-            <p>学校邮箱、SheerID、合作院校名单，是三种不同的验证方式。别用同一套攻略硬套。</p>
             <div class="side-steps">
               <div class="side-step">
                 <span class="n">01</span>
@@ -251,9 +255,7 @@
           </div>
 
           <div class="side-card">
-            <span class="side-kicker">DON'T BE FOOLED</span>
             <h3>别被旧攻略骗</h3>
-            <p>这些福利已经结束或口径被误读，看到截图先别冲。</p>
             <div class="alert-list" id="sideAlerts"></div>
             <a class="side-link" href="#alerts">
               看完整避坑清单
@@ -262,9 +264,7 @@
           </div>
 
           <div class="side-card">
-            <span class="side-kicker">SOURCES</span>
             <h3>今天的数据从哪来</h3>
-            <p>官方博客、开发者文档、RSS、Google News、V2EX、NodeSeek 和社区维护清单。</p>
             <div class="source-list" id="sideSources"></div>
             <a class="side-link" href="#how">
               看更新机制
@@ -279,14 +279,12 @@
       <div class="relay-inner">
         <div class="relay-head">
           <div>
-            <span class="section-kicker">THIRD-PARTY RADAR</span>
-            <h2>中转站雷达<br><em>情报可以看，账号别乱给。</em></h2>
+            <h2>中转站雷达</h2>
           </div>
-          <p>这里只展示社区公开清单里的第三方中转站 / 公益站线索，不提供注册链接，也不为额度、稳定性或安全性背书。中转站能看到你发过去的全部内容，别把重要数据和大额充值交出去。</p>
         </div>
         <div class="relay-grid" id="relayGrid"></div>
         <div class="relay-warning">
-          <strong>使用原则：</strong>先用免费额度和小额任务测试；给中转站单独建 Key，限制模型和预算；不要发送涉密代码、客户数据、生产凭据；不要因为“注册送 $1000”就充值。站点可能跑路、限流、降级或直接关停。
+          <strong>使用原则：</strong>先用免费额度和小额任务测试；单独建 Key，限制模型和预算；不要发送涉密代码、客户数据、生产凭据；不要因为“注册送 $1000”就充值。中转站能看到你发过去的全部内容，也可能跑路、限流或关停。
         </div>
       </div>
     </section>
@@ -295,10 +293,8 @@
       <div class="news-wrap">
         <div class="section-head">
           <div>
-            <span class="section-kicker">GLOBAL AI WIRE</span>
             <h2>全球 AI 快讯</h2>
           </div>
-          <p>不只羊毛。模型发布、工具更新、政策变化和研究进展，也帮你一起扫一眼。</p>
         </div>
         <div class="news-grid" id="newsGrid"></div>
         <div class="news-more">
@@ -314,10 +310,8 @@
       <div class="alerts-wrap">
         <div class="section-head">
           <div>
-            <span class="section-kicker">EXPIRED &amp; MISLEADING</span>
             <h2>旧攻略避坑</h2>
           </div>
-          <p>信息流里最贵的不是错过，而是照着过期的截图操作。这些坑，我们替你踩过了。</p>
         </div>
         <div class="alerts-grid" id="alertsGrid"></div>
       </div>
@@ -326,9 +320,8 @@
     <section class="how-section" id="how">
       <div class="how-wrap">
         <div class="how-copy">
-          <span class="section-kicker">HOW IT WORKS</span>
-          <h2>每天 07:30，<br>自动更新。</h2>
-          <p>这是一套跑在 GitHub Actions 上的静态站点流水线：抓取公开源、按关键词筛选、去重，再生成页面数据和 RSS。没有后台服务器，也没有付费 API 依赖。上面的“AI 消费风向”是人工维护的第三方研究摘要，不参与每日抓取。</p>
+          <h2>每小时整点，<br>自动更新。</h2>
+          <p>抓取公开源、按关键词筛选、去重，再生成页面数据和 RSS。上面的“AI 消费风向”与“AI 机会风向”是人工维护的第三方研究/招聘摘要，不参与每日抓取。</p>
           <div class="source-panel">
             <h3>今日数据源</h3>
             <div class="source-grid" id="sourceGrid"></div>
@@ -353,7 +346,7 @@
             <span class="n">03</span>
             <div>
               <h3>生成与发布</h3>
-              <p>输出 data/site.json、data/site.js、RSS 和 sitemap，提交回仓库后由 GitHub Pages 自动发布。</p>
+              <p>本地预览服务每小时整点自动抓取并推送新数据到页面；GitHub Pages 也每小时自动更新发布。</p>
             </div>
           </div>
         </div>
@@ -371,8 +364,9 @@
         <p class="footer-note">仅整理公开信息，不提供代认证、代注册、账号买卖或任何绕过风控的方法。优惠与额度以官方页面为准；第三方中转站风险自负。</p>
       </div>
       <div class="footer-links">
-        <a href="#featured">今日精选</a>
+        <a href="#featured">最新精选</a>
         <a href="#market">消费风向</a>
+        <a href="#opportunity">机会风向</a>
         <a href="#feed">全部情报</a>
         <a href="#relays">中转站</a>
         <a href="#alerts">避坑</a>

@@ -42,14 +42,20 @@
 
   let DATA = null;
   let MARKET = null;
+  let OPPORTUNITY = null;
   let revealObserver = null;
   let toastTimer = null;
   let searchTimer = null;
+  let liveApiAvailable = null;
+  let livePolling = false;
+  let manualRefreshing = false;
+  let lastStatusError = null;
+  let lastKnownStatus = null;
 
   const state = {
     filter: "all",
     query: "",
-    sort: "recommended",
+    sort: "latest",
     hideExpired: true,
     visible: 12,
     saved: readSaved(),
@@ -113,7 +119,8 @@
     return MONTH_DAY.format(date).replace(/\//g, ".");
   }
 
-  function relativeTime(iso) {
+  function relativeTime(rawOrMs) {
+    const iso = typeof rawOrMs === "number" ? new Date(rawOrMs).toISOString() : rawOrMs;
     if (!iso) return "时间未知";
     const date = new Date(iso);
     if (Number.isNaN(date.getTime())) return "时间未知";
@@ -196,7 +203,7 @@
   function sortItems(items) {
     const sorted = [...items];
     if (state.sort === "latest") {
-      sorted.sort((a, b) => new Date(b.publishedAt || 0) - new Date(a.publishedAt || 0));
+      sorted.sort((a, b) => sortTime(b) - sortTime(a));
     } else if (state.sort === "deadline") {
       sorted.sort((a, b) => {
         const aTime = a.deadline ? new Date(`${a.deadline}T23:59:59+08:00`).getTime() : Infinity;
@@ -216,10 +223,43 @@
       sorted.sort((a, b) => {
         const scoreDiff = (b.score || 0) - (a.score || 0);
         if (scoreDiff !== 0) return scoreDiff;
-        return new Date(b.publishedAt || 0) - new Date(a.publishedAt || 0);
+        return sortTime(b) - sortTime(a);
       });
     }
     return sorted;
+  }
+
+  function sortTime(item) {
+    const raw = item?.publishedAt || item?.firstSeenAt || item?.discoveredAt;
+    const ms = raw ? new Date(raw).getTime() : NaN;
+    return Number.isFinite(ms) ? ms : 0;
+  }
+
+  function featuredItems() {
+    const byTime = (a, b) => {
+      const diff = sortTime(b) - sortTime(a);
+      if (diff !== 0) return diff;
+      const firstDiff = String(b.firstSeenAt || "").localeCompare(String(a.firstSeenAt || ""));
+      if (firstDiff !== 0) return firstDiff;
+      return (b.score || 0) - (a.score || 0);
+    };
+    const all = DATA?.featured || [];
+    // `featured` is strictly newest-first by publishedAt (legacy payloads may
+    // mix order, so sorting here is both idempotent and backwards-safe).
+    return [...all].sort(byTime);
+  }
+
+  function latestFeedItems() {
+    const list = Array.isArray(DATA?.latest) && DATA.latest.length
+      ? DATA.latest
+      : DATA?.items || [];
+    return [...list].sort((a, b) => sortTime(b) - sortTime(a));
+  }
+
+  function itemKindLabel(item) {
+    if (item.type === "news") return "快讯";
+    if (item.type === "community") return "线索";
+    return item.value || "福利";
   }
 
   function getFilteredItems() {
@@ -233,34 +273,14 @@
     );
   }
 
-  function renderTicker() {
-    const track = $("#tickerTrack");
-    if (!track) return;
-    const { meta, featured, expiring } = DATA;
-    const top = featured[0] || DATA.offers[0];
-    const parts = [
-      `<b>${escapeHtml(meta.siteName)}</b> ${escapeHtml(meta.updatedLabel)} 更新`,
-      `今日 ${meta.stats.total} 条 · 官方 ${meta.stats.official} · 学生 ${meta.stats.student} · 中转站 ${meta.stats.community}`,
-      `下一次更新 ${escapeHtml(meta.nextUpdateLabel)}`,
-      top ? `今日最值得：${escapeHtml(top.title)} · ${escapeHtml(top.value || "免费")}` : "今天也要理性薅羊毛",
-      ...expiring.slice(0, 3).map((item) => {
-        const info = deadlineInfo(item);
-        return `⏳ ${escapeHtml(item.title)}${info ? ` · ${info.label}` : ""}`;
-      }),
-    ];
-    if (MARKET?.kpis?.[0]) {
-      const kpi = MARKET.kpis[0];
-      parts.push(`AI 消费 · ${kpi.label} ${kpi.value}${kpi.unit}（${kpi.delta}）`);
-    }
-    const group = parts
-      .map((text) => `<span><i class="ticker-dot"></i>${text}</span>`)
-      .join("");
-    track.innerHTML = `${group}${group}`;
-  }
-
   function renderHero() {
-    const { meta, featured, offers } = DATA;
-    const top = featured[0] || offers[0];
+    const { meta, featured, offers, picks } = DATA;
+    const top =
+      (Array.isArray(picks) && picks[0]) ||
+      offers.find((item) => item.curated && item.featured) ||
+      offers.find((item) => item.curated) ||
+      featured[0] ||
+      offers[0];
     const heroCard = $("#heroCard");
     if (heroCard && top) {
       const info = deadlineInfo(top);
@@ -286,14 +306,12 @@
       `;
     }
 
-    const issueNumber = $("#issueNumber");
     const issueDate = $("#issueDate");
     const updateLabel = $("#updateLabel");
-    const heroDate = $("#heroDate");
-    if (issueNumber) issueNumber.textContent = meta.issue || "VOL. 001";
     if (issueDate) issueDate.textContent = `${meta.edition} / ${meta.weekday}`;
-    if (updateLabel) updateLabel.textContent = `更新于 ${meta.updatedLabel}`;
-    if (heroDate) heroDate.textContent = `${meta.weekday} · ${meta.edition}`;
+    if (updateLabel) {
+      updateLabel.textContent = `更新于 ${meta.updatedLabel}${liveApiAvailable ? " · 每小时自动抓取" : ""}`;
+    }
 
     const stats = $("#heroStats");
     if (stats) {
@@ -347,9 +365,11 @@
   function renderFeatured() {
     const grid = $("#featuredGrid");
     if (!grid) return;
-    const items = DATA.featured || [];
+    const items = featuredItems();
     if (!items.length) {
-      grid.innerHTML = `<div class="empty-state"><strong>今日精选正在整理。</strong><p>先看看下面的全部情报。</p></div>`;
+      grid.innerHTML = `<div class="empty-state"><strong>最新精选正在整理。</strong><p>脚本抓取完成后会自动更新到这里。</p></div>`;
+      const latestListEmpty = $("#latestList");
+      if (latestListEmpty) latestListEmpty.innerHTML = "";
       return;
     }
     const variants = [
@@ -363,19 +383,20 @@
       .map((item, index) => {
         const info = deadlineInfo(item);
         const className = variants[index] || "featured-card--wide featured-card--cream";
+        const timeLabel = relativeTime(sortTime(item));
         return `
           <a class="featured-card ${className} reveal" href="${safeUrl(item.url)}" target="_blank" rel="noopener noreferrer nofollow">
-            <span class="fc-watermark" aria-hidden="true">${escapeHtml((item.value || "0").slice(0, 1))}</span>
+            <span class="fc-watermark" aria-hidden="true">${escapeHtml(itemKindLabel(item).slice(0, 1))}</span>
             <div class="fc-top">
               <span class="fc-type">${escapeHtml(categoryLabel(item))} · ${escapeHtml(regionLabel(item.region))}</span>
-              <span>${item.sourceType === "official" ? "OFFICIAL" : "SIGNAL"}</span>
+              <span class="fc-time">${escapeHtml(timeLabel)}</span>
             </div>
             <h3 class="fc-title">${escapeHtml(item.title)}</h3>
             <p class="fc-summary">${escapeHtml(item.summary)}</p>
             <div class="fc-bottom">
               <div>
-                <div class="fc-value">${escapeHtml(item.value || "免费")}</div>
-                <span class="fc-value-note">${escapeHtml(item.valueNote || "")}</span>
+                <div class="fc-value">${escapeHtml(itemKindLabel(item))}</div>
+                <span class="fc-value-note">${escapeHtml(item.sourceDetail || item.source || "")}</span>
               </div>
               <span class="fc-arrow">${icon("arrow")}</span>
             </div>
@@ -383,6 +404,23 @@
           </a>`;
       })
       .join("");
+
+    const latestList = $("#latestList");
+    if (latestList) {
+      latestList.innerHTML = latestFeedItems()
+        .slice(0, 12)
+        .map((item) => {
+          const tag = item.type === "news" ? "快讯" : item.type === "community" ? "社区线索" : categoryLabel(item);
+          return `
+            <a class="latest-row" href="${safeUrl(item.url)}" target="_blank" rel="noopener noreferrer nofollow">
+              <span class="latest-tag ${item.type === "community" ? "is-community" : item.type === "offer" ? "is-offer" : ""}">${escapeHtml(tag)}</span>
+              <span class="latest-title">${escapeHtml(item.title)}</span>
+              <span class="latest-source">${escapeHtml(item.sourceDetail || item.source || "")}</span>
+              <span class="latest-time" title="${escapeHtml(item.publishedAt || "")}">${escapeHtml(relativeTime(sortTime(item)))}</span>
+            </a>`;
+        })
+        .join("");
+    }
   }
 
   function renderMarket() {
@@ -556,6 +594,127 @@
       </div>`;
   }
 
+  function renderOpportunity() {
+    const board = $("#opportunityBoard");
+    if (!board) return;
+    const market = OPPORTUNITY;
+    if (!market) {
+      board.innerHTML = `<p class="market-loading">AI 机会风向数据暂未加载。</p>`;
+      return;
+    }
+    const updated = $("#opportunityUpdated");
+    if (updated) updated.textContent = `数据截至 ${market.updatedAt || "--"}`;
+
+    const kpis = (market.kpis || [])
+      .map(
+        (kpi) => `
+          <div class="market-kpi">
+            <span class="mk-label">${escapeHtml(kpi.label)}</span>
+            <div class="mk-value">${escapeHtml(kpi.value)}<span class="mk-unit">${escapeHtml(kpi.unit)}</span></div>
+            <span class="mk-delta">${escapeHtml(kpi.delta)}</span>
+            <div class="mk-source"><a href="${safeUrl(kpi.url)}" target="_blank" rel="noopener noreferrer nofollow">${escapeHtml(kpi.source)}</a> · ${escapeHtml(kpi.date)}</div>
+          </div>`,
+      )
+      .join("");
+
+    const lanes = (market.lanes || [])
+      .map(
+        (lane) => `
+          <div class="lane-item">
+            <div class="lane-stat">${escapeHtml(lane.stat)}</div>
+            <div class="lane-body">
+              <h4>${escapeHtml(lane.title)}</h4>
+              <p>${escapeHtml(lane.text)}</p>
+              <span class="lane-source"><a href="${safeUrl(lane.url)}" target="_blank" rel="noopener noreferrer nofollow">${escapeHtml(lane.source)}</a> · ${escapeHtml(lane.date)}</span>
+            </div>
+          </div>`,
+      )
+      .join("");
+
+    const rows = (market.rows || [])
+      .map(
+        (row) => `
+          <tr>
+            <td data-label="行业 / 领域">${escapeHtml(row.industry)}</td>
+            <td data-label="需求变化">${escapeHtml(row.change)}</td>
+            <td data-label="普通人的切入点">${escapeHtml(row.chance)}</td>
+            <td data-label="依据"><a href="${safeUrl(row.url)}" target="_blank" rel="noopener noreferrer nofollow">${escapeHtml(row.source)}</a></td>
+          </tr>`,
+      )
+      .join("");
+
+    const trends = (market.trends || [])
+      .map(
+        (item) => `
+          <div class="forecast-card">
+            <span class="forecast-tag">${escapeHtml(item.kind)}</span>
+            <div class="forecast-value">${escapeHtml(item.value)}</div>
+            <div class="forecast-label">${escapeHtml(item.label)}</div>
+            <p class="forecast-detail">${escapeHtml(item.detail)}</p>
+            <span class="forecast-source"><a href="${safeUrl(item.url)}" target="_blank" rel="noopener noreferrer nofollow">${escapeHtml(item.source)}</a> · ${escapeHtml(item.date)}</span>
+          </div>`,
+      )
+      .join("");
+
+    const actions = (market.actions || [])
+      .map(
+        (action) => `
+          <div class="action-card">
+            <h4>${escapeHtml(action.title)}</h4>
+            <p>${escapeHtml(action.text)}</p>
+            <span class="action-source"><a href="${safeUrl(action.url)}" target="_blank" rel="noopener noreferrer nofollow">${escapeHtml(action.source)}</a> · ${escapeHtml(action.date)}</span>
+          </div>`,
+      )
+      .join("");
+
+    const sources = (market.sources || [])
+      .map(
+        (source) => `
+          <span><a href="${safeUrl(source.url)}" target="_blank" rel="noopener noreferrer nofollow">${escapeHtml(source.name)}</a><span>${escapeHtml(source.date)}</span></span>`,
+      )
+      .join("");
+
+    board.innerHTML = `
+      <div class="market-kpis">${kpis}</div>
+      <div class="market-grid">
+        <div class="market-panel">
+          <div class="mp-head">
+            <div><h3>机会流向</h3></div>
+          </div>
+          <div class="lane-list">${lanes}</div>
+        </div>
+        <div class="market-panel market-actions">
+          <div class="mp-head">
+            <div><h3>怎么切入</h3></div>
+          </div>
+          <div class="action-grid">${actions}</div>
+        </div>
+      </div>
+      <div class="market-panel market-matrix">
+        <div class="mp-head">
+          <div><h3>哪些行业在涨</h3></div>
+        </div>
+        <div class="matrix-scroll">
+          <table class="matrix-table">
+            <thead>
+              <tr><th>行业 / 领域</th><th>需求变化</th><th>普通人的切入点</th><th>依据</th></tr>
+            </thead>
+            <tbody>${rows}</tbody>
+          </table>
+        </div>
+      </div>
+      <div class="market-forecast-head">
+        <div><h3>未来增势</h3></div>
+        <p>预测与招聘数据仅用于看方向。</p>
+      </div>
+      <div class="market-forecasts">${trends}</div>
+      <div class="market-sources">
+        <h3 class="market-sources-title">来源</h3>
+        <div class="market-source-list">${sources}</div>
+        <p class="market-note">${escapeHtml(market.note)}</p>
+      </div>`;
+  }
+
   function renderChips() {
     const container = $("#filterChips");
     if (!container) return;
@@ -600,8 +759,6 @@
 
   function renderFeedItem(item) {
     const info = deadlineInfo(item);
-    const tags = (item.tags || []).slice(0, 3);
-    if (!tags.length) tags.push(categoryLabel(item));
     const isNews = item.type === "news";
     const isCommunity = item.type === "community";
     const isOffer = item.type === "offer";
@@ -630,18 +787,13 @@
             <a href="${safeUrl(item.url)}" target="_blank" rel="noopener noreferrer nofollow">${escapeHtml(item.title)}</a>
           </h3>
           <p class="item-summary">${escapeHtml(item.summary)}</p>
-          <div class="item-tags">
-            ${tags.map((tag) => `<span class="tag">${escapeHtml(tag)}</span>`).join("")}
-            ${isOffer && info ? `<span class="deadline-pill ${info.className}">${info.label}</span>` : ""}
-            ${isOffer && !info ? `<span class="tag">长期 / 以官网为准</span>` : ""}
-          </div>
+          ${isOffer && info ? `<div class="item-tags"><span class="deadline-pill ${info.className}">${info.label}</span></div>` : ""}
           <div class="item-footer">
             <div class="item-actions">
               <a class="text-link" href="${safeUrl(item.url)}" target="_blank" rel="noopener noreferrer nofollow">
                 ${isOffer ? "查看官方" : isCommunity ? "查看社区原帖" : "查看原文"}
                 ${icon("arrow")}
               </a>
-              ${item.curated ? `<span class="badge badge-dark">人工核验</span>` : ""}
             </div>
             <button class="save-btn ${saved ? "is-saved" : ""}" type="button" data-save-id="${escapeHtml(item.id)}"
               aria-label="${saved ? "取消收藏" : "收藏"}：${escapeHtml(item.title)}" aria-pressed="${saved}">
@@ -928,12 +1080,29 @@
     }
   }
 
+  function syncHeaderOffset() {
+    const header = $(".site-header");
+    if (!header) return;
+    const apply = () => {
+      document.documentElement.style.setProperty(
+        "--header-h",
+        `${Math.round(header.getBoundingClientRect().height)}px`,
+      );
+    };
+    apply();
+    if ("ResizeObserver" in window) {
+      new ResizeObserver(apply).observe(header);
+    } else {
+      window.addEventListener("resize", apply);
+    }
+  }
+
   function renderAll() {
-    renderTicker();
     renderHero();
     renderDeadlines();
     renderFeatured();
     renderMarket();
+    renderOpportunity();
     renderChips();
     renderFeed();
     renderSidebar();
@@ -945,19 +1114,217 @@
   }
 
   async function loadData() {
+    try {
+      const response = await fetch(`./data/site.json?ts=${Date.now()}`, { cache: "no-store" });
+      if (response.ok) {
+        const json = await response.json();
+        if (json && Array.isArray(json.items)) return json;
+      }
+    } catch {
+      // Fall back to embedded script data (e.g. file:// or offline).
+    }
     if (window.__SITE_DATA__) return window.__SITE_DATA__;
-    const response = await fetch("./data/site.json", { cache: "no-store" });
-    if (!response.ok) throw new Error(`data/site.json HTTP ${response.status}`);
-    return response.json();
+    throw new Error("data/site.json 加载失败");
+  }
+
+  async function fetchWithTimeout(url, options = {}, timeoutMs = 4500) {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), timeoutMs);
+    try {
+      return await fetch(url, { ...options, signal: controller.signal });
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+
+  function formatClock(iso) {
+    if (!iso) return "--:--";
+    const date = new Date(iso);
+    if (Number.isNaN(date.getTime())) return "--:--";
+    return new Intl.DateTimeFormat("zh-CN", {
+      timeZone: "Asia/Shanghai",
+      hour: "2-digit",
+      minute: "2-digit",
+      hourCycle: "h23",
+    }).format(date);
+  }
+
+  function renderLiveStatus(status = lastKnownStatus) {
+    const statusEl = $("#featuredStatus");
+    const dot = $("#liveDot");
+    const btn = $("#featuredRefreshBtn");
+    const statusUp = liveApiAvailable !== false;
+
+    if (dot) {
+      dot.classList.toggle("is-updating", Boolean(status?.updating || manualRefreshing));
+      dot.classList.toggle("is-error", Boolean(lastStatusError && !status?.updating));
+    }
+    if (btn) {
+      btn.hidden = !statusUp;
+      btn.disabled = Boolean(manualRefreshing || status?.updating);
+      btn.textContent = manualRefreshing || status?.updating ? "抓取中…" : "立即抓取";
+    }
+    if (!statusEl) return;
+
+    if (statusUp && (status?.updating || manualRefreshing)) {
+      statusEl.textContent = "正在后台抓取最新情报，完成后自动更新本页…";
+      return;
+    }
+    if (lastStatusError) {
+      statusEl.textContent = lastStatusError;
+      return;
+    }
+    if (statusUp && status) {
+      const autoLabel = status.intervalMs
+        ? `每 ${Math.max(1, Math.round(status.intervalMs / 60000))} 分钟抓取`
+        : "每小时抓取";
+      statusEl.textContent = `自动更新开启 · ${autoLabel} · 下次 ${formatClock(status.nextUpdateAt)}`;
+    } else {
+      const iso = DATA?.meta?.nextUpdateAt || DATA?.meta?.nextUpdateLabel || "";
+      statusEl.textContent = `每小时自动更新 · 下次约 ${formatClock(iso)}`;
+    }
+  }
+
+  async function applyFreshData(reason = "auto") {
+    const next = await loadData();
+    if (!next || !Array.isArray(next.items)) return false;
+    const prevTop = featuredItems()[0]?.title || "";
+    const prevTotal = DATA?.items?.length || 0;
+    const unchanged =
+      next.meta?.updatedAt &&
+      next.meta.updatedAt === DATA?.meta?.updatedAt &&
+      prevTotal === next.items.length;
+    DATA = next;
+    if (!unchanged || reason === "initial") renderAll();
+    if (reason !== "initial") {
+      const nextTop = featuredItems()[0]?.title || "";
+      if (prevTop !== nextTop || prevTotal !== next.items.length) {
+        showToast("已自动更新最新情报");
+      }
+    }
+    return true;
+  }
+
+  async function checkForUpdates({ forceData = false } = {}) {
+    if (livePolling || !DATA) return;
+    livePolling = true;
+    try {
+      let status = null;
+      if (liveApiAvailable !== false) {
+        try {
+          const res = await fetchWithTimeout(`./api/status?ts=${Date.now()}`, { cache: "no-store" });
+          if (res.ok) {
+            const payload = await res.json();
+            if (payload && typeof payload.updating === "boolean") {
+              status = payload;
+              lastKnownStatus = status;
+              liveApiAvailable = true;
+              if (!status.lastError) lastStatusError = null;
+            } else {
+              liveApiAvailable = false;
+            }
+          } else {
+            liveApiAvailable = false;
+          }
+        } catch {
+          liveApiAvailable = false;
+        }
+      }
+      renderLiveStatus(status);
+
+      const serverUpdatedAt = status?.updatedAt || null;
+      const dataChanged =
+        Boolean(forceData) ||
+        (serverUpdatedAt && serverUpdatedAt !== DATA.meta?.updatedAt);
+
+      if (dataChanged && !status?.updating) {
+        await applyFreshData("auto");
+      } else if (liveApiAvailable === false && !status?.updating) {
+        // Static hosting (GitHub Pages) has no /api/status: always pull
+        // data/site.json bypassing the browser HTTP cache (GitHub Pages' own
+        // CDN may still cache for up to ~10 min; changes then render in place).
+        lastStatusError = null;
+        renderLiveStatus(null);
+        await applyFreshData("static");
+      }
+    } catch (error) {
+      lastStatusError = `自动更新状态检查失败：${error.message}`;
+      renderLiveStatus(null);
+    } finally {
+      livePolling = false;
+    }
+  }
+
+  async function triggerManualRefresh() {
+    if (manualRefreshing) return;
+    manualRefreshing = true;
+    renderLiveStatus({ updating: true });
+    showToast("正在抓取最新情报…");
+    let succeeded = false;
+    try {
+      const res = await fetchWithTimeout("./api/refresh", { method: "POST" }, 8000);
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const beforeUpdatedAt = DATA?.meta?.updatedAt || "";
+      const deadline = Date.now() + 150_000;
+      while (Date.now() < deadline) {
+        await new Promise((resolve) => setTimeout(resolve, 3000));
+        const statusRes = await fetchWithTimeout("./api/status", { cache: "no-store" }, 5000);
+        if (!statusRes.ok) break;
+        const status = await statusRes.json();
+        lastKnownStatus = status;
+        renderLiveStatus(status);
+        if (!status.updating) {
+          await applyFreshData("manual");
+          lastStatusError = status.lastError ? `本次抓取提示：${status.lastError}` : null;
+          succeeded = !status.lastError || status.updatedAt !== beforeUpdatedAt;
+          if (status.updatedAt === beforeUpdatedAt && !status.lastError) {
+            showToast("已检查数据源，暂无新内容");
+          } else if (!succeeded) {
+            showToast(status.lastError || "抓取失败，已保留原数据");
+          }
+          break;
+        }
+      }
+    } catch (error) {
+      lastStatusError = "立即抓取失败（本地预览服务需在线）：" + error.message;
+      showToast("立即抓取失败，请确认本地预览服务在运行");
+    } finally {
+      manualRefreshing = false;
+      renderLiveStatus();
+      void checkForUpdates();
+    }
+    return succeeded;
+  }
+
+  function startAutoUpdateLoop() {
+    const btn = $("#featuredRefreshBtn");
+    if (btn) btn.addEventListener("click", triggerManualRefresh);
+
+    void checkForUpdates({ forceData: true });
+    let tick = 0;
+    setInterval(() => {
+      if (document.visibilityState === "hidden") return;
+      tick += 1;
+      // Local server: cheap /api/status poll every 30s; static hosting: pull
+      // site.json every tick (30s) bypassing browser cache (CDN TTL still applies).
+      const forceData = liveApiAvailable === false ? true : false;
+      void checkForUpdates({ forceData });
+    }, 30_000);
+    document.addEventListener("visibilitychange", () => {
+      if (document.visibilityState === "visible") void checkForUpdates();
+    });
   }
 
   async function init() {
+    syncHeaderOffset();
     try {
       DATA = await loadData();
       MARKET = window.__AI_CONSUMPTION__ || null;
+      OPPORTUNITY = window.__AI_OPPORTUNITY__ || null;
       if (!DATA || !Array.isArray(DATA.items)) throw new Error("site data is empty");
       bindEvents();
       renderAll();
+      startAutoUpdateLoop();
     } catch (error) {
       console.error(error);
       const heroCard = $("#heroCard");
