@@ -5,8 +5,32 @@
     <link>https://ikunops.github.io/ai-wool-daily/</link>
     <description>每小时自动汇总全球与国内的 AI 免费额度、学生认证福利、新用户赠送、限时活动和第三方中转站情报。官方来源优先，社区线索单独标注风险。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 26 Dec 2026 19:52:59 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 23:19:01 GMT</lastBuildDate>
     <atom:link href="https://ikunops.github.io/ai-wool-daily/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Deepseek Harness 0.4.0 首个 rc 版本发布：新增会话全文搜索、辅助模型配置等功能</title>
+      <link>https://www.ithome.com/1/047/995.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/047/995.htm</guid>
+      <pubDate>Sat, 26 Dec 2026 23:00:28 GMT</pubDate>
+      <description>IT之家 12 月 27 日消息，深度求索现已在 GitHub 发布 Deepseek Harness 0.4.0 的首个 rc 版本 rc.1，本次更新修复了大量问题，并带来一系列新功能。IT之家附本次更新详情如下：新增功能新增会话全文搜索：侧边栏可搜索会话标题、正文、思考和工具调用内容，并接入模型搜索工具。新增辅助模型配置，可在标题、翻译、时间线和自动审查功能中按任务选择模型，迁移方式见升级指南。工作区支持配置多个本地目录。体验优… · 额度：快讯</description>
+      <category>模型发布</category>
+    </item>
+    <item>
+      <title>微软确认 OneDrive 和 SharePoint 开发已引入 AI 智能体编程，此前公司部分项目已有超 20% 代码为自动生成</title>
+      <link>https://www.ithome.com/1/047/993.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/047/993.htm</guid>
+      <pubDate>Sat, 26 Dec 2026 22:44:39 GMT</pubDate>
+      <description>IT之家 12 月 27 日消息，微软应用与智能体业务执行副总裁 Jeff Teper 于 12 月 24 日在 X 平台发文，确认 OneDrive 和 SharePoint 团队正在借助 AI 智能体进行软件开发，以提升服务的安全性、可靠性和运行速度，同时为桌面端、网页端和移动端带来更好的使用体验。事实上，微软早已承认如今 Windows 系统开发工作已大量融入 AI，这与微软 CEO 萨提亚・纳德拉此前的表态相呼应。他在 202… · 额度：快讯</description>
+      <category>政策监管</category>
+    </item>
+    <item>
+      <title>North Korean crypto hacks are reportedly powered by AI and social engineering</title>
+      <link>https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/</guid>
+      <pubDate>Sat, 26 Dec 2026 21:30:32 GMT</pubDate>
+      <description>vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange. · 额度：快讯</description>
+      <category>行业动态</category>
+    </item>
     <item>
       <title>还是给 Emby 观影助手加了内置播放器，macOS GitHub 版依旧完全免费</title>
       <link>https://www.v2ex.com/t/1267884</link>
@@ -86,22 +110,6 @@
       <pubDate>Sat, 26 Dec 2026 09:02:29 GMT</pubDate>
       <description>IT之家 12 月 26 日消息，近日，围绕美国人工智能公司 Anthropic 旗下 Claude 的数据获取和模型使用政策，中国科技行业出现一波限制措施。中国播客基础设施平台声湃（WavPub）、蚂蚁集团旗下 AI 团队 inclusionAI，以及国内 AI 企业原点星辉（StartLux）先后采取行动，分别从内容访问、开源模型授权等方面限制 Anthropic 获取或使用相关资源。此次争议与 Anthropic 近期调整 Cl… · 额度：快讯</description>
       <category>模型发布</category>
-    </item>
-    <item>
-      <title>22 万块英伟达 GB300 训练 20 天：网友估算 Grok 单次训练成本约 2.44 亿美元，获马斯克认可</title>
-      <link>https://www.ithome.com/1/047/920.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/920.htm</guid>
-      <pubDate>Sat, 26 Dec 2026 08:38:22 GMT</pubDate>
-      <description>IT之家 12 月 26 日消息，金融科技公司 Fintool 创始人尼古拉斯 · 布斯塔曼特（Nicolas Bustamante）根据马斯克此前披露的训练规模和时间，估算了 SpaceXAI 训练新一代 3.6 万亿参数 Grok 模型所需的算力成本。马斯克则回应称“Bullseye”（正中靶心）。按照他的估算，以 SpaceX 使用 22 万块英伟达 GB300 连续运行 20 天计算，单次训练的自有硬件成本约为 2.44 亿美… · 额度：快讯</description>
-      <category>模型发布</category>
-    </item>
-    <item>
-      <title>2026 年科技圈荒诞事件盘点：Anthropic 与五角大楼冲突、OpenAI 智能体越狱、英伟达黄仁勋婚外情风波</title>
-      <link>https://www.ithome.com/1/047/905.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/905.htm</guid>
-      <pubDate>Sat, 26 Dec 2026 08:09:49 GMT</pubDate>
-      <description>IT之家 12 月 26 日消息，科技媒体 TechCrunch 昨日发文，盘点了 2026 年科技行业的一系列离奇事件。与去年相比，今年的种种怪象显得更加复杂，也更令人不安。去年，AI 能力不断提升，科技巨头与白宫的关系日益紧密，同时也出现了马斯克打造 AI 二次元女友、抗衰老富豪布莱恩 · 约翰逊（Bryan Johnson）直播服用致幻蘑菇、OpenAI CEO 萨姆 · 奥尔特曼（Sam Altman）因橄榄油用法受到调侃等事… · 额度：快讯</description>
-      <category>行业动态</category>
     </item>
     <item>
       <title>让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考</title>
@@ -184,6 +192,14 @@
       <category>行业动态</category>
     </item>
     <item>
+      <title>参加 ADC AI 电影制作竞赛，白嫖 30000 积分，畅跑 Seedance 2.5！</title>
+      <link>https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qc0hJWUphZ2VkOFBXZjdwLTdabTNZbDlkZHljUzd2Q1N5TjZUQS1BdzdQb0dNcGZBYTRVWEQ3RE8tMFFSVklPRTlMczAyT3dM?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qc0hJWUphZ2VkOFBXZjdwLTdabTNZbDlkZHljUzd2Q1N5TjZUQS1BdzdQb0dNcGZBYTRVWEQ3RE8tMFFSVklPRTlMczAyT3dM?oc=5</guid>
+      <pubDate>Sat, 26 Dec 2026 00:50:23 GMT</pubDate>
+      <description>NodeSeek 社区免费福利线报，点击查看原帖确认领取条件。 · 额度：免费福利</description>
+      <category>社区线索</category>
+    </item>
+    <item>
       <title>2026 was the year AI pace-quitting became a thing</title>
       <link>https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/</link>
       <guid isPermaLink="true">https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/</guid>
@@ -248,14 +264,6 @@
       <category>行业动态</category>
     </item>
     <item>
-      <title>已用上免费一个月的GPT business</title>
-      <link>https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Qc0xteExSWGZUcVpJNFd3REZoZlFvS2I5M2o5RXFwTjZVZzhTOVRRcVVvSUJKN2VmX1JxZ0NrVjVXVWFwdVJ0YkRiejlTWDIz?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Qc0xteExSWGZUcVpJNFd3REZoZlFvS2I5M2o5RXFwTjZVZzhTOVRRcVVvSUJKN2VmX1JxZ0NrVjVXVWFwdVJ0YkRiejlTWDIz?oc=5</guid>
-      <pubDate>Fri, 25 Dec 2026 11:58:35 GMT</pubDate>
-      <description>NodeSeek 社区免费福利线报，点击查看原帖确认领取条件。 · 额度：免费福利</description>
-      <category>社区线索</category>
-    </item>
-    <item>
       <title>grok 免费试用两周</title>
       <link>https://news.google.com/rss/articles/CBMiR0FVX3lxTE1EUWNrTlFjbF9SdXl4YkRzalRaV2loRGZXbzJENGZXeGxYcURabmFNamptLXpHV1V2RjVQb1dVRE04Z2oyY2Jn?oc=5</link>
       <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiR0FVX3lxTE1EUWNrTlFjbF9SdXl4YkRzalRaV2loRGZXbzJENGZXeGxYcURabmFNamptLXpHV1V2RjVQb1dVRE04Z2oyY2Jn?oc=5</guid>
@@ -318,14 +326,6 @@
       <pubDate>Fri, 25 Dec 2026 01:49:35 GMT</pubDate>
       <description>LINUX DO 社区免费福利线报，点击查看原帖确认领取条件。 · 额度：免费福利</description>
       <category>社区线索</category>
-    </item>
-    <item>
-      <title>派早报：腾讯混元发布 Hy4.1 flash 模型等</title>
-      <link>https://sspai.com/post/121513</link>
-      <guid isPermaLink="true">https://sspai.com/post/121513</guid>
-      <pubDate>Fri, 25 Dec 2026 00:49:03 GMT</pubDate>
-      <description>智谱开源 GLM-5.4 AI 模型。OpenAI 升级 ChatGPT 与 Codex 声音生成能力等查看全文 · 额度：快讯</description>
-      <category>模型发布</category>
     </item>
   </channel>
 </rss>
