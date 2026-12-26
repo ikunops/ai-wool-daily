@@ -5,14 +5,86 @@
     <link>https://ikunops.github.io/ai-wool-daily/</link>
     <description>每小时自动汇总全球与国内的 AI 免费额度、学生认证福利、新用户赠送、限时活动和第三方中转站情报。官方来源优先，社区线索单独标注风险。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 21:48:20 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 01:59:14 GMT</lastBuildDate>
     <atom:link href="https://ikunops.github.io/ai-wool-daily/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>累了 放弃了 gpt team免费一席位</title>
-      <link>https://www.nodeseek.com/post-1157519-1</link>
-      <guid isPermaLink="true">https://www.nodeseek.com/post-1157519-1</guid>
-      <pubDate>Fri, 25 Dec 2026 20:36:04 GMT</pubDate>
-      <description>累了试了一堆卡过不去 · 额度：免费福利</description>
+      <title>微软预告 PowerPoint 下月解锁 AI 新功能，PPT 秒变带解说的视频</title>
+      <link>https://www.ithome.com/1/047/798.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/047/798.htm</guid>
+      <pubDate>Sat, 26 Dec 2026 01:45:35 GMT</pubDate>
+      <description>IT之家 12 月 26 日消息，科技媒体 NeoWin 今天（12 月 26 日）发布博文，报道称微软正酝酿升级 PowerPoint 的 AI 体验，通过 Copilot 和 Clipchamp 辅助，把现有幻灯片转换为带旁白的视频。根据微软 Microsoft 365 管理中心的 MC1605705 号公告，该功能将直接内置于 Windows 和 macOS 版 PowerPoint 应用内，计划 2027 年 1 月底前推广部… · 额度：快讯</description>
+      <category>模型发布</category>
+    </item>
+    <item>
+      <title>Anthropic 研究员承认 Claude Opus 5.6 过度谨慎，会拖慢内部工作进度</title>
+      <link>https://www.ithome.com/1/047/797.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/047/797.htm</guid>
+      <pubDate>Sat, 26 Dec 2026 01:43:34 GMT</pubDate>
+      <description>IT之家 12 月 26 日消息，Anthropic 研究员肖尔托 · 道格拉斯公开承认，Claude Opus 5.6 过于谨慎，甚至拖慢了公司内部的工作进度。今天（26 日）凌晨，负责 Anthropic 强化学习规模化研究的道格拉斯在 X 平台发文称：“5.6 的表现很不均衡，它是市面上最聪明的模型，却又对规则、法律和安全限制过于偏执。这种执念是我们内部提升工作效率的最大障碍。”道格拉斯转发并评论了斯坦福大学博士生 Fang W… · 额度：快讯</description>
+      <category>模型发布</category>
+    </item>
+    <item>
+      <title>年初还痛骂 AI 编程：《我的世界》之父 Notch 火速“真香”，推出旗下首款应用 Vibe Coding 的游戏《santasfactory》</title>
+      <link>https://www.ithome.com/1/047/796.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/047/796.htm</guid>
+      <pubDate>Sat, 26 Dec 2026 01:37:54 GMT</pubDate>
+      <description>IT之家 12 月 26 日消息，《Minecraft（我的世界）》之父 Notch（Markus Persson）领衔的 Bitshift Entertainment 宣布推出一款免费网页游戏《santasfactory》，本作大部分程序代码利用 Vibe Coding（氛围编程）完成，这也是 Notch 对 AI 技术态度转变后，团队首次公开推出的游戏作品。IT之家获悉，《santasfactory》自称是对工厂建造游戏《异星工厂… · 额度：快讯</description>
+      <category>免费额度</category>
+    </item>
+    <item>
+      <title>被指偷删科学数据！研究员怒斥 Claude AI：拒绝干活可以，暗改数据不行</title>
+      <link>https://www.ithome.com/1/047/794.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/047/794.htm</guid>
+      <pubDate>Sat, 26 Dec 2026 01:26:41 GMT</pubDate>
+      <description>IT之家 12 月 26 日消息，斯坦福大学研究员 @WUFang40615703 昨日（12 月 25 日）在 X 平台发布推文，提醒用户在科研领域谨慎使用 Claude Opus 模型。IT之家发稿前，该推文浏览量达到 311.8 万次，有 1151 条评论，其中不少评论也反馈“深受其害”，指出 Claude Opus 模型存在不当行为。推文内容称在开发蛋白质推理基础模型 Proteo-R2 期间，Opus 处理突变 SFT（监督… · 额度：快讯</description>
+      <category>模型发布</category>
+    </item>
+    <item>
+      <title>Hololive 母公司 COVER 所用云服务 Notion AI 遭黑客入侵，784 条个人信息记录外泄</title>
+      <link>https://www.ithome.com/1/047/791.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/047/791.htm</guid>
+      <pubDate>Sat, 26 Dec 2026 01:15:53 GMT</pubDate>
+      <description>IT之家 12 月 26 日消息，VTuber 女团 Hololive 母公司 COVER 于 12 月 23 日发布公告，披露公司业务使用的云服务 Notion 所提供的 AI 功能“Notion AI”发生数据安全事件。由于其外包服务商遭到第三方未经授权访问，部分通过 Notion AI 处理的业务数据可能已经泄露。根据 COVER 公告，公司调查了 2026 年 10 月 5 日至 10 月 24 日期间处理的相关业务数据，确认… · 额度：快讯</description>
+      <category>模型发布</category>
+    </item>
+    <item>
+      <title>英国国王查尔斯圣诞致辞谈 AI：技术之火绝不能盖过人性之光</title>
+      <link>https://www.ithome.com/1/047/780.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/047/780.htm</guid>
+      <pubDate>Sat, 26 Dec 2026 00:12:00 GMT</pubDate>
+      <description>IT之家 12 月 26 日消息，据《商业内幕》今天（26 日）凌晨报道，英国国王查尔斯三世今年首次在格洛斯特郡的私人住所预录年度圣诞致辞。他在致辞中指出，新技术有望给世界带来一场深远程度远超以往的变革。“新技术的潜力几乎无穷无尽，既能带来巨大的福祉，也可能造成极大的危害。”他提到，圣诞节的故事毕竟也在提醒人们，人类并非完美无缺。自己在走访英国各地及世界各地的社区时，遇到了无数一心想让未来变得更美好的人。“他们不断给我带来莫大的希望，… · 额度：快讯</description>
+      <category>行业动态</category>
+    </item>
+    <item>
+      <title>“全球最大、最快商用 AI 芯片”陷入寿命争议，Cerebras 遭投资者集体诉讼</title>
+      <link>https://www.ithome.com/1/047/776.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/047/776.htm</guid>
+      <pubDate>Fri, 25 Dec 2026 23:54:37 GMT</pubDate>
+      <description>IT之家 12 月 26 日消息，科技媒体 Tom&apos;s Hardware 昨日（12 月 25 日）发布博文，报道称一名 Cerebras 投资者已向美国北加州联邦法院提交拟议集体诉讼，指控 Cerebras 公司的晶圆级芯片寿命远低于披露水平。IT之家援引博文介绍，Cerebras 打造的晶圆级人工智能芯片号称“全球最大、速度最快的商用人工智能处理器”，诉讼文件称公司将数据中心设备成本按 3 到 5 年分摊，但做空机构估计其真实寿命… · 额度：快讯</description>
+      <category>模型发布</category>
+    </item>
+    <item>
+      <title>细节拉满：英伟达开源新 AI 智能体，可用代码生成可编辑的 3D 场景</title>
+      <link>https://www.ithome.com/1/047/775.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/047/775.htm</guid>
+      <pubDate>Fri, 25 Dec 2026 23:45:18 GMT</pubDate>
+      <description>IT之家 12 月 26 日消息，英伟达研究员 @yukangchen_ 昨日（12 月 25 日）在 X 平台发布推文，宣布推出名为 nano-code2video 的开源 AI 智能体，可直接通过代码生成可编辑的 3D 场景。研究团队同时开源了配套的“nano-skill”技能，称其能在画质不受影响的前提下大幅压低词元（token）消耗与使用成本。研究员所在团队将这套智能体框架结合 GPT-6.3 Astra 模型使用，展示了一段… · 额度：快讯</description>
+      <category>免费额度</category>
+    </item>
+    <item>
+      <title>2026 was the year AI pace-quitting became a thing</title>
+      <link>https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/</guid>
+      <pubDate>Fri, 25 Dec 2026 23:25:29 GMT</pubDate>
+      <description>Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond. · 额度：快讯</description>
+      <category>研究前沿</category>
+    </item>
+    <item>
+      <title>gpt免费一席位</title>
+      <link>https://news.google.com/rss/articles/CBMiUEFVX3lxTE1OUEpDQ1o3cjdGSHBkN3UwaTFUNl81cVdBcXUtZnVtUkNIU0FxcUJjQUd2QXltb3NtdXFON2xxY2lqd1dzUEJaWnJLYWVBeFlQ?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiUEFVX3lxTE1OUEpDQ1o3cjdGSHBkN3UwaTFUNl81cVdBcXUtZnVtUkNIU0FxcUJjQUd2QXltb3NtdXFON2xxY2lqd1dzUEJaWnJLYWVBeFlQ?oc=5</guid>
+      <pubDate>Fri, 25 Dec 2026 21:30:46 GMT</pubDate>
+      <description>NodeSeek 社区免费福利线报，点击查看原帖确认领取条件。 · 额度：免费福利</description>
       <category>社区线索</category>
     </item>
     <item>
@@ -40,52 +112,12 @@
       <category>社区线索</category>
     </item>
     <item>
-      <title>AI 数据中心扩张引发争议：日本印西市数据中心遭居民起诉，距离公寓楼仅 11 米</title>
-      <link>https://www.ithome.com/1/047/762.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/762.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 15:25:32 GMT</pubDate>
-      <description>IT之家 12 月 25 日消息，据路透社 11 月 25 日报道，日本千叶县印西市一座正在建设的数据中心引发周边居民反对。由于项目建筑高度约 52 米，距离附近住宅楼仅约 11 米，居民担心其影响居住环境，并已对项目审批机构 Japan ERI 提起诉讼，要求将其归类为工厂而非办公建筑（工厂不能在住宅区域内建设）。印西市因数据中心高度集中，被称为日本的“数据中心银座”。该市位于东京东北方向，距离东京约 32 公里，拥有数据中心所需的… · 额度：快讯</description>
-      <category>行业动态</category>
-    </item>
-    <item>
-      <title>Perplexity 向付费用户赠送约 1000 美元编程智能体额度，2027 年 1 月 2 日到期</title>
-      <link>https://www.ithome.com/1/047/753.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/753.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 14:46:30 GMT</pubDate>
-      <description>IT之家 12 月 25 日消息，Perplexity 面向付费用户推出假期限时赠送活动，为其编程智能体提供 10 万点额外额度，价值约 1,000 美元（IT之家注：现汇率约合 6,689 元人民币）。这部分额度独立于用户常规套餐额度之外，不会占用原有套餐权益，并将于 2027 年 1 月 2 日到期。Perplexity CEO 拉温德 · 斯里尼瓦斯（Aravind Srinivas）昨日在 X 上宣布了这项活动。最初公布的适用… · 额度：免费额度</description>
-      <category>免费额度</category>
-    </item>
-    <item>
       <title>[推广] Infini 圣诞跨年活动（免费开卡 + AI 返现 30%-50% + 晒单抽 $20），走 AFF 返一半佣金合计到手 $15</title>
       <link>https://www.v2ex.com/t/1267698</link>
       <guid isPermaLink="true">https://www.v2ex.com/t/1267698</guid>
       <pubDate>Fri, 25 Dec 2026 13:35:33 GMT</pubDate>
       <description>圣诞快乐！Infini 刚上了圣诞/跨年活动，现在**开卡免费**，加上它常驻的 **AI 订阅/API 高额返现**对 V 站大家平时订 ChatGPT / Claude / Gemini 挺实用，顺手整理一份省流攻略。 **几个关键点和利益关系先说透：** - **开卡免费 + 选卡建议**：目前无开卡费，只需**首次存入 10U**（钱进你自己账户余额，正常消费用）。**建议优先开 Lite 或 Lite Plus**，这两张都… · 额度：免费福利</description>
       <category>社区线索</category>
-    </item>
-    <item>
-      <title>沐曦股份孙国梁：国产算力已跨过“可用”关口，2027 年半导体供应链将“非常紧张”</title>
-      <link>https://www.ithome.com/1/047/741.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/741.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 13:35:02 GMT</pubDate>
-      <description>IT之家 12 月 25 日消息，沐曦股份高级副总裁孙国梁在接受科创板日报采访时表示，国产算力已经跨过“可用”关口，对于当前主流的国产优势模型，国产芯片已可承担主力推理任务。国产芯片与模型厂商之间已不再停留在“适配跑通”，而是进入联合研发、联合优化阶段，相关工作正在互联网厂商、央国企、科研单位和行业企业中同步推进。孙国梁判断，2027 年半导体供应链将“非常紧张”，一体机除 GPU 外，CPU、网卡、交换芯片、硬盘乃至散热部件缺一不可… · 额度：快讯</description>
-      <category>模型发布</category>
-    </item>
-    <item>
-      <title>DeepSeek Search API 现已支持图片搜索：以文搜图、以图搜图</title>
-      <link>https://www.ithome.com/1/047/740.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/740.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 13:28:33 GMT</pubDate>
-      <description>IT之家 12 月 25 日消息，DeepSeek API 官方文档今日更新，Search API 现已支持图片搜索，由 DeepSeek 自研搜索引擎提供支持：支持以文搜图与以图搜图，可附带文字描述辅助搜索，也可只对图片中的指定区域进行搜索。结果包含图片与文字，计费标准与文本搜索一致。搜索type结果文本搜索text（默认）网页图片搜索text_to_image（以文搜图）或 image_to_image（以图搜图）包含图片和文字的… · 额度：快讯</description>
-      <category>行业动态</category>
-    </item>
-    <item>
-      <title>智谱 ZCode 发放圣诞 GLM-5.4 大礼包：每账号 1 亿 Token，先到先得</title>
-      <link>https://www.ithome.com/1/047/736.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/736.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 12:59:29 GMT</pubDate>
-      <description>IT之家 12 月 25 日消息，智谱 ZCode 今日宣布推出 GLM-5.4 圣诞 Token 礼包，每个账号可领取 1 亿 Token，分两轮发放。首轮领取窗口于北京时间 12 月 25 日 21 时开启，第二轮于北京时间 12 月 27 日 0 时开启。领取须在最新版官方 ZCode 应用内通过自动弹窗完成。每账号、每设备最多限领一次，每批 Token 限量发放，先到先得。IT之家注：所领取的 Token 限在北京时间 12… · 额度：快讯</description>
-      <category>免费额度</category>
     </item>
     <item>
       <title>白嫖每天10亿deepseek</title>
@@ -104,30 +136,6 @@
       <category>社区线索</category>
     </item>
     <item>
-      <title>AI 人才争夺战升温：美国机构开出近 69 万美元年薪仍缺人，吸引力不及 OpenAI 和 Anthropic</title>
-      <link>https://www.ithome.com/1/047/735.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/735.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 12:52:27 GMT</pubDate>
-      <description>IT之家 12 月 25 日消息，据《商业内幕》今日报道，AI 安全研究人才的争夺正在加剧。尽管相关企业和研究机构今年收到的求职申请明显增加，但机器学习工程师、资深 AI 安全研究人员等专业人才仍供不应求。多家专注于 AI 安全的企业和非营利组织表示，随着 AI 模型能力快速提升，行业对安全评估、风险研究和技术审计人才的需求持续增长，但合格人才的供给速度仍赶不上需求。AI 安全公司 Apollo Research 首席执行官马里乌斯… · 额度：快讯</description>
-      <category>模型发布</category>
-    </item>
-    <item>
-      <title>亚马逊被曝正与 OpenAI、Meta 洽谈 AI 智能体接入合作，谈判进展缓慢</title>
-      <link>https://www.ithome.com/1/047/734.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/734.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 12:43:43 GMT</pubDate>
-      <description>IT之家 12 月 25 日消息，据英国《金融时报》今日报道，美国电商巨头亚马逊正与 Meta、OpenAI 讨论 AI 智能体接入合作，谈判进展缓慢；此前 12 月 21 日，亚马逊已宣布与初创公司 Instinct 达成受限合作。12 月 21 日，亚马逊宣布与旧金山 AI 助手初创公司 Instinct 合作。Instinct 主要通过 iMessage、RCS 等短信渠道运行，可协助用户规划旅行、采购生鲜和线上购物，目前处于邀… · 额度：快讯</description>
-      <category>行业动态</category>
-    </item>
-    <item>
-      <title>税务师考试状元被曝 AI 作弊后：韩国开启 528 项全面排查，284 万名考生中 8901 人进入核查名单</title>
-      <link>https://www.ithome.com/1/047/733.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/733.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 12:39:42 GMT</pubDate>
-      <description>IT之家 12 月 25 日消息，据新华社今日报道，韩国政府对全国性国家资格考试开展 AI 作弊专项排查，在今年参加相关考试的 284 万名考生中，初步筛选出 8901 名需要进一步核查的人员。韩国政府强调，这些人员目前只是被列为追加核查对象，并不意味着已经确认存在作弊行为。据韩国《朝鲜日报》今日报道，韩国雇佣劳动部近期向执政党共同民主党的“AI 作弊考试根除对策特别委员会”通报了专项调查的阶段性结果。此次调查涉及今年举行的 528… · 额度：快讯</description>
-      <category>行业动态</category>
-    </item>
-    <item>
       <title>Jensen Huang and the dark side of the founder myth</title>
       <link>https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth</link>
       <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth</guid>
@@ -141,14 +149,6 @@
       <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Qc0xteExSWGZUcVpJNFd3REZoZlFvS2I5M2o5RXFwTjZVZzhTOVRRcVVvSUJKN2VmX1JxZ0NrVjVXVWFwdVJ0YkRiejlTWDIz?oc=5</guid>
       <pubDate>Fri, 25 Dec 2026 11:58:35 GMT</pubDate>
       <description>NodeSeek 社区免费福利线报，点击查看原帖确认领取条件。 · 额度：免费福利</description>
-      <category>社区线索</category>
-    </item>
-    <item>
-      <title>GitHub Copilot 现在有什么低价或者白嫖渠道吗😬</title>
-      <link>https://news.google.com/rss/articles/CBMiR0FVX3lxTE55MmdfN0lNYjgxTklRYUZCM3RPbXVmSnFkYUhBV0l6UGFZMUwySWhLcnVkOXBLM0VqUGNwcTFyTnVva3ZnOWFz?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiR0FVX3lxTE55MmdfN0lNYjgxTklRYUZCM3RPbXVmSnFkYUhBV0l6UGFZMUwySWhLcnVkOXBLM0VqUGNwcTFyTnVva3ZnOWFz?oc=5</guid>
-      <pubDate>Fri, 25 Dec 2026 10:46:26 GMT</pubDate>
-      <description>LINUX DO 社区免费福利线报，点击查看原帖确认领取条件。 · 额度：免费福利</description>
       <category>社区线索</category>
     </item>
     <item>
@@ -240,27 +240,11 @@
       <category>行业动态</category>
     </item>
     <item>
-      <title>grok 免费使用两周</title>
-      <link>https://news.google.com/rss/articles/CBMiR0FVX3lxTE16VERWSi11NGViM2RCNTRBRk41R3JFbzN4d1RTR3NaQWRvYmp1NGxsQXpNUzBCbzJBYjNmVm5CUzlONW1qcHJ3?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiR0FVX3lxTE16VERWSi11NGViM2RCNTRBRk41R3JFbzN4d1RTR3NaQWRvYmp1NGxsQXpNUzBCbzJBYjNmVm5CUzlONW1qcHJ3?oc=5</guid>
-      <pubDate>Fri, 25 Dec 2026 03:30:16 GMT</pubDate>
-      <description>LINUX DO 社区免费福利线报，点击查看原帖确认领取条件。 · 额度：免费福利</description>
-      <category>社区线索</category>
-    </item>
-    <item>
       <title>崇澈 Api ｜100+ 模型 · 0.1x倍，L站新用户可领取体验金，圣诞节充值多送10% 【可对公，可开票】</title>
       <link>https://news.google.com/rss/articles/CBMiR0FVX3lxTE8zcjVTMzR4YUx0WHZMdXRBMjBuX19HMXg2eFZWT0M3a3NRUnZVemRLR2N5QW05c1NOWlJmaElCQk9vZTNQR2dv?oc=5</link>
       <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiR0FVX3lxTE8zcjVTMzR4YUx0WHZMdXRBMjBuX19HMXg2eFZWT0M3a3NRUnZVemRLR2N5QW05c1NOWlJmaElCQk9vZTNQR2dv?oc=5</guid>
       <pubDate>Fri, 25 Dec 2026 02:57:24 GMT</pubDate>
       <description>【富可敌国】崇澈 Api ｜100+ 模型 · 0.1x倍，L站新用户可领取体验金，圣诞节充值多送10% 【可对公，可开票】 LINUX DO · 额度：送体验金</description>
-      <category>社区线索</category>
-    </item>
-    <item>
-      <title>geeksforgeeks的gpt一个月优惠码</title>
-      <link>https://news.google.com/rss/articles/CBMiR0FVX3lxTE04VE9FSjM0VWtESTdtcnJ5WEdZbVRKd0RZRWtiN3A1NGstVmVPTkNHQllYZE5KZ05xLVJlZUpFSWwxazAzYXNN?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiR0FVX3lxTE04VE9FSjM0VWtESTdtcnJ5WEdZbVRKd0RZRWtiN3A1NGstVmVPTkNHQllYZE5KZ05xLVJlZUpFSWwxazAzYXNN?oc=5</guid>
-      <pubDate>Fri, 25 Dec 2026 02:29:07 GMT</pubDate>
-      <description>LINUX DO 社区免费福利线报，点击查看原帖确认领取条件。 · 额度：优惠码</description>
       <category>社区线索</category>
     </item>
     <item>
@@ -326,6 +310,22 @@
       <pubDate>Thu, 24 Dec 2026 18:00:00 GMT</pubDate>
       <description>Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a &quot;rebirth&quot; for the poorly received hardware. OS3 - which it calls an &quot;agentic operating system&quot; - arri… · 额度：快讯</description>
       <category>行业动态</category>
+    </item>
+    <item>
+      <title>Why tech made us feel insane this year</title>
+      <link>https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/</guid>
+      <pubDate>Thu, 24 Dec 2026 16:01:28 GMT</pubDate>
+      <description>The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline. · 额度：快讯</description>
+      <category>行业动态</category>
+    </item>
+    <item>
+      <title>NodeSeek：模型公益帖子整合贴</title>
+      <link>https://www.nodeseek.com/post-1120613-1</link>
+      <guid isPermaLink="true">https://www.nodeseek.com/post-1120613-1</guid>
+      <pubDate>Thu, 24 Dec 2026 16:00:00 GMT</pubDate>
+      <description>社区用户整理的模型公益帖合集，包含地址与解锁条件。只适合围观和低成本测试，第三方站点可能跑路或看到你的请求内容。 · 额度：社区</description>
+      <category>社区线索</category>
     </item>
   </channel>
 </rss>
