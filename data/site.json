@@ -8,11 +8,11 @@
     "pagesUrl": "https://ikunops.github.io/ai-wool-daily/",
     "timezone": "Asia/Shanghai",
     "refreshIntervalMinutes": 60,
-    "generatedAt": "2026-12-27T17:14:42.642Z",
-    "updatedAt": "2026-12-27T17:14:42.642Z",
-    "updatedLabel": "2026-12-28 01:14",
-    "nextUpdateAt": "2026-12-27T18:00:00.000Z",
-    "nextUpdateLabel": "2026-12-28 02:00",
+    "generatedAt": "2026-12-27T21:48:32.659Z",
+    "updatedAt": "2026-12-27T21:48:32.659Z",
+    "updatedLabel": "2026-12-28 05:48",
+    "nextUpdateAt": "2026-12-27T22:00:00.000Z",
+    "nextUpdateLabel": "2026-12-28 06:00",
     "edition": "2026.12.28",
     "weekday": "星期一",
     "issue": "VOL. 008",
@@ -32,41 +32,6 @@
     }
   },
   "featured": [
-    {
-      "id": "community-e8a88ebd22d0",
-      "type": "community",
-      "category": "community",
-      "categoryLabel": "社区线索",
-      "title": "Claude订阅Kyc、门户验证、连续三天免费帮过验证！随机抽取！",
-      "summary": "LINUX DO 社区免费福利线报，点击查看原帖确认领取条件。",
-      "value": "免费福利",
-      "valueNote": "社区线报 · 自辨风险",
-      "region": "cn",
-      "tags": [
-        "社区线索",
-        "第三方"
-      ],
-      "eligibility": [],
-      "deadline": null,
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9hX3F5UnREQWRyVkUzNUpIRjRESnlRVGdwRXpucExEeTY0MEtkeUZSendZUUlfT0RpYjhMc3ktY2ZZNDhQa0Zn?oc=5",
-      "officialUrl": null,
-      "source": "LINUX DO",
-      "sourceName": "Google News",
-      "sourceDetail": "LINUX DO",
-      "sourceType": "community",
-      "verified": false,
-      "verifiedAt": null,
-      "featured": null,
-      "risk": "high",
-      "score": 38,
-      "steps": [],
-      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-27T16:38:48.000Z",
-      "discoveredAt": "2026-12-27T17:14:41.070Z",
-      "curated": false,
-      "firstSeenAt": "2026-12-27T17:14:41.070Z",
-      "firstSeenLabel": "2026-12-28 01:14"
-    },
     {
       "id": "community-d9798d29820d",
       "type": "community",
@@ -170,41 +135,6 @@
       "discoveredAt": "2026-12-27T10:54:46.219Z",
       "curated": false,
       "firstSeenAt": "2026-12-27T10:54:46.219Z",
-      "firstSeenLabel": "2026-12-27 18:54"
-    },
-    {
-      "id": "community-82a1b56fc72c",
-      "type": "community",
-      "category": "community",
-      "categoryLabel": "社区线索",
-      "title": "Vaaya 免费 LLM API：免绑卡、GitHub 老账号领每天自动领20 万 Token，无需额外操作，4 个开源模型+语音转录",
-      "summary": "NodeSeek 社区免费福利线报，点击查看原帖确认领取条件。",
-      "value": "免费 20万 Token",
-      "valueNote": "社区线报 · 自辨风险",
-      "region": "cn",
-      "tags": [
-        "社区线索",
-        "第三方"
-      ],
-      "eligibility": [],
-      "deadline": null,
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9WVlFSUHZTX2x1LUdFSjd6aVRyUGg4V1BaNGQySmlCLWFua1dwRzNaTUJCXy0zWXFXeEUxcVJzVElLa0NRWWV5N2E3MGtQNWJW?oc=5",
-      "officialUrl": null,
-      "source": "NodeSeek",
-      "sourceName": "Google News",
-      "sourceDetail": "NodeSeek",
-      "sourceType": "community",
-      "verified": false,
-      "verifiedAt": null,
-      "featured": null,
-      "risk": "high",
-      "score": 38,
-      "steps": [],
-      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-27T02:54:51.000Z",
-      "discoveredAt": "2026-12-27T10:54:46.396Z",
-      "curated": false,
-      "firstSeenAt": "2026-12-27T10:54:46.396Z",
       "firstSeenLabel": "2026-12-27 18:54"
     },
     {
@@ -628,6 +558,41 @@
       "firstSeenLabel": "2026-12-28 01:14"
     },
     {
+      "id": "community-a07dc1c2b18e",
+      "type": "community",
+      "category": "community",
+      "categoryLabel": "社区线索",
+      "title": "关于我白嫖半个月 gpt pro 这件事",
+      "summary": "告诉大家一个冷知识 GPT 如果在网页端订阅的话，是有宽限期的 你开着自动续费，但卡里不留钱，或者把卡冻结后，它会一直尝试扣费。 在这期间，你还是能正常使用订阅功能的 一般来说，宽限期在 15~25 天之间 理论上讲，你从 12.1 开始订阅 Pro，1.1 到期 但实际上，权益 1.15 才会失效 所以说你可以卡着这个点，一次 Pro 能用 45 天，相当于 8 个周限 我身边最长的一个朋友，他有 60 天的宽限期 有无评论区大佬晒…",
+      "value": "免费福利",
+      "valueNote": "社区线报 · 自辨风险",
+      "region": "cn",
+      "tags": [
+        "社区线索",
+        "第三方"
+      ],
+      "eligibility": [],
+      "deadline": null,
+      "url": "https://www.v2ex.com/t/1266755",
+      "officialUrl": null,
+      "source": "V2EX · OpenAI",
+      "sourceName": "V2EX · OpenAI",
+      "sourceDetail": "V2EX · OpenAI",
+      "sourceType": "community",
+      "verified": false,
+      "verifiedAt": null,
+      "featured": null,
+      "risk": "high",
+      "score": 40,
+      "steps": [],
+      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
+      "publishedAt": "2026-12-22T12:25:14.000Z",
+      "discoveredAt": "2026-12-27T21:48:31.874Z",
+      "curated": false,
+      "firstSeenAt": "2026-12-27T21:48:31.874Z",
+      "firstSeenLabel": "2026-12-28 05:48"
+    },
+    {
       "id": "offer-f1f8ab6acaed",
       "type": "offer",
       "category": "free_quota",
@@ -871,43 +836,107 @@
       "curated": false,
       "firstSeenAt": "2026-12-25T07:36:17.301Z",
       "firstSeenLabel": "2026-12-25 15:36"
+    },
+    {
+      "id": "offer-9019f4236b44",
+      "type": "offer",
+      "category": "free_quota",
+      "categoryLabel": "免费额度",
+      "title": "腾讯WorkBuddy首发接入混元Hy4大模型：限时免费体验！双端适配",
+      "summary": "腾讯WorkBuddy首发接入混元Hy4大模型：限时免费体验！双端适配 新浪财经",
+      "value": "免费额度",
+      "valueNote": "自动发现 · 待核实",
+      "region": "cn",
+      "tags": [
+        "自动发现",
+        "待核实"
+      ],
+      "eligibility": [],
+      "deadline": null,
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdWtIR1FuUGh4VHBLWWQtUWNwc3VoMGpqbUFzSmZEZk1jZDR5MlNzUWpOUGtyUjJaSHc2bDlHTklRNFNjd3djY0lseWtfT0FkTzAwTDBFOTY1R2xSMmRQS005MnhiQ003Vl93cEg3a3V4a0p2WmdGTDdFZ1lFWWVWTjhldFYyZw?oc=5",
+      "officialUrl": null,
+      "source": "新浪财经",
+      "sourceName": "Google News",
+      "sourceDetail": "新浪财经",
+      "sourceType": "media",
+      "verified": false,
+      "verifiedAt": null,
+      "featured": null,
+      "risk": "medium",
+      "score": 50,
+      "steps": [],
+      "warning": "自动抓取的优惠线索，领取前请以官方页面为准。",
+      "publishedAt": "2026-11-04T08:00:00.000Z",
+      "discoveredAt": "2026-12-25T07:26:46.664Z",
+      "curated": false,
+      "firstSeenAt": "2026-12-25T07:26:46.664Z",
+      "firstSeenLabel": "2026-12-25 15:26"
     }
   ],
   "latest": [
     {
-      "id": "community-e8a88ebd22d0",
-      "type": "community",
-      "category": "community",
-      "categoryLabel": "社区线索",
-      "title": "Claude订阅Kyc、门户验证、连续三天免费帮过验证！随机抽取！",
-      "summary": "LINUX DO 社区免费福利线报，点击查看原帖确认领取条件。",
-      "value": "免费福利",
-      "valueNote": "社区线报 · 自辨风险",
-      "region": "cn",
-      "tags": [
-        "社区线索",
-        "第三方"
-      ],
+      "id": "news-0bc02a3af1e9",
+      "type": "news",
+      "category": "model",
+      "categoryLabel": "模型发布",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "value": "快讯",
+      "valueNote": null,
+      "region": "global",
+      "tags": [],
       "eligibility": [],
       "deadline": null,
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9hX3F5UnREQWRyVkUzNUpIRjRESnlRVGdwRXpucExEeTY0MEtkeUZSendZUUlfT0RpYjhMc3ktY2ZZNDhQa0Zn?oc=5",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
       "officialUrl": null,
-      "source": "LINUX DO",
-      "sourceName": "Google News",
-      "sourceDetail": "LINUX DO",
-      "sourceType": "community",
+      "source": "TechCrunch AI",
+      "sourceName": "TechCrunch AI",
+      "sourceDetail": null,
+      "sourceType": "media",
       "verified": false,
       "verifiedAt": null,
       "featured": null,
-      "risk": "high",
-      "score": 38,
+      "risk": "medium",
+      "score": 42,
       "steps": [],
-      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-27T16:38:48.000Z",
-      "discoveredAt": "2026-12-27T17:14:41.070Z",
+      "warning": null,
+      "publishedAt": "2026-12-27T19:32:22.000Z",
+      "discoveredAt": "2026-12-27T21:48:27.387Z",
       "curated": false,
-      "firstSeenAt": "2026-12-27T17:14:41.070Z",
-      "firstSeenLabel": "2026-12-28 01:14"
+      "firstSeenAt": "2026-12-27T21:48:27.387Z",
+      "firstSeenLabel": "2026-12-28 05:48"
+    },
+    {
+      "id": "news-9a4d102fe8d8",
+      "type": "news",
+      "category": "industry",
+      "categoryLabel": "行业动态",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "value": "快讯",
+      "valueNote": null,
+      "region": "global",
+      "tags": [],
+      "eligibility": [],
+      "deadline": null,
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "officialUrl": null,
+      "source": "TechCrunch AI",
+      "sourceName": "TechCrunch AI",
+      "sourceDetail": null,
+      "sourceType": "media",
+      "verified": false,
+      "verifiedAt": null,
+      "featured": null,
+      "risk": "medium",
+      "score": 42,
+      "steps": [],
+      "warning": null,
+      "publishedAt": "2026-12-27T17:00:00.000Z",
+      "discoveredAt": "2026-12-27T21:48:27.387Z",
+      "curated": false,
+      "firstSeenAt": "2026-12-27T21:48:27.387Z",
+      "firstSeenLabel": "2026-12-28 05:48"
     },
     {
       "id": "news-714e21ab2725",
@@ -939,41 +968,6 @@
       "discoveredAt": "2026-12-27T17:14:37.436Z",
       "curated": false,
       "firstSeenAt": "2026-12-27T17:14:37.436Z",
-      "firstSeenLabel": "2026-12-28 01:14"
-    },
-    {
-      "id": "community-f9e7ccbb4d8f",
-      "type": "community",
-      "category": "community",
-      "categoryLabel": "社区线索",
-      "title": "【公益推广】顺手做了个天机资讯站 fatefuldawn.com，同步放 100 个天机公益站注册码（50 LDC / 个）",
-      "summary": "LINUX DO 社区免费福利线报，点击查看原帖确认领取条件。",
-      "value": "免费福利",
-      "valueNote": "社区线报 · 自辨风险",
-      "region": "cn",
-      "tags": [
-        "社区线索",
-        "第三方"
-      ],
-      "eligibility": [],
-      "deadline": null,
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAyMjJVMW4zMHJBczhteUF2ZlZSQ3h3bkxzUEtXT0JFMERqb0dWMmdkdUxwZTI3djVPWXhVbEUzdXd3NGlDMnU0?oc=5",
-      "officialUrl": null,
-      "source": "LINUX DO",
-      "sourceName": "Google News",
-      "sourceDetail": "LINUX DO",
-      "sourceType": "community",
-      "verified": false,
-      "verifiedAt": null,
-      "featured": null,
-      "risk": "high",
-      "score": 38,
-      "steps": [],
-      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-27T15:17:51.000Z",
-      "discoveredAt": "2026-12-27T17:14:41.070Z",
-      "curated": false,
-      "firstSeenAt": "2026-12-27T17:14:41.070Z",
       "firstSeenLabel": "2026-12-28 01:14"
     },
     {
@@ -1434,41 +1428,6 @@
       "firstSeenLabel": "2026-12-27 18:54"
     },
     {
-      "id": "community-82a1b56fc72c",
-      "type": "community",
-      "category": "community",
-      "categoryLabel": "社区线索",
-      "title": "Vaaya 免费 LLM API：免绑卡、GitHub 老账号领每天自动领20 万 Token，无需额外操作，4 个开源模型+语音转录",
-      "summary": "NodeSeek 社区免费福利线报，点击查看原帖确认领取条件。",
-      "value": "免费 20万 Token",
-      "valueNote": "社区线报 · 自辨风险",
-      "region": "cn",
-      "tags": [
-        "社区线索",
-        "第三方"
-      ],
-      "eligibility": [],
-      "deadline": null,
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9WVlFSUHZTX2x1LUdFSjd6aVRyUGg4V1BaNGQySmlCLWFua1dwRzNaTUJCXy0zWXFXeEUxcVJzVElLa0NRWWV5N2E3MGtQNWJW?oc=5",
-      "officialUrl": null,
-      "source": "NodeSeek",
-      "sourceName": "Google News",
-      "sourceDetail": "NodeSeek",
-      "sourceType": "community",
-      "verified": false,
-      "verifiedAt": null,
-      "featured": null,
-      "risk": "high",
-      "score": 38,
-      "steps": [],
-      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-27T02:54:51.000Z",
-      "discoveredAt": "2026-12-27T10:54:46.396Z",
-      "curated": false,
-      "firstSeenAt": "2026-12-27T10:54:46.396Z",
-      "firstSeenLabel": "2026-12-27 18:54"
-    },
-    {
       "id": "news-215d532797a2",
       "type": "news",
       "category": "industry",
@@ -1658,6 +1617,38 @@
       "steps": [],
       "warning": null,
       "publishedAt": "2026-12-26T13:50:45.000Z",
+      "discoveredAt": "2026-12-27T10:54:43.080Z",
+      "curated": false,
+      "firstSeenAt": "2026-12-27T10:54:43.080Z",
+      "firstSeenLabel": "2026-12-27 18:54"
+    },
+    {
+      "id": "news-b15347e879bc",
+      "type": "news",
+      "category": "model",
+      "categoryLabel": "模型发布",
+      "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+      "summary": "12月26日，蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3.3-flash",
+      "value": "快讯",
+      "valueNote": null,
+      "region": "cn",
+      "tags": [],
+      "eligibility": [],
+      "deadline": null,
+      "url": "https://www.qbitai.com/2026/12/519715.html",
+      "officialUrl": null,
+      "source": "量子位",
+      "sourceName": "量子位",
+      "sourceDetail": null,
+      "sourceType": "media",
+      "verified": false,
+      "verifiedAt": null,
+      "featured": null,
+      "risk": "medium",
+      "score": 42,
+      "steps": [],
+      "warning": null,
+      "publishedAt": "2026-12-26T11:41:30.000Z",
       "discoveredAt": "2026-12-27T10:54:43.080Z",
       "curated": false,
       "firstSeenAt": "2026-12-27T10:54:43.080Z",
@@ -3701,6 +3692,70 @@
   ],
   "news": [
     {
+      "id": "news-0bc02a3af1e9",
+      "type": "news",
+      "category": "model",
+      "categoryLabel": "模型发布",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "value": "快讯",
+      "valueNote": null,
+      "region": "global",
+      "tags": [],
+      "eligibility": [],
+      "deadline": null,
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "officialUrl": null,
+      "source": "TechCrunch AI",
+      "sourceName": "TechCrunch AI",
+      "sourceDetail": null,
+      "sourceType": "media",
+      "verified": false,
+      "verifiedAt": null,
+      "featured": null,
+      "risk": "medium",
+      "score": 42,
+      "steps": [],
+      "warning": null,
+      "publishedAt": "2026-12-27T19:32:22.000Z",
+      "discoveredAt": "2026-12-27T21:48:27.387Z",
+      "curated": false,
+      "firstSeenAt": "2026-12-27T21:48:27.387Z",
+      "firstSeenLabel": "2026-12-28 05:48"
+    },
+    {
+      "id": "news-9a4d102fe8d8",
+      "type": "news",
+      "category": "industry",
+      "categoryLabel": "行业动态",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "value": "快讯",
+      "valueNote": null,
+      "region": "global",
+      "tags": [],
+      "eligibility": [],
+      "deadline": null,
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "officialUrl": null,
+      "source": "TechCrunch AI",
+      "sourceName": "TechCrunch AI",
+      "sourceDetail": null,
+      "sourceType": "media",
+      "verified": false,
+      "verifiedAt": null,
+      "featured": null,
+      "risk": "medium",
+      "score": 42,
+      "steps": [],
+      "warning": null,
+      "publishedAt": "2026-12-27T17:00:00.000Z",
+      "discoveredAt": "2026-12-27T21:48:27.387Z",
+      "curated": false,
+      "firstSeenAt": "2026-12-27T21:48:27.387Z",
+      "firstSeenLabel": "2026-12-28 05:48"
+    },
+    {
       "id": "news-714e21ab2725",
       "type": "news",
       "category": "tool",
@@ -5077,38 +5132,6 @@
       "firstSeenLabel": "2026-12-25 15:26"
     },
     {
-      "id": "news-a5102dfb4b44",
-      "type": "news",
-      "category": "policy",
-      "categoryLabel": "政策监管",
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-      "value": "快讯",
-      "valueNote": null,
-      "region": "global",
-      "tags": [],
-      "eligibility": [],
-      "deadline": null,
-      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "officialUrl": null,
-      "source": "TechCrunch AI",
-      "sourceName": "TechCrunch AI",
-      "sourceDetail": null,
-      "sourceType": "media",
-      "verified": false,
-      "verifiedAt": null,
-      "featured": null,
-      "risk": "medium",
-      "score": 42,
-      "steps": [],
-      "warning": null,
-      "publishedAt": "2026-12-23T18:12:10.000Z",
-      "discoveredAt": "2026-12-25T07:26:35.482Z",
-      "curated": false,
-      "firstSeenAt": "2026-12-25T07:26:35.482Z",
-      "firstSeenLabel": "2026-12-25 15:26"
-    },
-    {
       "id": "news-f530da3a4af5",
       "type": "news",
       "category": "industry",
@@ -5203,38 +5226,6 @@
       "curated": false,
       "firstSeenAt": "2026-12-25T08:19:20.438Z",
       "firstSeenLabel": "2026-12-25 16:19"
-    },
-    {
-      "id": "news-6aadf19c77c9",
-      "type": "news",
-      "category": "tool",
-      "categoryLabel": "工具更新",
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-      "value": "快讯",
-      "valueNote": null,
-      "region": "global",
-      "tags": [],
-      "eligibility": [],
-      "deadline": null,
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "officialUrl": null,
-      "source": "TechCrunch AI",
-      "sourceName": "TechCrunch AI",
-      "sourceDetail": null,
-      "sourceType": "media",
-      "verified": false,
-      "verifiedAt": null,
-      "featured": null,
-      "risk": "medium",
-      "score": 42,
-      "steps": [],
-      "warning": null,
-      "publishedAt": "2026-12-23T16:43:29.000Z",
-      "discoveredAt": "2026-12-25T07:26:35.482Z",
-      "curated": false,
-      "firstSeenAt": "2026-12-25T07:26:35.482Z",
-      "firstSeenLabel": "2026-12-25 15:26"
     },
     {
       "id": "news-22d813cb9e7c",
@@ -5943,76 +5934,6 @@
   ],
   "community": [
     {
-      "id": "community-e8a88ebd22d0",
-      "type": "community",
-      "category": "community",
-      "categoryLabel": "社区线索",
-      "title": "Claude订阅Kyc、门户验证、连续三天免费帮过验证！随机抽取！",
-      "summary": "LINUX DO 社区免费福利线报，点击查看原帖确认领取条件。",
-      "value": "免费福利",
-      "valueNote": "社区线报 · 自辨风险",
-      "region": "cn",
-      "tags": [
-        "社区线索",
-        "第三方"
-      ],
-      "eligibility": [],
-      "deadline": null,
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9hX3F5UnREQWRyVkUzNUpIRjRESnlRVGdwRXpucExEeTY0MEtkeUZSendZUUlfT0RpYjhMc3ktY2ZZNDhQa0Zn?oc=5",
-      "officialUrl": null,
-      "source": "LINUX DO",
-      "sourceName": "Google News",
-      "sourceDetail": "LINUX DO",
-      "sourceType": "community",
-      "verified": false,
-      "verifiedAt": null,
-      "featured": null,
-      "risk": "high",
-      "score": 38,
-      "steps": [],
-      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-27T16:38:48.000Z",
-      "discoveredAt": "2026-12-27T17:14:41.070Z",
-      "curated": false,
-      "firstSeenAt": "2026-12-27T17:14:41.070Z",
-      "firstSeenLabel": "2026-12-28 01:14"
-    },
-    {
-      "id": "community-f9e7ccbb4d8f",
-      "type": "community",
-      "category": "community",
-      "categoryLabel": "社区线索",
-      "title": "【公益推广】顺手做了个天机资讯站 fatefuldawn.com，同步放 100 个天机公益站注册码（50 LDC / 个）",
-      "summary": "LINUX DO 社区免费福利线报，点击查看原帖确认领取条件。",
-      "value": "免费福利",
-      "valueNote": "社区线报 · 自辨风险",
-      "region": "cn",
-      "tags": [
-        "社区线索",
-        "第三方"
-      ],
-      "eligibility": [],
-      "deadline": null,
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAyMjJVMW4zMHJBczhteUF2ZlZSQ3h3bkxzUEtXT0JFMERqb0dWMmdkdUxwZTI3djVPWXhVbEUzdXd3NGlDMnU0?oc=5",
-      "officialUrl": null,
-      "source": "LINUX DO",
-      "sourceName": "Google News",
-      "sourceDetail": "LINUX DO",
-      "sourceType": "community",
-      "verified": false,
-      "verifiedAt": null,
-      "featured": null,
-      "risk": "high",
-      "score": 38,
-      "steps": [],
-      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-27T15:17:51.000Z",
-      "discoveredAt": "2026-12-27T17:14:41.070Z",
-      "curated": false,
-      "firstSeenAt": "2026-12-27T17:14:41.070Z",
-      "firstSeenLabel": "2026-12-28 01:14"
-    },
-    {
       "id": "community-d9798d29820d",
       "type": "community",
       "category": "community",
@@ -6115,41 +6036,6 @@
       "discoveredAt": "2026-12-27T10:54:46.219Z",
       "curated": false,
       "firstSeenAt": "2026-12-27T10:54:46.219Z",
-      "firstSeenLabel": "2026-12-27 18:54"
-    },
-    {
-      "id": "community-82a1b56fc72c",
-      "type": "community",
-      "category": "community",
-      "categoryLabel": "社区线索",
-      "title": "Vaaya 免费 LLM API：免绑卡、GitHub 老账号领每天自动领20 万 Token，无需额外操作，4 个开源模型+语音转录",
-      "summary": "NodeSeek 社区免费福利线报，点击查看原帖确认领取条件。",
-      "value": "免费 20万 Token",
-      "valueNote": "社区线报 · 自辨风险",
-      "region": "cn",
-      "tags": [
-        "社区线索",
-        "第三方"
-      ],
-      "eligibility": [],
-      "deadline": null,
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9WVlFSUHZTX2x1LUdFSjd6aVRyUGg4V1BaNGQySmlCLWFua1dwRzNaTUJCXy0zWXFXeEUxcVJzVElLa0NRWWV5N2E3MGtQNWJW?oc=5",
-      "officialUrl": null,
-      "source": "NodeSeek",
-      "sourceName": "Google News",
-      "sourceDetail": "NodeSeek",
-      "sourceType": "community",
-      "verified": false,
-      "verifiedAt": null,
-      "featured": null,
-      "risk": "high",
-      "score": 38,
-      "steps": [],
-      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-27T02:54:51.000Z",
-      "discoveredAt": "2026-12-27T10:54:46.396Z",
-      "curated": false,
-      "firstSeenAt": "2026-12-27T10:54:46.396Z",
       "firstSeenLabel": "2026-12-27 18:54"
     },
     {
@@ -6678,6 +6564,76 @@
       "firstSeenLabel": "2026-12-28 01:14"
     },
     {
+      "id": "community-6712d3513aa9",
+      "type": "community",
+      "category": "community",
+      "categoryLabel": "社区线索",
+      "title": "Grok bot白嫖订阅掉了",
+      "summary": "LINUX DO 社区免费福利线报，点击查看原帖确认领取条件。",
+      "value": "免费福利",
+      "valueNote": "社区线报 · 自辨风险",
+      "region": "cn",
+      "tags": [
+        "社区线索",
+        "第三方"
+      ],
+      "eligibility": [],
+      "deadline": null,
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE92WnZUVkE4ZV9mRlNvaGtiQThmTG82NVZZT3gtMUZob1c0SzlZNThzSTVnY1pJeFByUUVJWllPWE5tOWdFNzNB?oc=5",
+      "officialUrl": null,
+      "source": "LINUX DO",
+      "sourceName": "Google News",
+      "sourceDetail": "LINUX DO",
+      "sourceType": "community",
+      "verified": false,
+      "verifiedAt": null,
+      "featured": null,
+      "risk": "high",
+      "score": 38,
+      "steps": [],
+      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
+      "publishedAt": "2026-12-25T01:49:35.000Z",
+      "discoveredAt": "2026-12-27T21:48:31.065Z",
+      "curated": false,
+      "firstSeenAt": "2026-12-27T21:48:31.065Z",
+      "firstSeenLabel": "2026-12-28 05:48"
+    },
+    {
+      "id": "community-cfdb930aa055",
+      "type": "community",
+      "category": "community",
+      "categoryLabel": "社区线索",
+      "title": "阿三的毛免费领取 1 个月 Claude Max（限时活动）完整版，需审核 留档",
+      "summary": "NodeSeek 社区免费福利线报，点击查看原帖确认领取条件。",
+      "value": "免费 1个月",
+      "valueNote": "社区线报 · 自辨风险",
+      "region": "cn",
+      "tags": [
+        "社区线索",
+        "第三方"
+      ],
+      "eligibility": [],
+      "deadline": null,
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE90TmVjZkdFbXpkRFJvQjZnT1owdVRSaGo2UFBwdEw1QlpwZUk2S3RaeF9SaU00ZlI3Q285aGhNWmpxb29VOUNMdWNqVG1lWmZ6?oc=5",
+      "officialUrl": null,
+      "source": "NodeSeek",
+      "sourceName": "Google News",
+      "sourceDetail": "NodeSeek",
+      "sourceType": "community",
+      "verified": false,
+      "verifiedAt": null,
+      "featured": null,
+      "risk": "high",
+      "score": 38,
+      "steps": [],
+      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
+      "publishedAt": "2026-12-25T00:30:33.000Z",
+      "discoveredAt": "2026-12-27T21:48:31.091Z",
+      "curated": false,
+      "firstSeenAt": "2026-12-27T21:48:31.091Z",
+      "firstSeenLabel": "2026-12-28 05:48"
+    },
+    {
       "id": "community-nodeseek-relay-list",
       "title": "NodeSeek：模型公益帖子整合贴",
       "summary": "社区用户整理的模型公益帖合集，包含地址与解锁条件。只适合围观和低成本测试，第三方站点可能跑路或看到你的请求内容。",
@@ -6784,16 +6740,14 @@
       "curated": true,
       "firstSeenAt": "2026-12-25T08:19:39.264Z",
       "firstSeenLabel": "2026-12-25 16:19"
-    }
-  ],
-  "items": [
+    },
     {
-      "id": "community-e8a88ebd22d0",
+      "id": "community-a07dc1c2b18e",
       "type": "community",
       "category": "community",
       "categoryLabel": "社区线索",
-      "title": "Claude订阅Kyc、门户验证、连续三天免费帮过验证！随机抽取！",
-      "summary": "LINUX DO 社区免费福利线报，点击查看原帖确认领取条件。",
+      "title": "关于我白嫖半个月 gpt pro 这件事",
+      "summary": "告诉大家一个冷知识 GPT 如果在网页端订阅的话，是有宽限期的 你开着自动续费，但卡里不留钱，或者把卡冻结后，它会一直尝试扣费。 在这期间，你还是能正常使用订阅功能的 一般来说，宽限期在 15~25 天之间 理论上讲，你从 12.1 开始订阅 Pro，1.1 到期 但实际上，权益 1.15 才会失效 所以说你可以卡着这个点，一次 Pro 能用 45 天，相当于 8 个周限 我身边最长的一个朋友，他有 60 天的宽限期 有无评论区大佬晒…",
       "value": "免费福利",
       "valueNote": "社区线报 · 自辨风险",
       "region": "cn",
@@ -6803,24 +6757,90 @@
       ],
       "eligibility": [],
       "deadline": null,
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9hX3F5UnREQWRyVkUzNUpIRjRESnlRVGdwRXpucExEeTY0MEtkeUZSendZUUlfT0RpYjhMc3ktY2ZZNDhQa0Zn?oc=5",
+      "url": "https://www.v2ex.com/t/1266755",
       "officialUrl": null,
-      "source": "LINUX DO",
-      "sourceName": "Google News",
-      "sourceDetail": "LINUX DO",
+      "source": "V2EX · OpenAI",
+      "sourceName": "V2EX · OpenAI",
+      "sourceDetail": "V2EX · OpenAI",
       "sourceType": "community",
       "verified": false,
       "verifiedAt": null,
       "featured": null,
       "risk": "high",
-      "score": 38,
+      "score": 40,
       "steps": [],
       "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-27T16:38:48.000Z",
-      "discoveredAt": "2026-12-27T17:14:41.070Z",
+      "publishedAt": "2026-12-22T12:25:14.000Z",
+      "discoveredAt": "2026-12-27T21:48:31.874Z",
       "curated": false,
-      "firstSeenAt": "2026-12-27T17:14:41.070Z",
-      "firstSeenLabel": "2026-12-28 01:14"
+      "firstSeenAt": "2026-12-27T21:48:31.874Z",
+      "firstSeenLabel": "2026-12-28 05:48"
+    }
+  ],
+  "items": [
+    {
+      "id": "news-0bc02a3af1e9",
+      "type": "news",
+      "category": "model",
+      "categoryLabel": "模型发布",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "value": "快讯",
+      "valueNote": null,
+      "region": "global",
+      "tags": [],
+      "eligibility": [],
+      "deadline": null,
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "officialUrl": null,
+      "source": "TechCrunch AI",
+      "sourceName": "TechCrunch AI",
+      "sourceDetail": null,
+      "sourceType": "media",
+      "verified": false,
+      "verifiedAt": null,
+      "featured": null,
+      "risk": "medium",
+      "score": 42,
+      "steps": [],
+      "warning": null,
+      "publishedAt": "2026-12-27T19:32:22.000Z",
+      "discoveredAt": "2026-12-27T21:48:27.387Z",
+      "curated": false,
+      "firstSeenAt": "2026-12-27T21:48:27.387Z",
+      "firstSeenLabel": "2026-12-28 05:48"
+    },
+    {
+      "id": "news-9a4d102fe8d8",
+      "type": "news",
+      "category": "industry",
+      "categoryLabel": "行业动态",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "value": "快讯",
+      "valueNote": null,
+      "region": "global",
+      "tags": [],
+      "eligibility": [],
+      "deadline": null,
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "officialUrl": null,
+      "source": "TechCrunch AI",
+      "sourceName": "TechCrunch AI",
+      "sourceDetail": null,
+      "sourceType": "media",
+      "verified": false,
+      "verifiedAt": null,
+      "featured": null,
+      "risk": "medium",
+      "score": 42,
+      "steps": [],
+      "warning": null,
+      "publishedAt": "2026-12-27T17:00:00.000Z",
+      "discoveredAt": "2026-12-27T21:48:27.387Z",
+      "curated": false,
+      "firstSeenAt": "2026-12-27T21:48:27.387Z",
+      "firstSeenLabel": "2026-12-28 05:48"
     },
     {
       "id": "news-714e21ab2725",
@@ -6852,41 +6872,6 @@
       "discoveredAt": "2026-12-27T17:14:37.436Z",
       "curated": false,
       "firstSeenAt": "2026-12-27T17:14:37.436Z",
-      "firstSeenLabel": "2026-12-28 01:14"
-    },
-    {
-      "id": "community-f9e7ccbb4d8f",
-      "type": "community",
-      "category": "community",
-      "categoryLabel": "社区线索",
-      "title": "【公益推广】顺手做了个天机资讯站 fatefuldawn.com，同步放 100 个天机公益站注册码（50 LDC / 个）",
-      "summary": "LINUX DO 社区免费福利线报，点击查看原帖确认领取条件。",
-      "value": "免费福利",
-      "valueNote": "社区线报 · 自辨风险",
-      "region": "cn",
-      "tags": [
-        "社区线索",
-        "第三方"
-      ],
-      "eligibility": [],
-      "deadline": null,
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAyMjJVMW4zMHJBczhteUF2ZlZSQ3h3bkxzUEtXT0JFMERqb0dWMmdkdUxwZTI3djVPWXhVbEUzdXd3NGlDMnU0?oc=5",
-      "officialUrl": null,
-      "source": "LINUX DO",
-      "sourceName": "Google News",
-      "sourceDetail": "LINUX DO",
-      "sourceType": "community",
-      "verified": false,
-      "verifiedAt": null,
-      "featured": null,
-      "risk": "high",
-      "score": 38,
-      "steps": [],
-      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-27T15:17:51.000Z",
-      "discoveredAt": "2026-12-27T17:14:41.070Z",
-      "curated": false,
-      "firstSeenAt": "2026-12-27T17:14:41.070Z",
       "firstSeenLabel": "2026-12-28 01:14"
     },
     {
@@ -7344,41 +7329,6 @@
       "discoveredAt": "2026-12-27T10:54:43.080Z",
       "curated": false,
       "firstSeenAt": "2026-12-27T10:54:43.080Z",
-      "firstSeenLabel": "2026-12-27 18:54"
-    },
-    {
-      "id": "community-82a1b56fc72c",
-      "type": "community",
-      "category": "community",
-      "categoryLabel": "社区线索",
-      "title": "Vaaya 免费 LLM API：免绑卡、GitHub 老账号领每天自动领20 万 Token，无需额外操作，4 个开源模型+语音转录",
-      "summary": "NodeSeek 社区免费福利线报，点击查看原帖确认领取条件。",
-      "value": "免费 20万 Token",
-      "valueNote": "社区线报 · 自辨风险",
-      "region": "cn",
-      "tags": [
-        "社区线索",
-        "第三方"
-      ],
-      "eligibility": [],
-      "deadline": null,
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9WVlFSUHZTX2x1LUdFSjd6aVRyUGg4V1BaNGQySmlCLWFua1dwRzNaTUJCXy0zWXFXeEUxcVJzVElLa0NRWWV5N2E3MGtQNWJW?oc=5",
-      "officialUrl": null,
-      "source": "NodeSeek",
-      "sourceName": "Google News",
-      "sourceDetail": "NodeSeek",
-      "sourceType": "community",
-      "verified": false,
-      "verifiedAt": null,
-      "featured": null,
-      "risk": "high",
-      "score": 38,
-      "steps": [],
-      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-27T02:54:51.000Z",
-      "discoveredAt": "2026-12-27T10:54:46.396Z",
-      "curated": false,
-      "firstSeenAt": "2026-12-27T10:54:46.396Z",
       "firstSeenLabel": "2026-12-27 18:54"
     },
     {
@@ -8323,6 +8273,41 @@
       "firstSeenLabel": "2026-12-28 01:14"
     },
     {
+      "id": "community-6712d3513aa9",
+      "type": "community",
+      "category": "community",
+      "categoryLabel": "社区线索",
+      "title": "Grok bot白嫖订阅掉了",
+      "summary": "LINUX DO 社区免费福利线报，点击查看原帖确认领取条件。",
+      "value": "免费福利",
+      "valueNote": "社区线报 · 自辨风险",
+      "region": "cn",
+      "tags": [
+        "社区线索",
+        "第三方"
+      ],
+      "eligibility": [],
+      "deadline": null,
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE92WnZUVkE4ZV9mRlNvaGtiQThmTG82NVZZT3gtMUZob1c0SzlZNThzSTVnY1pJeFByUUVJWllPWE5tOWdFNzNB?oc=5",
+      "officialUrl": null,
+      "source": "LINUX DO",
+      "sourceName": "Google News",
+      "sourceDetail": "LINUX DO",
+      "sourceType": "community",
+      "verified": false,
+      "verifiedAt": null,
+      "featured": null,
+      "risk": "high",
+      "score": 38,
+      "steps": [],
+      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
+      "publishedAt": "2026-12-25T01:49:35.000Z",
+      "discoveredAt": "2026-12-27T21:48:31.065Z",
+      "curated": false,
+      "firstSeenAt": "2026-12-27T21:48:31.065Z",
+      "firstSeenLabel": "2026-12-28 05:48"
+    },
+    {
       "id": "news-61b4541035a5",
       "type": "news",
       "category": "model",
@@ -8385,6 +8370,41 @@
       "curated": false,
       "firstSeenAt": "2026-12-25T07:26:37.266Z",
       "firstSeenLabel": "2026-12-25 15:26"
+    },
+    {
+      "id": "community-cfdb930aa055",
+      "type": "community",
+      "category": "community",
+      "categoryLabel": "社区线索",
+      "title": "阿三的毛免费领取 1 个月 Claude Max（限时活动）完整版，需审核 留档",
+      "summary": "NodeSeek 社区免费福利线报，点击查看原帖确认领取条件。",
+      "value": "免费 1个月",
+      "valueNote": "社区线报 · 自辨风险",
+      "region": "cn",
+      "tags": [
+        "社区线索",
+        "第三方"
+      ],
+      "eligibility": [],
+      "deadline": null,
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE90TmVjZkdFbXpkRFJvQjZnT1owdVRSaGo2UFBwdEw1QlpwZUk2S3RaeF9SaU00ZlI3Q285aGhNWmpxb29VOUNMdWNqVG1lWmZ6?oc=5",
+      "officialUrl": null,
+      "source": "NodeSeek",
+      "sourceName": "Google News",
+      "sourceDetail": "NodeSeek",
+      "sourceType": "community",
+      "verified": false,
+      "verifiedAt": null,
+      "featured": null,
+      "risk": "high",
+      "score": 38,
+      "steps": [],
+      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
+      "publishedAt": "2026-12-25T00:30:33.000Z",
+      "discoveredAt": "2026-12-27T21:48:31.091Z",
+      "curated": false,
+      "firstSeenAt": "2026-12-27T21:48:31.091Z",
+      "firstSeenLabel": "2026-12-28 05:48"
     },
     {
       "id": "news-c6155b84e888",
@@ -9042,38 +9062,6 @@
       "firstSeenLabel": "2026-12-25 15:26"
     },
     {
-      "id": "news-a5102dfb4b44",
-      "type": "news",
-      "category": "policy",
-      "categoryLabel": "政策监管",
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-      "value": "快讯",
-      "valueNote": null,
-      "region": "global",
-      "tags": [],
-      "eligibility": [],
-      "deadline": null,
-      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "officialUrl": null,
-      "source": "TechCrunch AI",
-      "sourceName": "TechCrunch AI",
-      "sourceDetail": null,
-      "sourceType": "media",
-      "verified": false,
-      "verifiedAt": null,
-      "featured": null,
-      "risk": "medium",
-      "score": 42,
-      "steps": [],
-      "warning": null,
-      "publishedAt": "2026-12-23T18:12:10.000Z",
-      "discoveredAt": "2026-12-25T07:26:35.482Z",
-      "curated": false,
-      "firstSeenAt": "2026-12-25T07:26:35.482Z",
-      "firstSeenLabel": "2026-12-25 15:26"
-    },
-    {
       "id": "news-f530da3a4af5",
       "type": "news",
       "category": "industry",
@@ -9168,38 +9156,6 @@
       "curated": false,
       "firstSeenAt": "2026-12-25T08:19:20.438Z",
       "firstSeenLabel": "2026-12-25 16:19"
-    },
-    {
-      "id": "news-6aadf19c77c9",
-      "type": "news",
-      "category": "tool",
-      "categoryLabel": "工具更新",
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-      "value": "快讯",
-      "valueNote": null,
-      "region": "global",
-      "tags": [],
-      "eligibility": [],
-      "deadline": null,
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "officialUrl": null,
-      "source": "TechCrunch AI",
-      "sourceName": "TechCrunch AI",
-      "sourceDetail": null,
-      "sourceType": "media",
-      "verified": false,
-      "verifiedAt": null,
-      "featured": null,
-      "risk": "medium",
-      "score": 42,
-      "steps": [],
-      "warning": null,
-      "publishedAt": "2026-12-23T16:43:29.000Z",
-      "discoveredAt": "2026-12-25T07:26:35.482Z",
-      "curated": false,
-      "firstSeenAt": "2026-12-25T07:26:35.482Z",
-      "firstSeenLabel": "2026-12-25 15:26"
     },
     {
       "id": "news-22d813cb9e7c",
@@ -9552,6 +9508,41 @@
       "curated": false,
       "firstSeenAt": "2026-12-25T07:26:36.530Z",
       "firstSeenLabel": "2026-12-25 15:26"
+    },
+    {
+      "id": "community-a07dc1c2b18e",
+      "type": "community",
+      "category": "community",
+      "categoryLabel": "社区线索",
+      "title": "关于我白嫖半个月 gpt pro 这件事",
+      "summary": "告诉大家一个冷知识 GPT 如果在网页端订阅的话，是有宽限期的 你开着自动续费，但卡里不留钱，或者把卡冻结后，它会一直尝试扣费。 在这期间，你还是能正常使用订阅功能的 一般来说，宽限期在 15~25 天之间 理论上讲，你从 12.1 开始订阅 Pro，1.1 到期 但实际上，权益 1.15 才会失效 所以说你可以卡着这个点，一次 Pro 能用 45 天，相当于 8 个周限 我身边最长的一个朋友，他有 60 天的宽限期 有无评论区大佬晒…",
+      "value": "免费福利",
+      "valueNote": "社区线报 · 自辨风险",
+      "region": "cn",
+      "tags": [
+        "社区线索",
+        "第三方"
+      ],
+      "eligibility": [],
+      "deadline": null,
+      "url": "https://www.v2ex.com/t/1266755",
+      "officialUrl": null,
+      "source": "V2EX · OpenAI",
+      "sourceName": "V2EX · OpenAI",
+      "sourceDetail": "V2EX · OpenAI",
+      "sourceType": "community",
+      "verified": false,
+      "verifiedAt": null,
+      "featured": null,
+      "risk": "high",
+      "score": 40,
+      "steps": [],
+      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
+      "publishedAt": "2026-12-22T12:25:14.000Z",
+      "discoveredAt": "2026-12-27T21:48:31.874Z",
+      "curated": false,
+      "firstSeenAt": "2026-12-27T21:48:31.874Z",
+      "firstSeenLabel": "2026-12-28 05:48"
     },
     {
       "id": "news-c924ee14c2c8",
@@ -11723,24 +11714,14 @@
   ],
   "sources": [
     {
-      "id": "openai",
-      "name": "OpenAI News",
+      "id": "huggingface",
+      "name": "Hugging Face Blog",
       "type": "rss",
-      "url": "https://openai.com/news/rss.xml",
-      "region": "global",
-      "ok": true,
-      "count": 10,
-      "lastFetchedAt": "2026-12-27T17:14:36.839Z"
-    },
-    {
-      "id": "nvidia",
-      "name": "NVIDIA Blog",
-      "type": "rss",
-      "url": "https://blogs.nvidia.com/feed/",
+      "url": "https://huggingface.co/blog/feed.xml",
       "region": "global",
       "ok": true,
       "count": 8,
-      "lastFetchedAt": "2026-12-27T17:14:36.856Z"
+      "lastFetchedAt": "2026-12-27T21:48:27.033Z"
     },
     {
       "id": "deepmind",
@@ -11750,27 +11731,27 @@
       "region": "global",
       "ok": true,
       "count": 8,
-      "lastFetchedAt": "2026-12-27T17:14:36.891Z"
+      "lastFetchedAt": "2026-12-27T21:48:27.068Z"
     },
     {
-      "id": "huggingface",
-      "name": "Hugging Face Blog",
+      "id": "nvidia",
+      "name": "NVIDIA Blog",
       "type": "rss",
-      "url": "https://huggingface.co/blog/feed.xml",
+      "url": "https://blogs.nvidia.com/feed/",
       "region": "global",
       "ok": true,
       "count": 8,
-      "lastFetchedAt": "2026-12-27T17:14:36.912Z"
+      "lastFetchedAt": "2026-12-27T21:48:27.113Z"
     },
     {
-      "id": "github-ai",
-      "name": "GitHub Blog · AI & ML",
+      "id": "openai",
+      "name": "OpenAI News",
       "type": "rss",
-      "url": "https://github.blog/ai-and-ml/feed/",
+      "url": "https://openai.com/news/rss.xml",
       "region": "global",
       "ok": true,
-      "count": 8,
-      "lastFetchedAt": "2026-12-27T17:14:36.925Z"
+      "count": 10,
+      "lastFetchedAt": "2026-12-27T21:48:27.350Z"
     },
     {
       "id": "techcrunch-ai",
@@ -11780,7 +11761,7 @@
       "region": "global",
       "ok": true,
       "count": 10,
-      "lastFetchedAt": "2026-12-27T17:14:36.932Z"
+      "lastFetchedAt": "2026-12-27T21:48:27.387Z"
     },
     {
       "id": "the-verge-ai",
@@ -11790,17 +11771,7 @@
       "region": "global",
       "ok": true,
       "count": 8,
-      "lastFetchedAt": "2026-12-27T17:14:36.954Z"
-    },
-    {
-      "id": "google-ai",
-      "name": "Google AI Blog",
-      "type": "rss",
-      "url": "https://blog.google/technology/ai/rss/",
-      "region": "global",
-      "ok": true,
-      "count": 10,
-      "lastFetchedAt": "2026-12-27T17:14:36.959Z"
+      "lastFetchedAt": "2026-12-27T21:48:27.394Z"
     },
     {
       "id": "mit-ai",
@@ -11810,7 +11781,27 @@
       "region": "global",
       "ok": true,
       "count": 8,
-      "lastFetchedAt": "2026-12-27T17:14:36.970Z"
+      "lastFetchedAt": "2026-12-27T21:48:27.448Z"
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI Blog",
+      "type": "rss",
+      "url": "https://blog.google/technology/ai/rss/",
+      "region": "global",
+      "ok": true,
+      "count": 10,
+      "lastFetchedAt": "2026-12-27T21:48:27.453Z"
+    },
+    {
+      "id": "github-ai",
+      "name": "GitHub Blog · AI & ML",
+      "type": "rss",
+      "url": "https://github.blog/ai-and-ml/feed/",
+      "region": "global",
+      "ok": true,
+      "count": 8,
+      "lastFetchedAt": "2026-12-27T21:48:27.534Z"
     },
     {
       "id": "ars-ai",
@@ -11820,7 +11811,7 @@
       "region": "global",
       "ok": true,
       "count": 8,
-      "lastFetchedAt": "2026-12-27T17:14:37.064Z"
+      "lastFetchedAt": "2026-12-27T21:48:27.562Z"
     },
     {
       "id": "ithome",
@@ -11830,7 +11821,7 @@
       "region": "cn",
       "ok": true,
       "count": 8,
-      "lastFetchedAt": "2026-12-27T17:14:37.437Z"
+      "lastFetchedAt": "2026-12-27T21:48:27.814Z"
     },
     {
       "id": "producthunt",
@@ -11840,7 +11831,7 @@
       "region": "global",
       "ok": true,
       "count": 3,
-      "lastFetchedAt": "2026-12-27T17:14:37.745Z"
+      "lastFetchedAt": "2026-12-27T21:48:28.272Z"
     },
     {
       "id": "leiphone",
@@ -11851,7 +11842,7 @@
       "ok": false,
       "count": 0,
       "error": "fetch failed",
-      "lastFetchedAt": "2026-12-27T17:14:38.318Z"
+      "lastFetchedAt": "2026-12-27T21:48:28.892Z"
     },
     {
       "id": "jiqizhixin",
@@ -11861,17 +11852,7 @@
       "region": "cn",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-27T17:14:38.581Z"
-    },
-    {
-      "id": "ifanr",
-      "name": "爱范儿",
-      "type": "rss",
-      "url": "https://www.ifanr.com/feed",
-      "region": "cn",
-      "ok": true,
-      "count": 6,
-      "lastFetchedAt": "2026-12-27T17:14:38.636Z"
+      "lastFetchedAt": "2026-12-27T21:48:28.985Z"
     },
     {
       "id": "sspai",
@@ -11881,7 +11862,17 @@
       "region": "cn",
       "ok": true,
       "count": 4,
-      "lastFetchedAt": "2026-12-27T17:14:38.899Z"
+      "lastFetchedAt": "2026-12-27T21:48:29.030Z"
+    },
+    {
+      "id": "ifanr",
+      "name": "爱范儿",
+      "type": "rss",
+      "url": "https://www.ifanr.com/feed",
+      "region": "cn",
+      "ok": true,
+      "count": 6,
+      "lastFetchedAt": "2026-12-27T21:48:29.041Z"
     },
     {
       "id": "qbitai",
@@ -11891,7 +11882,7 @@
       "region": "cn",
       "ok": true,
       "count": 8,
-      "lastFetchedAt": "2026-12-27T17:14:39.152Z"
+      "lastFetchedAt": "2026-12-27T21:48:29.290Z"
     },
     {
       "id": "gnews-zh-bailian",
@@ -11901,17 +11892,7 @@
       "region": "cn",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-27T17:14:39.509Z"
-    },
-    {
-      "id": "gnews-zh-student",
-      "name": "Google News · AI 学生 免费 认证",
-      "type": "search",
-      "url": "https://news.google.com/rss/search?q=AI%20%E5%AD%A6%E7%94%9F%20%E5%85%8D%E8%B4%B9%20%E8%AE%A4%E8%AF%81",
-      "region": "cn",
-      "ok": true,
-      "count": 0,
-      "lastFetchedAt": "2026-12-27T17:14:39.537Z"
+      "lastFetchedAt": "2026-12-27T21:48:29.588Z"
     },
     {
       "id": "gnews-zh-free-token",
@@ -11921,7 +11902,7 @@
       "region": "cn",
       "ok": true,
       "count": 6,
-      "lastFetchedAt": "2026-12-27T17:14:39.605Z"
+      "lastFetchedAt": "2026-12-27T21:48:29.704Z"
     },
     {
       "id": "gnews-zh-quota",
@@ -11931,7 +11912,17 @@
       "region": "cn",
       "ok": true,
       "count": 2,
-      "lastFetchedAt": "2026-12-27T17:14:39.619Z"
+      "lastFetchedAt": "2026-12-27T21:48:29.725Z"
+    },
+    {
+      "id": "gnews-zh-student",
+      "name": "Google News · AI 学生 免费 认证",
+      "type": "search",
+      "url": "https://news.google.com/rss/search?q=AI%20%E5%AD%A6%E7%94%9F%20%E5%85%8D%E8%B4%B9%20%E8%AE%A4%E8%AF%81",
+      "region": "cn",
+      "ok": true,
+      "count": 0,
+      "lastFetchedAt": "2026-12-27T21:48:29.750Z"
     },
     {
       "id": "gnews-zh-ark",
@@ -11941,7 +11932,7 @@
       "region": "cn",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-27T17:14:39.770Z"
+      "lastFetchedAt": "2026-12-27T21:48:29.846Z"
     },
     {
       "id": "gnews-zh-public",
@@ -11951,7 +11942,7 @@
       "region": "cn",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-27T17:14:39.906Z"
+      "lastFetchedAt": "2026-12-27T21:48:29.969Z"
     },
     {
       "id": "gnews-zh-tencent",
@@ -11961,7 +11952,7 @@
       "region": "cn",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-27T17:14:39.920Z"
+      "lastFetchedAt": "2026-12-27T21:48:29.985Z"
     },
     {
       "id": "gnews-zh-relay",
@@ -11971,7 +11962,7 @@
       "region": "cn",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-27T17:14:39.959Z"
+      "lastFetchedAt": "2026-12-27T21:48:30.054Z"
     },
     {
       "id": "gnews-en-credits",
@@ -11981,17 +11972,7 @@
       "region": "global",
       "ok": true,
       "count": 9,
-      "lastFetchedAt": "2026-12-27T17:14:40.194Z"
-    },
-    {
-      "id": "gnews-en-copilot",
-      "name": "Google News · GitHub Copilot students",
-      "type": "search",
-      "url": "https://news.google.com/rss/search?q=GitHub%20Copilot%20students",
-      "region": "global",
-      "ok": true,
-      "count": 0,
-      "lastFetchedAt": "2026-12-27T17:14:40.351Z"
+      "lastFetchedAt": "2026-12-27T21:48:30.284Z"
     },
     {
       "id": "gnews-en-llm",
@@ -12001,7 +11982,17 @@
       "region": "global",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-27T17:14:40.364Z"
+      "lastFetchedAt": "2026-12-27T21:48:30.308Z"
+    },
+    {
+      "id": "gnews-en-copilot",
+      "name": "Google News · GitHub Copilot students",
+      "type": "search",
+      "url": "https://news.google.com/rss/search?q=GitHub%20Copilot%20students",
+      "region": "global",
+      "ok": true,
+      "count": 0,
+      "lastFetchedAt": "2026-12-27T21:48:30.388Z"
     },
     {
       "id": "gnews-en-student",
@@ -12011,7 +12002,7 @@
       "region": "global",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-27T17:14:40.383Z"
+      "lastFetchedAt": "2026-12-27T21:48:30.438Z"
     },
     {
       "id": "gnews-en-nvidia",
@@ -12021,27 +12012,7 @@
       "region": "global",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-27T17:14:40.646Z"
-    },
-    {
-      "id": "gnews-en-relay",
-      "name": "Google News · free AI API relay credits",
-      "type": "search",
-      "url": "https://news.google.com/rss/search?q=free%20AI%20API%20relay%20credits",
-      "region": "global",
-      "ok": true,
-      "count": 0,
-      "lastFetchedAt": "2026-12-27T17:14:40.685Z"
-    },
-    {
-      "id": "gnews-en-gemini",
-      "name": "Google News · Google AI students free",
-      "type": "search",
-      "url": "https://news.google.com/rss/search?q=Google%20AI%20students%20free",
-      "region": "global",
-      "ok": true,
-      "count": 0,
-      "lastFetchedAt": "2026-12-27T17:14:40.735Z"
+      "lastFetchedAt": "2026-12-27T21:48:30.615Z"
     },
     {
       "id": "gnews-en-openrouter",
@@ -12051,7 +12022,27 @@
       "region": "global",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-27T17:14:40.794Z"
+      "lastFetchedAt": "2026-12-27T21:48:30.703Z"
+    },
+    {
+      "id": "gnews-en-relay",
+      "name": "Google News · free AI API relay credits",
+      "type": "search",
+      "url": "https://news.google.com/rss/search?q=free%20AI%20API%20relay%20credits",
+      "region": "global",
+      "ok": true,
+      "count": 0,
+      "lastFetchedAt": "2026-12-27T21:48:30.710Z"
+    },
+    {
+      "id": "gnews-en-gemini",
+      "name": "Google News · Google AI students free",
+      "type": "search",
+      "url": "https://news.google.com/rss/search?q=Google%20AI%20students%20free",
+      "region": "global",
+      "ok": true,
+      "count": 0,
+      "lastFetchedAt": "2026-12-27T21:48:30.788Z"
     },
     {
       "id": "gnews-zh-linuxdo-welfare",
@@ -12060,8 +12051,8 @@
       "url": "https://news.google.com/rss/search?q=site%3Alinux.do%20%22%E7%A6%8F%E5%88%A9%E7%BE%8A%E6%AF%9B%22%20(%E5%85%8D%E8%B4%B9%20OR%20%E7%99%BD%E5%AB%96%20OR%20%E8%B5%A0%E9%80%81%20OR%20%E4%BD%93%E9%AA%8C%E9%87%91%20OR%20%E9%80%81%20OR%20%E9%A2%9D%E5%BA%A6%20OR%20%E4%BC%98%E6%83%A0%E7%A0%81)%20(API%20OR%20token%20OR%20Claude%20OR%20GPT%20OR%20Gemini%20OR%20Grok)",
       "region": "cn",
       "ok": true,
-      "count": 9,
-      "lastFetchedAt": "2026-12-27T17:14:41.072Z"
+      "count": 7,
+      "lastFetchedAt": "2026-12-27T21:48:30.967Z"
     },
     {
       "id": "gnews-zh-linuxdo-trial",
@@ -12071,7 +12062,7 @@
       "region": "cn",
       "ok": true,
       "count": 5,
-      "lastFetchedAt": "2026-12-27T17:14:41.100Z"
+      "lastFetchedAt": "2026-12-27T21:48:31.066Z"
     },
     {
       "id": "gnews-zh-nodeseek-benefit",
@@ -12081,7 +12072,7 @@
       "region": "cn",
       "ok": true,
       "count": 12,
-      "lastFetchedAt": "2026-12-27T17:14:41.193Z"
+      "lastFetchedAt": "2026-12-27T21:48:31.091Z"
     },
     {
       "id": "hn-free-api",
@@ -12091,7 +12082,7 @@
       "region": "global",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-27T17:14:41.692Z"
+      "lastFetchedAt": "2026-12-27T21:48:31.582Z"
     },
     {
       "id": "hn-free-credits",
@@ -12101,7 +12092,7 @@
       "region": "global",
       "ok": true,
       "count": 2,
-      "lastFetchedAt": "2026-12-27T17:14:41.712Z"
+      "lastFetchedAt": "2026-12-27T21:48:31.589Z"
     },
     {
       "id": "hn-student",
@@ -12111,7 +12102,7 @@
       "region": "global",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-27T17:14:41.822Z"
+      "lastFetchedAt": "2026-12-27T21:48:31.599Z"
     },
     {
       "id": "v2ex",
@@ -12121,17 +12112,7 @@
       "region": "cn",
       "ok": true,
       "count": 1,
-      "lastFetchedAt": "2026-12-27T17:14:41.915Z"
-    },
-    {
-      "id": "v2ex-claude",
-      "name": "V2EX · Claude",
-      "type": "community",
-      "url": "https://www.v2ex.com/feed/claude.xml",
-      "region": "cn",
-      "ok": true,
-      "count": 1,
-      "lastFetchedAt": "2026-12-27T17:14:41.944Z"
+      "lastFetchedAt": "2026-12-27T21:48:31.752Z"
     },
     {
       "id": "v2ex-openai",
@@ -12141,17 +12122,17 @@
       "region": "cn",
       "ok": true,
       "count": 1,
-      "lastFetchedAt": "2026-12-27T17:14:41.992Z"
+      "lastFetchedAt": "2026-12-27T21:48:31.874Z"
     },
     {
-      "id": "v2ex-gemini",
-      "name": "V2EX · Gemini",
+      "id": "v2ex-claude",
+      "name": "V2EX · Claude",
       "type": "community",
-      "url": "https://www.v2ex.com/feed/gemini.xml",
+      "url": "https://www.v2ex.com/feed/claude.xml",
       "region": "cn",
       "ok": true,
-      "count": 0,
-      "lastFetchedAt": "2026-12-27T17:14:42.056Z"
+      "count": 1,
+      "lastFetchedAt": "2026-12-27T21:48:31.893Z"
     },
     {
       "id": "nodeseek",
@@ -12161,7 +12142,17 @@
       "region": "cn",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-27T17:14:42.076Z"
+      "lastFetchedAt": "2026-12-27T21:48:31.953Z"
+    },
+    {
+      "id": "v2ex-gemini",
+      "name": "V2EX · Gemini",
+      "type": "community",
+      "url": "https://www.v2ex.com/feed/gemini.xml",
+      "region": "cn",
+      "ok": true,
+      "count": 0,
+      "lastFetchedAt": "2026-12-27T21:48:32.015Z"
     },
     {
       "id": "v2ex-deepseek",
@@ -12171,7 +12162,7 @@
       "region": "cn",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-27T17:14:42.118Z"
+      "lastFetchedAt": "2026-12-27T21:48:32.037Z"
     },
     {
       "id": "jliushi-ai-relay",
@@ -12181,7 +12172,7 @@
       "region": "global",
       "ok": true,
       "count": 5,
-      "lastFetchedAt": "2026-12-27T17:14:42.203Z"
+      "lastFetchedAt": "2026-12-27T21:48:32.197Z"
     },
     {
       "id": "panxunying-welfare",
@@ -12191,7 +12182,7 @@
       "region": "global",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-27T17:14:42.614Z"
+      "lastFetchedAt": "2026-12-27T21:48:32.388Z"
     }
   ],
   "guides": [
