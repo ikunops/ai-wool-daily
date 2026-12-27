@@ -5,23 +5,87 @@
     <link>https://ikunops.github.io/ai-wool-daily/</link>
     <description>每小时自动汇总全球与国内的 AI 免费额度、学生认证福利、新用户赠送、限时活动和第三方中转站情报。官方来源优先，社区线索单独标注风险。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 26 Dec 2026 23:19:01 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 03:52:40 GMT</lastBuildDate>
     <atom:link href="https://ikunops.github.io/ai-wool-daily/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Deepseek Harness 0.4.0 首个 rc 版本发布：新增会话全文搜索、辅助模型配置等功能</title>
-      <link>https://www.ithome.com/1/047/995.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/995.htm</guid>
-      <pubDate>Sat, 26 Dec 2026 23:00:28 GMT</pubDate>
-      <description>IT之家 12 月 27 日消息，深度求索现已在 GitHub 发布 Deepseek Harness 0.4.0 的首个 rc 版本 rc.1，本次更新修复了大量问题，并带来一系列新功能。IT之家附本次更新详情如下：新增功能新增会话全文搜索：侧边栏可搜索会话标题、正文、思考和工具调用内容，并接入模型搜索工具。新增辅助模型配置，可在标题、翻译、时间线和自动审查功能中按任务选择模型，迁移方式见升级指南。工作区支持配置多个本地目录。体验优… · 额度：快讯</description>
+      <title>吸干流量却零分成：Meta 版权诉讼案法庭文件解封，内部员工坦言 AI 正截留出版商流量</title>
+      <link>https://www.ithome.com/1/048/036.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/048/036.htm</guid>
+      <pubDate>Sun, 27 Dec 2026 02:58:58 GMT</pubDate>
+      <description>IT之家 12 月 27 日消息，随着 AI 助手能够直接向用户提供问题答案，传统出版商担心越来越多读者将利用 AI 抓取信息，不再访问原始网站。而最新解封的法庭文件显示，Meta 部分员工此前已经意识到这一问题，并向公司发起警告。综合外媒 The Verge 报道，当地时间 12 月 23 日，美国《企业家》杂志出版商 Entrepreneur Media 诉 Meta 侵犯版权一案中，一份未经删节的法律文件正式公开，此前被涂黑的约… · 额度：快讯</description>
+      <category>行业动态</category>
+    </item>
+    <item>
+      <title>曝黑客借 AI 攻击国内支付机构结算账户，有企业被盗划数百万元</title>
+      <link>https://www.ithome.com/1/048/031.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/048/031.htm</guid>
+      <pubDate>Sun, 27 Dec 2026 02:28:07 GMT</pubDate>
+      <description>IT之家 12 月 27 日消息，据财新昨日报道，多位支付行业人士称，50 多家第三方支付机构的银企直连业务端口的结算账户遭到黑客借助 AI 工具发起的入侵，个别企业账户资金被盗划数百万元，最近的一波攻击发生在 12 月 24 日夜间。这是自今年 9 月以来，黑客借助 AI 密集攻击全球金融系统潮的首个中国大陆案例。据报道，此次攻击路径指向企业内部系统。支付行业人士透露，银企业务的网银接口多数使用了金蝶、用友等 ERP 系统；攻击者利… · 额度：快讯</description>
+      <category>工具更新</category>
+    </item>
+    <item>
+      <title>博主万字帖文造谣上市公司：刻意隐瞒文章由 AI 生成，法院判赔 1 万元、赔礼道歉</title>
+      <link>https://www.ithome.com/1/048/027.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/048/027.htm</guid>
+      <pubDate>Sun, 27 Dec 2026 02:09:05 GMT</pubDate>
+      <description>IT之家 12 月 27 日消息，据央视新闻今日报道，广州互联网法院近期发布一起涉 AI 生成内容的网络侵权责任纠纷案。IT之家从原报道获悉，曹某运营一家财经类微信公众号，账号标注其拥有注册会计师、资产评估师等多项专业资质，自称有三十年行业从业经历。2025 年，曹某将一份 1700 字、无法核实来源的文档输入生成式 AI，指令 AI 以此为基础，扩写生成一篇不少于 1 万字的深度长文。AI 经过 7 次深度思考、联网搜索不同信息来源… · 额度：快讯</description>
       <category>模型发布</category>
     </item>
     <item>
-      <title>微软确认 OneDrive 和 SharePoint 开发已引入 AI 智能体编程，此前公司部分项目已有超 20% 代码为自动生成</title>
-      <link>https://www.ithome.com/1/047/993.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/993.htm</guid>
-      <pubDate>Sat, 26 Dec 2026 22:44:39 GMT</pubDate>
-      <description>IT之家 12 月 27 日消息，微软应用与智能体业务执行副总裁 Jeff Teper 于 12 月 24 日在 X 平台发文，确认 OneDrive 和 SharePoint 团队正在借助 AI 智能体进行软件开发，以提升服务的安全性、可靠性和运行速度，同时为桌面端、网页端和移动端带来更好的使用体验。事实上，微软早已承认如今 Windows 系统开发工作已大量融入 AI，这与微软 CEO 萨提亚・纳德拉此前的表态相呼应。他在 202… · 额度：快讯</description>
-      <category>政策监管</category>
+      <title>给佬友们分享两个免费API</title>
+      <link>https://news.google.com/rss/articles/CBMiR0FVX3lxTE9nQXpldWFoVHc1SnItbnlpYU1pajE3LU5Cc0ZIZ1ZtT0NMMkctMEhCbDNtdHQtc2pHZ3QzeF9xUTZQRE5XanlV?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiR0FVX3lxTE9nQXpldWFoVHc1SnItbnlpYU1pajE3LU5Cc0ZIZ1ZtT0NMMkctMEhCbDNtdHQtc2pHZ3QzeF9xUTZQRE5XanlV?oc=5</guid>
+      <pubDate>Sun, 27 Dec 2026 02:03:28 GMT</pubDate>
+      <description>LINUX DO 社区免费福利线报，点击查看原帖确认领取条件。 · 额度：免费福利</description>
+      <category>社区线索</category>
+    </item>
+    <item>
+      <title>AI 网络攻击引发恐慌却带火传统打印技术：施乐股价一度大涨 42.7%，但仍难改公司长期颓势</title>
+      <link>https://www.ithome.com/1/048/023.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/048/023.htm</guid>
+      <pubDate>Sun, 27 Dec 2026 01:38:37 GMT</pubDate>
+      <description>IT之家 12 月 27 日消息，随着 AI 辅助网络攻击威胁日益加剧，部分企业开始重新审视如何在重大数字系统中断期间保护重要业务信息。《华尔街日报》此前声称一些企业高管已要求员工提前打印重要文件，以应对可能发生的网络中断事件。然而《华尔街日报》相应报道竟意外引发市场对传统打印业务的关注。在 12 月 21 日当天，施乐（Xerox）股价突然大涨 42.7%，投资者开始押注企业可能重新增加对打印服务的需求。不过，此次上涨发生在该公司股… · 额度：快讯</description>
+      <category>行业动态</category>
+    </item>
+    <item>
+      <title>这个 Muse 免费 TG 机器人可以领 120 亿 token……</title>
+      <link>https://www.v2ex.com/t/1267893</link>
+      <guid isPermaLink="true">https://www.v2ex.com/t/1267893</guid>
+      <pubDate>Sun, 27 Dec 2026 01:15:18 GMT</pubDate>
+      <description>1.点击链接 https://t.me/XiaoFeng_shopBot?start=ref_567985306 加 TG 机器人 +30 亿 2.完成搜索任务 +70 亿 3.TG 机器人 -&gt; 更多功能 -&gt; 刮刮乐 +20 亿 🎉 Muse 福利来袭！ 🎁 进群领取 110 亿 token 💸 邀请好友充值，最高返现 6% 🧢 10 亿 Token 成品号：1 金币（质保 1 小时） 💎 0 额度成品号：0.5 金币（… · 额度：免费 120亿 Token</description>
+      <category>社区线索</category>
+    </item>
+    <item>
+      <title>索尼 PlayStation 更新隐私政策：可使用玩家个人信息训练 AI，未提供退出选项</title>
+      <link>https://www.ithome.com/1/048/017.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/048/017.htm</guid>
+      <pubDate>Sun, 27 Dec 2026 01:07:00 GMT</pubDate>
+      <description>IT之家 12 月 27 日消息，索尼近日通过邮件通知用户更新 PlayStation 隐私政策，明确表示可能使用玩家个人信息训练 AI 和机器学习模型。新规已经于今年 9 月生效，但大部分玩家直到最近才收到通知。IT之家注意到，索尼 PlayStation 新隐私政策的版本号为 10（08.2026），已于 2026 年 9 月 29 日正式生效。索尼在邮件中表示，他们可能会使用用户个人信息开发与优化界面、游戏性能或新技术，包括开发… · 额度：快讯</description>
+      <category>模型发布</category>
+    </item>
+    <item>
+      <title>微软确认 WinXP 经典壁纸“Bliss”现代化致敬版本全程没用 AI，由团队成员利用业余时间手工打造</title>
+      <link>https://www.ithome.com/1/048/015.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/048/015.htm</guid>
+      <pubDate>Sun, 27 Dec 2026 01:03:04 GMT</pubDate>
+      <description>IT之家 12 月 27 日消息，微软设计副总裁 Diego Baca 发文，披露微软 Windows XP 经典壁纸“Bliss”的现代化致敬版本制作过程并没有使用 AI，完全是由团队成员利用业余时间手工制作。团队希望在延续微软当前壁纸视觉风格的基础上，重新诠释这张 Windows XP 经典壁纸，作为年末送给预览体验成员的一份特别礼物。据介绍，新版壁纸保留了原作标志性的蓝色与绿色配色，但整体视觉风格更偏向于 Frutiger Ae… · 额度：快讯</description>
+      <category>行业动态</category>
+    </item>
+    <item>
+      <title>第三方团队将索尼 PS2 赛车游戏《Jak X: Combat Racing》手工反编译移植至 PC 平台，另有爱好者利用 AI 辅助为项目加入多人模式</title>
+      <link>https://www.ithome.com/1/048/014.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/048/014.htm</guid>
+      <pubDate>Sun, 27 Dec 2026 00:53:11 GMT</pubDate>
+      <description>IT之家 12 月 27 日消息，粉丝团队 OpenGOAL 宣布将索尼 PS2 时代经典赛车游戏《Jak X: Combat Racing（杰克 X：战斗赛车）》移植到了 PC 平台。团队表示，该版本的离线模式已经可以正常运行，本地分屏功能预计也能使用，但暂时不支持在线比赛。与此同时，也有另一批团队 Project Reborn 借助 OpenGOAL 的成果，为移植版本加上了多人模式支持，允许 PC 玩家与使用 PlayStati… · 额度：快讯</description>
+      <category>行业动态</category>
+    </item>
+    <item>
+      <title>表面可能存在液态水：研究人员用 GPT-6.3 Astra 揪出一颗位于恒星宜居带的潜在系外行星</title>
+      <link>https://www.ithome.com/1/048/008.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/048/008.htm</guid>
+      <pubDate>Sun, 27 Dec 2026 00:10:07 GMT</pubDate>
+      <description>IT之家 12 月 27 日消息，据外媒 Skydex 报道，研究人员 Emmett Bicker 借助 GPT-6.3 Astra 分析了 NASA TESS（凌日系外行星巡天卫星）在 2018 年至 2025 年间收集的数据，发现一颗位于恒星宜居带的潜在系外行星，其表面可能存在液态水。据介绍，Emmett Bicker 在分析数据时，发现编号为 TIC 38515255 的恒星亮度出现周期性下降现象，后续其借助 GPT-6.3 A… · 额度：快讯</description>
+      <category>研究前沿</category>
     </item>
     <item>
       <title>North Korean crypto hacks are reportedly powered by AI and social engineering</title>
@@ -48,44 +112,12 @@
       <category>行业动态</category>
     </item>
     <item>
-      <title>卡普空社长辻本春弘谈 AI：角色设计、操作手感等创意性环节应由人类完成</title>
-      <link>https://www.ithome.com/1/047/989.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/989.htm</guid>
-      <pubDate>Sat, 26 Dec 2026 15:04:11 GMT</pubDate>
-      <description>IT之家 12 月 26 日消息，据共同社 24 日报道称，卡普空社长辻本春弘在接受采访时强调，游戏中的角色设计、操作手感等创意性环节，应当由人类来完成。他表示，人工智能将主要用于检查错误等旨在提升业务效率的方面。卡普空已明确方针，不会在产品中使用由 AI 生成的素材。辻本春弘表示，对于那些需要开发者发挥创造力的工作，“我们并不打算用 AI 来替代”。IT之家注意到，辻本春弘这一立场与此前的表态保持一致。在 5 月召开的财报说明会上，… · 额度：快讯</description>
-      <category>行业动态</category>
-    </item>
-    <item>
-      <title>韩国总统李在明发文力推全民 AI：不能把命脉交给他国民营企业</title>
-      <link>https://www.ithome.com/1/047/982.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/982.htm</guid>
-      <pubDate>Sat, 26 Dec 2026 14:00:34 GMT</pubDate>
-      <description>IT之家 12 月 26 日消息，韩国总统李在明 12 月 26 日在 X 平台发帖，就政府全民 AI 服务 ModuAI 表态，称 AI 已是日常生活的必需生存工具，国家命脉不能完全依赖他国民营企业。帖文附有一段 SBS 字幕新闻视频。李在明表示，外国 AI 虽暂时免费，但随时可能被随意封锁、转为付费、使用费无限制地大幅上调；即便最坏情况下仍能无限制使用的主权 AI 是必需的，希望公众理解并配合。帖文称，欠缺的只是便利层面的问题；但… · 额度：快讯</description>
-      <category>免费额度</category>
-    </item>
-    <item>
-      <title>贝恩调查：美英 25% 的 PC 与主机玩家拒绝 AI 生成游戏，手游拒绝率升至 23%</title>
-      <link>https://www.ithome.com/1/047/978.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/978.htm</guid>
-      <pubDate>Sat, 26 Dec 2026 13:13:53 GMT</pubDate>
-      <description>IT之家 12 月 26 日消息，咨询公司贝恩 12 月 21 日发布报告《You Can Trust Us: Established Media&apos;s Edge in the AI Age》，对美国、英国消费者的媒体消费态度展开调查。在每周至少游玩一次 PC 与主机游戏的消费者中，25% 的受访者称不会接触完全或部分由 AI 生成的游戏，2025 年这一比例为 18%。手游玩家的抵触比例同样上升，由 2025 年的 18% 升至 20… · 额度：快讯</description>
-      <category>模型发布</category>
-    </item>
-    <item>
-      <title>天马宣布 AI 机器人智面屏 CES 2027 全球首发，适配头部曲面造型</title>
-      <link>https://www.ithome.com/1/047/975.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/975.htm</guid>
-      <pubDate>Sat, 26 Dec 2026 12:35:39 GMT</pubDate>
-      <description>IT之家 12 月 26 日消息，据天马微电子官方微博 12 月 24 日消息，天马 AI 机器人智面屏即将全球首发，该屏为机器人专用柔性曲面 OLED 显示屏，将在 2027 年 1 月 6 日–9 日举办的 CES 2027 上亮相。官方海报显示，智面屏采用柔性曲面 OLED 方案，可实现 0°–180° 随型贴合机器人头部曲面造型；配备 5–8 英寸眉眼专用屏，横置适配机器人核心交互区域，搭配 OLED 轻量化支架。据电子发烧友… · 额度：快讯</description>
-      <category>行业动态</category>
-    </item>
-    <item>
-      <title>谷歌联手通用汽车打造新一代 OnStar 助手：基于 Gemini，首发 2027 款凯迪拉克 LYRIQ</title>
-      <link>https://www.ithome.com/1/047/967.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/967.htm</guid>
-      <pubDate>Sat, 26 Dec 2026 11:25:11 GMT</pubDate>
-      <description>IT之家 12 月 26 日消息，据谷歌 Google Cloud 官方博客与通用汽车新闻室 12 月 22 日发布的信息，Google Cloud 与通用汽车合作打造新一代车载 OnStar AI Assistant（安吉星 AI 助手），基于 Gemini 前沿模型，首发搭载于 2027 款凯迪拉克 LYRIQ。官方介绍称，OnStar AI Assistant 基于 Google Cloud 的 Automotive agent… · 额度：快讯</description>
-      <category>模型发布</category>
+      <title>dl.new 免费每周 10M DeepSeek V4.1 Flash：免绑卡，GitHub 登录实测</title>
+      <link>https://news.google.com/rss/articles/CBMiUEFVX3lxTE1oOThUOVF0aEFlb2Q4TXM3aV9EajlmQjhaVzRKMHdrUFRfLVJiVEdTSURUVDlCd3ZsTVh2b3ROWFRPMmZpVUJRSnRmZU5UMnB5?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiUEFVX3lxTE1oOThUOVF0aEFlb2Q4TXM3aV9EajlmQjhaVzRKMHdrUFRfLVJiVEdTSURUVDlCd3ZsTVh2b3ROWFRPMmZpVUJRSnRmZU5UMnB5?oc=5</guid>
+      <pubDate>Sat, 26 Dec 2026 15:33:20 GMT</pubDate>
+      <description>NodeSeek 社区免费福利线报，点击查看原帖确认领取条件。 · 额度：免费福利</description>
+      <category>社区线索</category>
     </item>
     <item>
       <title>【亲测开通】ChatGPT Business 首月0美元：1个标准席位免费一个月，附完整步骤和避坑提醒</title>
@@ -102,14 +134,6 @@
       <pubDate>Sat, 26 Dec 2026 09:53:31 GMT</pubDate>
       <description>NodeSeek 社区免费福利线报，点击查看原帖确认领取条件。 · 额度：免费福利</description>
       <category>社区线索</category>
-    </item>
-    <item>
-      <title>多家中国企业反制 Anthropic：声湃、蚂蚁 inclusionAI、原点星辉接连出手，限制 Claude 爬取或使用相关资源</title>
-      <link>https://www.ithome.com/1/047/928.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/928.htm</guid>
-      <pubDate>Sat, 26 Dec 2026 09:02:29 GMT</pubDate>
-      <description>IT之家 12 月 26 日消息，近日，围绕美国人工智能公司 Anthropic 旗下 Claude 的数据获取和模型使用政策，中国科技行业出现一波限制措施。中国播客基础设施平台声湃（WavPub）、蚂蚁集团旗下 AI 团队 inclusionAI，以及国内 AI 企业原点星辉（StartLux）先后采取行动，分别从内容访问、开源模型授权等方面限制 Anthropic 获取或使用相关资源。此次争议与 Anthropic 近期调整 Cl… · 额度：快讯</description>
-      <category>模型发布</category>
     </item>
     <item>
       <title>让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考</title>
@@ -302,30 +326,6 @@
       <pubDate>Fri, 25 Dec 2026 07:27:55 GMT</pubDate>
       <description>Adam之父也差点丢饭碗 · 额度：快讯</description>
       <category>研究前沿</category>
-    </item>
-    <item>
-      <title>中国智能硬件出海，过去要说服消费者，现在还要说服 AI</title>
-      <link>https://www.ifanr.com/1704530?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign</link>
-      <guid isPermaLink="true">https://www.ifanr.com/1704530?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign</guid>
-      <pubDate>Fri, 25 Dec 2026 06:03:30 GMT</pubDate>
-      <description>中国的供应链让想法和产品之间的距离无限短，但产品到消费者之间的距离并未变短。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。 · 额度：快讯</description>
-      <category>行业动态</category>
-    </item>
-    <item>
-      <title>分享一家卖数据的API提供商:免费用gpt 6.3 astra 但数据会用于训练及售卖</title>
-      <link>https://news.google.com/rss/articles/CBMiUEFVX3lxTE5XNEhqMXh1YlIzWXd4NXNxVFBKU2F6eFZtZThXV0ZFbWR6YkdSTEJGVlI5YnVlSk4zYlktOVRLeDZWYXNOTmhUN1IxSGF0aWlv?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiUEFVX3lxTE5XNEhqMXh1YlIzWXd4NXNxVFBKU2F6eFZtZThXV0ZFbWR6YkdSTEJGVlI5YnVlSk4zYlktOVRLeDZWYXNOTmhUN1IxSGF0aWlv?oc=5</guid>
-      <pubDate>Fri, 25 Dec 2026 04:45:08 GMT</pubDate>
-      <description>NodeSeek 社区免费福利线报，点击查看原帖确认领取条件。 · 额度：免费福利</description>
-      <category>社区线索</category>
-    </item>
-    <item>
-      <title>Grok bot白嫖订阅掉了</title>
-      <link>https://news.google.com/rss/articles/CBMiR0FVX3lxTE92WnZUVkE4ZV9mRlNvaGtiQThmTG82NVZZT3gtMUZob1c0SzlZNThzSTVnY1pJeFByUUVJWllPWE5tOWdFNzNB?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiR0FVX3lxTE92WnZUVkE4ZV9mRlNvaGtiQThmTG82NVZZT3gtMUZob1c0SzlZNThzSTVnY1pJeFByUUVJWllPWE5tOWdFNzNB?oc=5</guid>
-      <pubDate>Fri, 25 Dec 2026 01:49:35 GMT</pubDate>
-      <description>LINUX DO 社区免费福利线报，点击查看原帖确认领取条件。 · 额度：免费福利</description>
-      <category>社区线索</category>
     </item>
   </channel>
 </rss>
