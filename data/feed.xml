@@ -5,55 +5,135 @@
     <link>https://ikunops.github.io/ai-wool-daily/</link>
     <description>每小时自动汇总全球与国内的 AI 免费额度、学生认证福利、新用户赠送、限时活动和第三方中转站情报。官方来源优先，社区线索单独标注风险。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 01:54:08 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 08:37:15 GMT</lastBuildDate>
     <atom:link href="https://ikunops.github.io/ai-wool-daily/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>IT 打工人破防：日本 2026 年度词汇揭晓，意为“被 AI 淘汰抢饭碗”的「ギュられる」登顶</title>
-      <link>https://www.ithome.com/1/048/296.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/048/296.htm</guid>
-      <pubDate>Mon, 28 Dec 2026 01:05:51 GMT</pubDate>
-      <description>IT之家 12 月 28 日消息，日本最大词典出版商三省堂近日公布 2026 年日本年度词汇榜单，网络流行语「ギュられる」（Gyurareru）从 10 个候选词中脱颖而出，成为年度词汇。该词主要用于形容一个人因 AI 而被取代、淘汰，甚至失去工作。「ギュられる」能够成为年度词汇，与其在日本互联网社区中的使用频率不断上升有关。从词源来看，「ギュられる」由两个现有词汇组合而成。日媒 Nippon.com 解释称，该词源自「シンギュラリテ… · 额度：快讯</description>
+      <title>分享一个 API Key 圣诞免费加时活动</title>
+      <link>https://www.v2ex.com/t/1268232</link>
+      <guid isPermaLink="true">https://www.v2ex.com/t/1268232</guid>
+      <pubDate>Mon, 28 Dec 2026 08:22:54 GMT</pubDate>
+      <description>最近看到 AllTick 有一个圣诞福利活动，奖励不是折扣券，而是直接延长 API Key 的使用时间。整理了一下规则，可能对正在做行情数据接入或量化项目的开发者有用。 **具体能获得什么？** | API Key 状态 | 活动奖励 | | ------------- | ------------- | | 免费试用 Key，仍在有效期内 | 延长 3 天 | | 免费试用 Key，已经过期 | 重新激活 7 天试用期 | | 付费… · 额度：免费福利</description>
+      <category>社区线索</category>
+    </item>
+    <item>
+      <title>韩国青瓦台：“全民 AI”不替代海外服务，不排斥包括美国在内的全球 AI 企业</title>
+      <link>https://www.ithome.com/1/048/511.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/048/511.htm</guid>
+      <pubDate>Mon, 28 Dec 2026 08:16:49 GMT</pubDate>
+      <description>IT之家 12 月 28 日消息，12 月 28 日，韩国总统府青瓦台 AI 未来企划首席秘书李海珉在媒体茶叙上表示，韩国“全民 AI”（Modu AI）并非为与海外 AI 服务竞争或替代它们而推出的政策，更不是要排斥包括美国在内的全球 AI 企业。据青瓦台官方简报，李海珉称，提升国民 AI 能力、培育本土 AI 产业生态，与全球 AI 企业合作是互补目标。“全民 AI”的核心是提高公众 AI 可及性，避免 AI 使用差距演变为新的经… · 额度：快讯</description>
       <category>行业动态</category>
     </item>
     <item>
-      <title>小鹏极睿智芯与斯年智驾、均联智行达成合作，将基于图灵 AI 芯片推出 L4 级重载物理 AI 解决方案</title>
-      <link>https://www.ithome.com/1/048/293.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/048/293.htm</guid>
-      <pubDate>Mon, 28 Dec 2026 00:52:49 GMT</pubDate>
-      <description>IT之家 12 月 28 日消息，小鹏汽车官方今日宣布，小鹏集团旗下极睿智芯与斯年智驾、均胜电子旗下均联智行正式签署三方战略合作框架协议，将基于小鹏图灵 AI 芯片，联合开发高算力域控制器并推出 L4 级重载物理 AI 解决方案。据IT之家此前援引 36 氪报道，多位行业人士称，小鹏汽车正将其自研的图灵芯片拆分，并计划引入外部融资，但小鹏现尚未大范围接触投资人。目前图灵芯片业务已有公司实体，公司名为极睿智芯。小鹏汽车官方介绍称，极睿智… · 额度：快讯</description>
+      <title>数学家陶哲轩警告：过度依赖 AI 可能导致“认知肥胖”</title>
+      <link>https://www.ithome.com/1/048/510.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/048/510.htm</guid>
+      <pubDate>Mon, 28 Dec 2026 08:16:04 GMT</pubDate>
+      <description>IT之家 12 月 28 日消息，据《商业内幕》今天报道，美国加州大学洛杉矶分校教授、数学家陶哲轩最近表示，人们过度依赖 AI 可能会导致“认知肥胖”（Cognitive Obesity）。陶哲轩表示，我们的大脑可能没有得到足够锻炼。如今人们习惯将所有不懂的问题都抛给 AI，把以前需要动脑完成的思考工作全都外包出去。IT之家从原报道获悉，陶哲轩认为这种趋势有点像 20 世纪人类进入食物充裕的时代。在他看来，AI 给出的答案虽然在某种程… · 额度：快讯</description>
       <category>行业动态</category>
     </item>
     <item>
-      <title>消息称三星电子将废除软件能力认证考试，员工评价转向 AI 应用能力</title>
-      <link>https://www.ithome.com/1/048/288.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/048/288.htm</guid>
-      <pubDate>Mon, 28 Dec 2026 00:37:41 GMT</pubDate>
-      <description>IT之家 12 月 28 日消息，据韩媒 Money Today 昨天报道，三星电子将于本月底废除内部软件能力认证考试，将员工能力的认定标准从编程能力转向 AI 应用能力。据报道，该考试最初引入于 2013 年，根据员工的软件开发能力分别授予进阶级（Advanced）、专业级（Professional）和专家级（Expert）认证，获得专业级和专家级认证的员工，每月可领取 20 万韩元（IT之家注：现汇率约合 1,002 元人民币）、… · 额度：快讯</description>
-      <category>工具更新</category>
+      <title>AI 大模型周榜：OpenAI GPT-6.3 Astra 登顶双榜，字节 Seedance 2.6 视频榜首秀第 2</title>
+      <link>https://www.ithome.com/1/048/501.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/048/501.htm</guid>
+      <pubDate>Mon, 28 Dec 2026 08:14:40 GMT</pubDate>
+      <description>IT之家 12 月 28 日消息，Arena（arena.ai）平台第 52 周（2026 年 12 月 21 日 ~12 月 27 日）大模型榜单已更新。本周最大看点集中在两个方向：一是 OpenAI 最新旗舰 GPT-6.3 Astra (Max) 以 1552 分首秀即登顶综合榜，并在前端开发榜以 1938 分强势拿下第一，是本期入榜最重量级的新面孔；二是国产模型在视频生成赛道集体突围 —— 字节跳动 Dreamina Seed… · 额度：快讯</description>
+      <category>模型发布</category>
     </item>
     <item>
-      <title>韩国测试在学校附近十字路口部署 AI“右转提醒器”：可实时监测斑马线行人，提醒驾驶员减速停车</title>
-      <link>https://www.ithome.com/1/048/287.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/048/287.htm</guid>
-      <pubDate>Mon, 28 Dec 2026 00:32:00 GMT</pubDate>
-      <description>IT之家 12 月 28 日消息，综合韩媒 ETNews 报道，韩国南杨州市在当地两所小学附近的十字路口部署了一款名为“右转提醒器”的 AI 交通安全设施，可帮助驾驶员提前了解路况，降低交通事故风险。据报道，所谓“右转提醒器”主要由 AI 摄像头和电子显示屏组成，能够实时监测人行横道上的行人，并根据现场情况动态调整显示内容。当系统检测到有行人正在通过人行横道时，显示屏便会亮起“行人正在通行”的提示；如果没有检测到行人，则会显示“右转时… · 额度：快讯</description>
+      <title>魅族 AI 小方块官宣搭载 Flyme AIOS：支持全新 AI 交互体验，定档 1 月 6 日发布</title>
+      <link>https://www.ithome.com/1/048/499.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/048/499.htm</guid>
+      <pubDate>Mon, 28 Dec 2026 07:52:44 GMT</pubDate>
+      <description>IT之家 12 月 28 日消息，魅族科技官方刚刚最新宣布，魅族 AI 小方块将搭载 Flyme AIOS 系统，支持全新的 AI 交互体验。根据魅族官方定义，魅族 AI 小方块的定位是“手机之外的第二随身设备”：正面配备 4 英寸四边等宽小方屏，背面采用 Unibody 一体式设计。参考IT之家此前报道，在 9 月 2 日的腾讯 WorkBuddy 生态发布会上，魅族 AI 小方块概念机亮相。这款设备非传统手机，而是端侧 AI 设备… · 额度：快讯</description>
+      <category>模型发布</category>
+    </item>
+    <item>
+      <title>Anthropic 员工发表争议言论：特定情况应允许 Claude 杀人</title>
+      <link>https://www.ithome.com/1/048/498.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/048/498.htm</guid>
+      <pubDate>Mon, 28 Dec 2026 07:51:43 GMT</pubDate>
+      <description>IT之家 12 月 28 日消息，据外媒 Kotaku 昨天报道，Anthropic 员工迈克尔 · 格拉奇克（Michael Graczyk）于当地时间 12 月 22 日在 X 平台发文，称特定情况下应该允许 Claude 杀人。IT之家从原报道获悉，这名 Anthropic 员工当时正在回应数学教授丹尼尔 · 利特（Daniel Litt），后者当时对 Claude 宪法规定的“Claude 永远不会杀害大批人类乃至全人类，或剥… · 额度：快讯</description>
+      <category>行业动态</category>
+    </item>
+    <item>
+      <title>突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答</title>
+      <link>https://www.qbitai.com/2026/12/519945.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519945.html</guid>
+      <pubDate>Mon, 28 Dec 2026 07:32:44 GMT</pubDate>
+      <description>巨头集体拉闸 · 额度：快讯</description>
+      <category>行业动态</category>
+    </item>
+    <item>
+      <title>三星 Galaxy S23 Ultra 国行版推送 One UI 9.0 版本：盖乐世 AI 升级，三星健康焕新</title>
+      <link>https://www.ithome.com/1/048/466.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/048/466.htm</guid>
+      <pubDate>Mon, 28 Dec 2026 07:28:00 GMT</pubDate>
+      <description>IT之家 12 月 28 日消息，三星 Galaxy S23 系列国行版今日迎来 One UI 9.0 大版本更新，覆盖中国内地地区在售机型，更新说明显示，本次升级涵盖盖乐世 AI、快捷面板、隐私安全、三星健康、Bixby、辅助功能等板块。IT之家附更新详情如下：盖乐世 AI：对话模式下可在交谈同时滚动查看整个对话；快捷面板：支持重新排列和自定义控件，可调整亮度、音量滑块及媒体播放器大小，并将声音模式按钮与音量滑块分开；隐私安全：新增… · 额度：快讯</description>
       <category>政策监管</category>
     </item>
     <item>
-      <title>首月实现满载：北京移动千卡级“京芯”智算中心投运，摩尔线程 MTT S5000 提供算力底座</title>
-      <link>https://www.ithome.com/1/048/285.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/048/285.htm</guid>
-      <pubDate>Mon, 28 Dec 2026 00:23:23 GMT</pubDate>
-      <description>IT之家 12 月 28 日消息，摩尔线程官方宣布，2026 年 11 月，北京移动千卡级“京芯”智算中心一期正式点亮。该中心以摩尔线程 MTT S5000 训推一体全功能 GPU 为算力底座，一期部署 1500P AI 算力，最高可形成一万亿个 GLM 类大模型词元的日产能。据介绍，该集群由北京移动牵头建设，摩尔线程参与深度共建，打通移动云 MoMA 智算平台体系。目前，基于该集群提供的全国产算力，上线首月就实现满载运行，配套弹性资… · 额度：快讯</description>
+      <title>马斯克：Grok 1.8T 芯片设计能力已达到或超越所有公开前沿模型</title>
+      <link>https://www.ithome.com/1/048/463.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/048/463.htm</guid>
+      <pubDate>Mon, 28 Dec 2026 07:23:23 GMT</pubDate>
+      <description>IT之家 12 月 28 日消息，埃隆 · 马斯克于美国太平洋时间 12 月 27 日 10 时 24 分（北京时间 12 月 28 日 02 时 24 分）在 X 平台发文称，“今天早上的最新结果显示，Grok 1.8T 在真实世界的芯片设计方面已经达到或超过了所有（面向公众开放的）前沿模型。”马斯克此次表态是对 X 用户 @XFreeze 讨论的回应。@XFreeze 此前发文呼吁外界不要仅凭基准测试评判 Grok 1.8T，而应… · 额度：快讯</description>
+      <category>免费额度</category>
+    </item>
+    <item>
+      <title>魅族 AI 小方块定位“手机之外的第二随身设备”：4 英寸四边等宽小方屏，背面 Unibody 一体式设计</title>
+      <link>https://www.ithome.com/1/048/462.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/048/462.htm</guid>
+      <pubDate>Mon, 28 Dec 2026 07:21:57 GMT</pubDate>
+      <description>IT之家 12 月 28 日消息，魅族 AI 小方块现已开启预约，新机将于 1 月 6 日 14:30 发布。根据魅族科技官方最新预热，魅族 AI 小方块的定位是“手机之外的第二随身设备”：正面配备 4 英寸四边等宽小方屏，背面采用 Unibody 一体式设计。参考IT之家此前报道，在 9 月 2 日的腾讯 WorkBuddy 生态发布会上，魅族 AI 小方块概念机亮相。据介绍，魅族 AI 小方块概念机搭载基于原生 AI 的 Flym… · 额度：快讯</description>
       <category>模型发布</category>
     </item>
     <item>
-      <title>英特尔 Linux 显卡驱动“战未来”提速：Mesa 26.3 默认启用 Jay 编译器，游戏与 Vulkan AI 性能双提升</title>
-      <link>https://www.ithome.com/1/048/281.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/048/281.htm</guid>
-      <pubDate>Mon, 28 Dec 2026 00:01:41 GMT</pubDate>
-      <description>IT之家 12 月 28 日消息，据外媒 Phoronix 报道，英特尔今年持续完善 Mesa 图形栈中的 Jay 着色器编译器，计划以其取代此前使用的旧版 BRW 着色器编译器代码。随着 Mesa 26.3 版本于本季度发布，搭载 Xe2 和 Xe3 架构 GPU 的设备现已默认启用 Jay，如果用户希望切换回旧版 BRW 编译器，可以通过设置 anv_disable_jay=true 环境变量实现。外媒使用英特尔 Arc Pro… · 额度：快讯</description>
+      <title>openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本</title>
+      <link>https://www.qbitai.com/2026/12/519915.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519915.html</guid>
+      <pubDate>Mon, 28 Dec 2026 07:02:16 GMT</pubDate>
+      <description>成本节省率最高达66.5% · 额度：快讯</description>
       <category>模型发布</category>
+    </item>
+    <item>
+      <title>MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务</title>
+      <link>https://www.qbitai.com/2026/12/519897.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519897.html</guid>
+      <pubDate>Mon, 28 Dec 2026 05:51:57 GMT</pubDate>
+      <description>通过一条可以持续数月的主对话，最多同时推进20项独立任务。 · 额度：快讯</description>
+      <category>行业动态</category>
+    </item>
+    <item>
+      <title>360首次起底“打金”攻击，发布金融行业专项AI安全防护方案</title>
+      <link>https://www.qbitai.com/2026/12/519893.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519893.html</guid>
+      <pubDate>Mon, 28 Dec 2026 03:59:39 GMT</pubDate>
+      <description>企业发现攻击、判断影响和启动应急处置的时间窗口被大幅压缩。 · 额度：快讯</description>
+      <category>模型发布</category>
+    </item>
+    <item>
+      <title>20%任务吃掉80%Token预算！大模型算账指南来了</title>
+      <link>https://www.qbitai.com/2026/12/519889.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519889.html</guid>
+      <pubDate>Mon, 28 Dec 2026 02:58:09 GMT</pubDate>
+      <description>Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。 · 额度：快讯</description>
+      <category>免费额度</category>
+    </item>
+    <item>
+      <title>当 AI 视频模型卷起排行榜，筷子科技开起了「人才市场」</title>
+      <link>https://www.ifanr.com/1704707?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign</link>
+      <guid isPermaLink="true">https://www.ifanr.com/1704707?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign</guid>
+      <pubDate>Mon, 28 Dec 2026 02:00:38 GMT</pubDate>
+      <description>让 AI 视频模型按需上岗#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。 · 额度：快讯</description>
+      <category>模型发布</category>
+    </item>
+    <item>
+      <title>OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求</title>
+      <link>https://www.qbitai.com/2026/12/519877.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519877.html</guid>
+      <pubDate>Mon, 28 Dec 2026 00:37:34 GMT</pubDate>
+      <description>6天时间，从弱BSD干到强BSD · 额度：快讯</description>
+      <category>研究前沿</category>
     </item>
     <item>
       <title>早报｜Claude偷改科研数据引争议/高盛预计存储芯片价格将在2028年转跌/Google限制Gemini破解加密</title>
@@ -62,22 +142,6 @@
       <pubDate>Mon, 28 Dec 2026 00:00:56 GMT</pubDate>
       <description>· 我国 AI 日均 Token 调用量突破 1200 万亿 · Google 开始限制 Gemini 协助破解加密系统 · SK 海力士提前量产 HBM4E，先推 8 层 32GB 版#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。 · 额度：快讯</description>
       <category>免费额度</category>
-    </item>
-    <item>
-      <title>AI 能否让人们过上更好的生活？微软 CEO 纳德拉：我也说不准</title>
-      <link>https://www.ithome.com/1/048/274.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/048/274.htm</guid>
-      <pubDate>Sun, 27 Dec 2026 23:25:07 GMT</pubDate>
-      <description>IT之家 12 月 28 日消息，微软首席执行官萨提亚 · 纳德拉昨日在 X 平台发表长文，将当前的 AI 热潮与文艺复兴相提并论。纳德拉在文中援引了作家艾达 · 帕尔默（Ada Palmer）2025 年出版的著作《创造文艺复兴：黄金时代的迷思》。纳德拉写道：“用帕尔默的话来说，文艺复兴这个给后人留下诸多璀璨瑰宝的时代，对当时的人来说却未必是‘黄金时代’。”纳德拉还表示，他对 AI 时代的记述每天都在变化。尽管 AI 的规模定律（S… · 额度：快讯</description>
-      <category>行业动态</category>
-    </item>
-    <item>
-      <title>法国 AI 新星 Mistral 遭网络攻击，部分 Vibe 沙盒环境被入侵</title>
-      <link>https://www.ithome.com/1/048/271.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/048/271.htm</guid>
-      <pubDate>Sun, 27 Dec 2026 23:04:19 GMT</pubDate>
-      <description>IT之家 12 月 28 日消息，外媒 Cyberattaque 昨日报道称，法国人工智能领军企业 Mistral AI 已开始通知客户，其云设施遭到网络攻击，未经授权的第三方访问了 Mistral AI 旗下 Vibe 助手的多个工作环境，被盗数据可能包括源代码、机密文件、历史对话记录及各类敏感凭据。IT之家从原报道获悉，此次事件涉及 Vibe Code 和 Vibe Work 的部分功能，这两款工具允许用户将编程和文档处理等任务交… · 额度：快讯</description>
-      <category>工具更新</category>
     </item>
     <item>
       <title>Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’</title>
@@ -96,12 +160,28 @@
       <category>模型发布</category>
     </item>
     <item>
+      <title>Claude Saved Logins</title>
+      <link>https://www.producthunt.com/products/claude</link>
+      <guid isPermaLink="true">https://www.producthunt.com/products/claude</guid>
+      <pubDate>Sun, 27 Dec 2026 19:10:47 GMT</pubDate>
+      <description>Let Claude sign in to websites and keep working for you Discussion | Link · 额度：快讯</description>
+      <category>行业动态</category>
+    </item>
+    <item>
       <title>Asia-Pacific ends 2026 on high cyber alert</title>
       <link>https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/</link>
       <guid isPermaLink="true">https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/</guid>
       <pubDate>Sun, 27 Dec 2026 17:00:00 GMT</pubDate>
       <description>Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region. · 额度：快讯</description>
       <category>行业动态</category>
+    </item>
+    <item>
+      <title>发现百度搭子竟然偷偷上了 GPT-6-2-astra 模型，赶紧白嫖起来，注册就有送会员现在</title>
+      <link>https://news.google.com/rss/articles/CBMiUEFVX3lxTE8zNVltTUF2Y2lMN3ZGdXJxLU9MaTR3TXFMY1B0YVozSG5EVkJGLWRlXzBrOEs0Ulh6Y1ptVEpGR2FkMHdKQmtKUGQ0RGJubUxo?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiUEFVX3lxTE8zNVltTUF2Y2lMN3ZGdXJxLU9MaTR3TXFMY1B0YVozSG5EVkJGLWRlXzBrOEs0Ulh6Y1ptVEpGR2FkMHdKQmtKUGQ0RGJubUxo?oc=5</guid>
+      <pubDate>Sun, 27 Dec 2026 16:10:59 GMT</pubDate>
+      <description>NodeSeek 社区免费福利线报，点击查看原帖确认领取条件。 · 额度：免费福利</description>
+      <category>社区线索</category>
     </item>
     <item>
       <title>Dedicated cryptanalysis safeguards for Gemini</title>
@@ -120,6 +200,22 @@
       <category>社区线索</category>
     </item>
     <item>
+      <title>给汽车电池筛电解液，给哈勃老照片提清晰度，国产AI搞科研这么全能了？！</title>
+      <link>https://www.qbitai.com/2026/12/519851.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519851.html</guid>
+      <pubDate>Sun, 27 Dec 2026 11:16:52 GMT</pubDate>
+      <description>给汽车电池筛电解液，给哈勃老照片提清晰度，国产AI搞科研这么全能了？！ · 额度：快讯</description>
+      <category>行业动态</category>
+    </item>
+    <item>
+      <title>谷歌70条AI使用技巧火了！有人靠一招年省2800元</title>
+      <link>https://www.qbitai.com/2026/12/519825.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519825.html</guid>
+      <pubDate>Sun, 27 Dec 2026 11:06:33 GMT</pubDate>
+      <description>谷歌70条AI使用技巧火了！有人靠一招年省2800元 · 额度：快讯</description>
+      <category>行业动态</category>
+    </item>
+    <item>
       <title>9key 开业咯！多商家Token聚合交易市场！注册送 [2000 万 TOKEN] 体验额度！</title>
       <link>https://news.google.com/rss/articles/CBMiR0FVX3lxTE51YUVXWDlyRElNWUpUUlIybzZ3dHAwZDVfeDN2T09FV1l1Qng0YnFNQ2w0OVJicHByeFZpODBQdDFXOUw0N2ln?oc=5</link>
       <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiR0FVX3lxTE51YUVXWDlyRElNWUpUUlIybzZ3dHAwZDVfeDN2T09FV1l1Qng0YnFNQ2w0OVJicHByeFZpODBQdDFXOUw0N2ln?oc=5</guid>
@@ -136,36 +232,12 @@
       <category>行业动态</category>
     </item>
     <item>
-      <title>模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了</title>
-      <link>https://www.qbitai.com/2026/12/519794.html</link>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519794.html</guid>
-      <pubDate>Sun, 27 Dec 2026 04:35:02 GMT</pubDate>
-      <description>AI正式进入许愿创作时代 · 额度：快讯</description>
-      <category>行业动态</category>
-    </item>
-    <item>
-      <title>237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」</title>
-      <link>https://www.qbitai.com/2026/12/519778.html</link>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519778.html</guid>
-      <pubDate>Sun, 27 Dec 2026 04:32:38 GMT</pubDate>
-      <description>神经网络只是通向AGI的「脚手架」吗？ · 额度：快讯</description>
-      <category>行业动态</category>
-    </item>
-    <item>
-      <title>暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness</title>
-      <link>https://www.qbitai.com/2026/12/519770.html</link>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519770.html</guid>
-      <pubDate>Sun, 27 Dec 2026 02:20:08 GMT</pubDate>
-      <description>终极目标是亲手下架Claude Code · 额度：快讯</description>
-      <category>行业动态</category>
-    </item>
-    <item>
-      <title>原来OpenAI找到了数学猜想的万能钥匙！</title>
-      <link>https://www.qbitai.com/2026/12/519757.html</link>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519757.html</guid>
-      <pubDate>Sun, 27 Dec 2026 02:15:14 GMT</pubDate>
-      <description>张量的欧几里得几何 · 额度：快讯</description>
-      <category>行业动态</category>
+      <title>分享一个首月免费的gpt会员（12.31前有效）</title>
+      <link>https://news.google.com/rss/articles/CBMiUEFVX3lxTE9BNThxMDZYbjZvX1p3bWYzZUJZZWhwdjNFZVpPRXZtbXg3UnhLcUtJVlByeVNyYzVqN3JueTJCZXV0eGtKYlg2QU9aVG5SZFZX?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiUEFVX3lxTE9BNThxMDZYbjZvX1p3bWYzZUJZZWhwdjNFZVpPRXZtbXg3UnhLcUtJVlByeVNyYzVqN3JueTJCZXV0eGtKYlg2QU9aVG5SZFZX?oc=5</guid>
+      <pubDate>Sun, 27 Dec 2026 06:41:23 GMT</pubDate>
+      <description>NodeSeek 社区免费福利线报，点击查看原帖确认领取条件。 · 额度：首月免费</description>
+      <category>社区线索</category>
     </item>
     <item>
       <title>North Korean crypto hacks are reportedly powered by AI and social engineering</title>
@@ -192,28 +264,12 @@
       <category>社区线索</category>
     </item>
     <item>
-      <title>旧时代密码告危，量子计算创业投资已经抢起来了</title>
-      <link>https://www.qbitai.com/2026/12/519737.html</link>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519737.html</guid>
-      <pubDate>Sat, 26 Dec 2026 13:50:45 GMT</pubDate>
-      <description>一场AI之外的创业潮，已悄然展开 · 额度：快讯</description>
-      <category>行业动态</category>
-    </item>
-    <item>
       <title>A6API 每日签到免费领 GPT-6.2-SOL：100 次/天、1000 万 Token，免充值实测</title>
       <link>https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCWGpTQlBzMExwVlJJdWh1TUdjTWtqZGFMWFNiQm1EMjQ4azFvbWxLNkRqLVM2UmJQNnhGbjhPb3d6aFRRWHQ2WnRFWlZ4aUxj?oc=5</link>
       <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCWGpTQlBzMExwVlJJdWh1TUdjTWtqZGFMWFNiQm1EMjQ4azFvbWxLNkRqLVM2UmJQNnhGbjhPb3d6aFRRWHQ2WnRFWlZ4aUxj?oc=5</guid>
       <pubDate>Sat, 26 Dec 2026 13:42:28 GMT</pubDate>
       <description>NodeSeek 社区免费福利线报，点击查看原帖确认领取条件。 · 额度：免费 1000万 Token</description>
       <category>社区线索</category>
-    </item>
-    <item>
-      <title>蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜</title>
-      <link>https://www.qbitai.com/2026/12/519715.html</link>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519715.html</guid>
-      <pubDate>Sat, 26 Dec 2026 11:41:30 GMT</pubDate>
-      <description>12月26日，蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3.3-flash · 额度：快讯</description>
-      <category>模型发布</category>
     </item>
     <item>
       <title>【亲测开通】ChatGPT Business 首月0美元：1个标准席位免费一个月，附完整步骤和避坑提醒</title>
@@ -230,22 +286,6 @@
       <pubDate>Sat, 26 Dec 2026 09:53:31 GMT</pubDate>
       <description>NodeSeek 社区免费福利线报，点击查看原帖确认领取条件。 · 额度：免费福利</description>
       <category>社区线索</category>
-    </item>
-    <item>
-      <title>OpenAI要办学校了，年薪270万招六边形校长</title>
-      <link>https://www.qbitai.com/2026/12/519708.html</link>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519708.html</guid>
-      <pubDate>Sat, 26 Dec 2026 06:43:31 GMT</pubDate>
-      <description>OpenAI要办学校了。 · 额度：快讯</description>
-      <category>行业动态</category>
-    </item>
-    <item>
-      <title>下一代Agent想要打开世界的大门？得需要这把钥匙！</title>
-      <link>https://www.qbitai.com/2026/12/519693.html</link>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519693.html</guid>
-      <pubDate>Sat, 26 Dec 2026 06:40:41 GMT</pubDate>
-      <description>AI的数据供给，也要拼工业化 · 额度：快讯</description>
-      <category>行业动态</category>
     </item>
     <item>
       <title>GPT Business白嫖一月后领取积分</title>
@@ -286,46 +326,6 @@
       <pubDate>Fri, 25 Dec 2026 23:25:29 GMT</pubDate>
       <description>Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond. · 额度：快讯</description>
       <category>研究前沿</category>
-    </item>
-    <item>
-      <title>gpt免费一席位</title>
-      <link>https://news.google.com/rss/articles/CBMiUEFVX3lxTE1OUEpDQ1o3cjdGSHBkN3UwaTFUNl81cVdBcXUtZnVtUkNIU0FxcUJjQUd2QXltb3NtdXFON2xxY2lqd1dzUEJaWnJLYWVBeFlQ?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiUEFVX3lxTE1OUEpDQ1o3cjdGSHBkN3UwaTFUNl81cVdBcXUtZnVtUkNIU0FxcUJjQUd2QXltb3NtdXFON2xxY2lqd1dzUEJaWnJLYWVBeFlQ?oc=5</guid>
-      <pubDate>Fri, 25 Dec 2026 21:30:46 GMT</pubDate>
-      <description>NodeSeek 社区免费福利线报，点击查看原帖确认领取条件。 · 额度：免费福利</description>
-      <category>社区线索</category>
-    </item>
-    <item>
-      <title>累了 放弃了 gpt team免费一席位</title>
-      <link>https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Gc2hGRXowOG1WR2hyUUVKRGZFaV9LQVU2LVhQVjRRUlhneENZTnhTd3k1a3ltTFRTU0ZUb3NJM243NFd4WnFpUFRvcVA5dTc3?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Gc2hGRXowOG1WR2hyUUVKRGZFaV9LQVU2LVhQVjRRUlhneENZTnhTd3k1a3ltTFRTU0ZUb3NJM243NFd4WnFpUFRvcVA5dTc3?oc=5</guid>
-      <pubDate>Fri, 25 Dec 2026 20:55:08 GMT</pubDate>
-      <description>NodeSeek 社区免费福利线报，点击查看原帖确认领取条件。 · 额度：免费福利</description>
-      <category>社区线索</category>
-    </item>
-    <item>
-      <title>出点gpt pro100免费一个月优惠码</title>
-      <link>https://news.google.com/rss/articles/CBMiUEFVX3lxTE5YWGxSRVVsbXN2NmhHUUhRMnJpcFJRdWJEWUNfWHMxLXBIZ3BETFNNaWJDMnIwRUN4eGVuNjMwWWxsQVprNXFIaE4ydTBCcGI1?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiUEFVX3lxTE5YWGxSRVVsbXN2NmhHUUhRMnJpcFJRdWJEWUNfWHMxLXBIZ3BETFNNaWJDMnIwRUN4eGVuNjMwWWxsQVprNXFIaE4ydTBCcGI1?oc=5</guid>
-      <pubDate>Fri, 25 Dec 2026 17:03:53 GMT</pubDate>
-      <description>NodeSeek 社区免费福利线报，点击查看原帖确认领取条件。 · 额度：优惠码</description>
-      <category>社区线索</category>
-    </item>
-    <item>
-      <title>Argonaut 免费 GPT-6.1 Sol、Qwen4 35B Abliterated 等模型，附送一台 1核0.5G 20G 硬盘云主机</title>
-      <link>https://news.google.com/rss/articles/CBMiR0FVX3lxTE5CQmRsZTVxdEtZemJTUFdjMjBqRExXSk94RUwwQUt4bnlwNXY0ZWpDeVFMSXZSN09MdFUyX2YwX0M0Y19BYVpB?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiR0FVX3lxTE5CQmRsZTVxdEtZemJTUFdjMjBqRExXSk94RUwwQUt4bnlwNXY0ZWpDeVFMSXZSN09MdFUyX2YwX0M0Y19BYVpB?oc=5</guid>
-      <pubDate>Fri, 25 Dec 2026 16:48:12 GMT</pubDate>
-      <description>LINUX DO 社区免费福利线报，点击查看原帖确认领取条件。 · 额度：免费福利</description>
-      <category>社区线索</category>
-    </item>
-    <item>
-      <title>Google Flow Agent</title>
-      <link>https://www.producthunt.com/products/google-flow</link>
-      <guid isPermaLink="true">https://www.producthunt.com/products/google-flow</guid>
-      <pubDate>Fri, 25 Dec 2026 12:39:59 GMT</pubDate>
-      <description>Make a 60-second video with voice and music in one chat Discussion | Link · 额度：快讯</description>
-      <category>行业动态</category>
     </item>
   </channel>
 </rss>
