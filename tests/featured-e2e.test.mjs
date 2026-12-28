@@ -53,7 +53,7 @@ test("browser #featured auto-refreshes from the server without manual reload and
   const rootDir = await fsp.mkdtemp(path.join(os.tmpdir(), "wool-e2e-"));
   const dataDir = path.join(rootDir, "data");
   await fsp.mkdir(dataDir, { recursive: true });
-  await fsp.cp(path.join(ROOT, "index.html"), path.join(rootDir, "index.html"));
+  await fsp.cp(path.join(ROOT, "classic.html"), path.join(rootDir, "classic.html"));
   await fsp.cp(path.join(ROOT, "assets"), path.join(rootDir, "assets"), { recursive: true });
   await fsp.writeFile(path.join(dataDir, "consumption.js"), "window.__AI_CONSUMPTION__=null;", "utf8");
   await fsp.writeFile(path.join(dataDir, "opportunity.js"), "window.__AI_OPPORTUNITY__=null;", "utf8");
@@ -87,7 +87,7 @@ test("browser #featured auto-refreshes from the server without manual reload and
   const browser = await chromium.launch({ executablePath, headless: true });
   try {
     const page = await browser.newPage();
-    await page.goto(`${base}/#featured`, { waitUntil: "domcontentloaded" });
+    await page.goto(`${base}/classic.html#featured`, { waitUntil: "domcontentloaded" });
     await page.waitForSelector("#featuredGrid .featured-card .fc-title", { timeout: 10000 });
 
     await page.waitForFunction(
@@ -141,7 +141,7 @@ test("static hosting (GitHub Pages, no /api/status) auto-updates #featured cards
   const rootDir = await fsp.mkdtemp(path.join(os.tmpdir(), "wool-static-e2e-"));
   const dataDir = path.join(rootDir, "data");
   await fsp.mkdir(dataDir, { recursive: true });
-  await fsp.cp(path.join(ROOT, "index.html"), path.join(rootDir, "index.html"));
+  await fsp.cp(path.join(ROOT, "classic.html"), path.join(rootDir, "classic.html"));
   await fsp.cp(path.join(ROOT, "assets"), path.join(rootDir, "assets"), { recursive: true });
   await fsp.writeFile(path.join(dataDir, "consumption.js"), "window.__AI_CONSUMPTION__=null;", "utf8");
   await fsp.writeFile(path.join(dataDir, "opportunity.js"), "window.__AI_OPPORTUNITY__=null;", "utf8");
@@ -190,7 +190,7 @@ test("static hosting (GitHub Pages, no /api/status) auto-updates #featured cards
   const browser = await chromium.launch({ executablePath, headless: true });
   try {
     const page = await browser.newPage();
-    await page.goto(`${base}/#featured`, { waitUntil: "domcontentloaded" });
+    await page.goto(`${base}/classic.html#featured`, { waitUntil: "domcontentloaded" });
     await page.waitForSelector("#featuredGrid .featured-card .fc-title", { timeout: 10000 });
     const firstTitle = await page.$eval("#featuredGrid .featured-card .fc-title", (el) => el.textContent.trim());
     assert.match(firstTitle, /首轮静态免费额度 A/);

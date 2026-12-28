@@ -6,6 +6,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const OUT = path.join(ROOT, "_site");
 const FILES = [
   "index.html",
+  "classic.html",
   "404.html",
   "favicon.svg",
   "robots.txt",
