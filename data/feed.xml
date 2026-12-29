@@ -5,8 +5,16 @@
     <link>https://ikunops.github.io/ai-wool-daily/</link>
     <description>每小时自动汇总全球与国内的 AI 免费额度、学生认证福利、新用户赠送、限时活动和第三方中转站情报。官方来源优先，社区线索单独标注风险。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 01:10:25 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 01:13:05 GMT</lastBuildDate>
     <atom:link href="https://ikunops.github.io/ai-wool-daily/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>那个巴黎免费ai服务器有排队注册的吗，听说半小时不用就撤机</title>
+      <link>https://www.nodeseek.com/post-1164797-1</link>
+      <guid isPermaLink="true">https://www.nodeseek.com/post-1164797-1</guid>
+      <pubDate>Tue, 29 Dec 2026 01:11:38 GMT</pubDate>
+      <description>有什么坑吗，不想浪费时间 · 额度：免费福利</description>
+      <category>社区线索</category>
+    </item>
     <item>
       <title>AMD yes免费领取deepseek glm使用额度，还有google 的免费域名</title>
       <link>https://news.google.com/rss/articles/CBMiR0FVX3lxTFA4LWhOTTJKcVE2VHF1OXRZMmMwb3IzRXNEeW1JblFxTnJBSW1adnhmYlZmRVRSNGpjYXB1LUVlejMtdGpSckVn?oc=5</link>
@@ -152,14 +160,6 @@
       <category>社区线索</category>
     </item>
     <item>
-      <title>1B DiT＋三项技术创新，昆仑万维将AI人声演唱推向毫秒级生成时代</title>
-      <link>https://www.leiphone.com/category/ai/HbpHZyHFdEmcX5fc.html</link>
-      <guid isPermaLink="true">https://www.leiphone.com/category/ai/HbpHZyHFdEmcX5fc.html</guid>
-      <pubDate>Mon, 28 Dec 2026 14:31:00 GMT</pubDate>
-      <description>2023年春天，一位从未走进录音棚的“歌手”，在B站突然走红了。从周杰伦的《发如雪》到南拳妈妈的《下雨天》，多首翻唱曲目在B站接连收获百万级播放量。这位“歌手”，就是当时红极一时的“AI孙燕姿”。这场由网友掀起的AI翻唱热潮，让更多人直观感受到，一个人的音色也可以成为音乐创作中独立可控的变量。此后三年，AI音乐技术一路狂奔。从模仿歌手的声音，到仅凭几句文字描述便能完成作词、作曲、编曲及演唱，AI音乐的创作门槛被不断降低。然而生成一首好… · 额度：快讯</description>
-      <category>行业动态</category>
-    </item>
-    <item>
       <title>英伟达研究员透露公司正研发 2 万亿参数旗舰级 Nemotron 模型，预计 2027 年发布</title>
       <link>https://www.ithome.com/1/048/780.htm</link>
       <guid isPermaLink="true">https://www.ithome.com/1/048/780.htm</guid>
@@ -248,46 +248,6 @@
       <category>行业动态</category>
     </item>
     <item>
-      <title>港中深刘桂良：一套 「省钱版」具身智能方案，从虚实融合到世界模型自进化 | GAIR 2026</title>
-      <link>https://www.leiphone.com/category/ai/TykGzWkzqMdjxGSl.html</link>
-      <guid isPermaLink="true">https://www.leiphone.com/category/ai/TykGzWkzqMdjxGSl.html</guid>
-      <pubDate>Mon, 28 Dec 2026 10:29:00 GMT</pubDate>
-      <description>机器人不缺聪明的大脑，缺的是一套会省钱的 harness。 作者丨卢纪锴 编辑丨齐铖湧 12月19日下午，由雷峰网、AI科技评论主办的第九届 GAIR 全球人工智能与机器人大会世界模型分论坛如期开场。香港中文大学（深圳）数据科学学院助理教授、深圳河套学院双聘助理教授刘桂良登上讲台，深度解析了具身 Agent 的 harness 与虚实融合路线。刘桂良长期聚焦具身智能的决策与强化学习。他本科毕业于华南理工大学，在加拿大西蒙弗雷泽大学获计… · 额度：快讯</description>
-      <category>模型发布</category>
-    </item>
-    <item>
-      <title>蚂蚁联合平头哥完成多款模型的推理优化，单卡吞吐显著提升</title>
-      <link>https://www.leiphone.com/category/industrynews/p4tkQk6WksgRHYxw.html</link>
-      <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/p4tkQk6WksgRHYxw.html</guid>
-      <pubDate>Mon, 28 Dec 2026 10:12:00 GMT</pubDate>
-      <description>12月28日消息，蚂蚁百灵最新开源的原生多模态MoE模型Ling-3.3-flash已适配平头哥真武系列AI芯片。目前，蚂蚁集团联合平头哥已完成Qwen、Ling、DeepSeek、Kimi等多款模型在真武AI芯片上的适配与推理优化，多项关键性能指标显著超越默认部署基线。今年以来，随着高端AI算力的供给持续短缺，降低推理成本与提升部署效率成为国内大模型和AI应用公司的核心课题。这需要软件与硬件高效协同，把每一张AI芯片的性能发挥到极致… · 额度：快讯</description>
-      <category>模型发布</category>
-    </item>
-    <item>
-      <title>以全栈能力走进专业一线，面壁智能与业界共建法律 AI 可信底座</title>
-      <link>https://www.leiphone.com/category/industrynews/FzgaqFvXqOpDldbW.html</link>
-      <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/FzgaqFvXqOpDldbW.html</guid>
-      <pubDate>Mon, 28 Dec 2026 10:02:00 GMT</pubDate>
-      <description>12 月 18 日，2026 法律 AI 洞见大会暨法律专业服务评测集专家研讨活动举行。大会以“可用、可信、可验、可及”为主题，由人民法院出版社《数字法治》编辑部、人民法院电子音像出版社、法律人工智能北京市重点实验室主办，北京面壁智能科技股份有限公司承办。会上，法律实务 AI 评测专家委员会成立，推动建立国内首个产学研共建的法律 AI 评测机制。大会发布了国内首套实务级法律专业服务 AI 评测集。面壁智能为评测集建设提供技术支持。一宗… · 额度：快讯</description>
-      <category>模型发布</category>
-    </item>
-    <item>
-      <title>5位AI博士生，拆解顶会里的硬核方向</title>
-      <link>https://www.leiphone.com/category/academic/iEsg4GVd4Y5ude55.html</link>
-      <guid isPermaLink="true">https://www.leiphone.com/category/academic/iEsg4GVd4Y5ude55.html</guid>
-      <pubDate>Mon, 28 Dec 2026 09:57:00 GMT</pubDate>
-      <description>不聊空话，只聊真问题，5位AI博士生的顶会之夜分享。 作者丨张岂萍 编辑丨张 驰 作为面向青年AI研究者的学术成长社区，GAIR DAO 一直希望创造更多这样的机会，让优秀的青年研究者走到台前，分享自己的研究成果，也让不同方向的同行有机会坐在一起，交流那些论文之外的科研思考。前不久，我们举办了一场顶会之夜学术交流会，邀请了五位来自大湾区高校的优秀博士生做分享与年度总结。徐睿，香港科技大学（广州），ICML 2026 Oral 一作，另… · 额度：快讯</description>
-      <category>研究前沿</category>
-    </item>
-    <item>
-      <title>港科大饶安逸：为什么现有世界模型还讲不好开放式故事？丨GAIR 2026</title>
-      <link>https://www.leiphone.com/category/ai/klv8cIpXh0EvU9hx.html</link>
-      <guid isPermaLink="true">https://www.leiphone.com/category/ai/klv8cIpXh0EvU9hx.html</guid>
-      <pubDate>Mon, 28 Dec 2026 09:52:00 GMT</pubDate>
-      <description>社会世界模型，让故事自己长出来。 作者丨邓哲敏 编辑丨齐铖湧 12 月 18 日至 19 日，由雷峰网、AI科技评论主办的「第九届 GAIR 全球人工智能与机器人大会」在深圳举行。在 19 日的世界模型分论坛上，香港科技大学助理教授饶安逸围绕“社会世界模型”做了分享。饶安逸博士毕业于香港中文大学，师从林达华、周博磊，后在斯坦福大学从事博士后研究，导师是 Maneesh Agrawala。他长期研究以人为中心的生成式人工智能与世界模型，… · 额度：快讯</description>
-      <category>模型发布</category>
-    </item>
-    <item>
       <title>案例分享：IPure免费 API检测额度被刷，事故复盘，从发现后台异常尖峰，到 50 分钟 4 层防刷加固</title>
       <link>https://news.google.com/rss/articles/CBMiUEFVX3lxTE5vaTVDV0U5SmlXMFZZb29IX2ctS3lTckpQbk9JWTJFRG5CZ2NWM1RQbXZpcUxPcTJJRTZlZWd1TDQ3Y1lCa1UtTGZQWmJ3c1V1?oc=5</link>
       <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiUEFVX3lxTE5vaTVDV0U5SmlXMFZZb29IX2ctS3lTckpQbk9JWTJFRG5CZ2NWM1RQbXZpcUxPcTJJRTZlZWd1TDQ3Y1lCa1UtTGZQWmJ3c1V1?oc=5</guid>
@@ -326,6 +286,46 @@
       <pubDate>Mon, 28 Dec 2026 07:32:44 GMT</pubDate>
       <description>巨头集体拉闸 · 额度：快讯</description>
       <category>行业动态</category>
+    </item>
+    <item>
+      <title>openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本</title>
+      <link>https://www.qbitai.com/2026/12/519915.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519915.html</guid>
+      <pubDate>Mon, 28 Dec 2026 07:02:16 GMT</pubDate>
+      <description>成本节省率最高达66.5% · 额度：快讯</description>
+      <category>模型发布</category>
+    </item>
+    <item>
+      <title>MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务</title>
+      <link>https://www.qbitai.com/2026/12/519897.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519897.html</guid>
+      <pubDate>Mon, 28 Dec 2026 05:51:57 GMT</pubDate>
+      <description>通过一条可以持续数月的主对话，最多同时推进20项独立任务。 · 额度：快讯</description>
+      <category>行业动态</category>
+    </item>
+    <item>
+      <title>360首次起底“打金”攻击，发布金融行业专项AI安全防护方案</title>
+      <link>https://www.qbitai.com/2026/12/519893.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519893.html</guid>
+      <pubDate>Mon, 28 Dec 2026 03:59:39 GMT</pubDate>
+      <description>企业发现攻击、判断影响和启动应急处置的时间窗口被大幅压缩。 · 额度：快讯</description>
+      <category>模型发布</category>
+    </item>
+    <item>
+      <title>20%任务吃掉80%Token预算！大模型算账指南来了</title>
+      <link>https://www.qbitai.com/2026/12/519889.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519889.html</guid>
+      <pubDate>Mon, 28 Dec 2026 02:58:09 GMT</pubDate>
+      <description>Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。 · 额度：快讯</description>
+      <category>免费额度</category>
+    </item>
+    <item>
+      <title>当 AI 视频模型卷起排行榜，筷子科技开起了「人才市场」</title>
+      <link>https://www.ifanr.com/1704707?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign</link>
+      <guid isPermaLink="true">https://www.ifanr.com/1704707?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign</guid>
+      <pubDate>Mon, 28 Dec 2026 02:00:38 GMT</pubDate>
+      <description>让 AI 视频模型按需上岗#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。 · 额度：快讯</description>
+      <category>模型发布</category>
     </item>
   </channel>
 </rss>
