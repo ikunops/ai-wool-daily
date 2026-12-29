@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#081414">
-  <title>AI 羊毛日报 · 统一版</title>
+  <title>AI 羊毛日报</title>
   <meta name="description" content="查找 AI 免费额度、学生福利与行业资讯，收藏感兴趣的活动，跟踪发布趋势和截止日期。">
   <link rel="icon" href="./favicon.svg">
   <script>
@@ -15,8 +15,8 @@
       if (localStorage.getItem("ai-wool-daily:reduce-motion") === "1") document.documentElement.dataset.reduced = "";
     } catch { /* Storage may be disabled. */ }
   </script>
-  <link rel="stylesheet" href="./assets/unified.css?v=20261229">
-  <script src="./assets/unified.js?v=20261229" defer></script>
+  <link rel="stylesheet" href="./assets/unified.css?v=20261229b">
+  <script src="./assets/unified.js?v=20261229b" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#board">跳到情报列表</a>
@@ -76,7 +76,7 @@
         <button data-filter="saved" aria-label="我的收藏" title="我的收藏"><i data-icon="bookmark"></i><span>我的收藏</span><small data-saved-count></small></button>
       </nav>
       <label class="search-field"><i data-icon="search"></i><input data-query type="search" placeholder="搜索模型、平台、关键词" aria-label="搜索日报" aria-keyshortcuts="/"><kbd>/</kbd></label>
-      <button data-settings aria-haspopup="dialog" aria-controls="settings" aria-label="设置" title="主题设置"><i data-icon="settings"></i>设置</button>
+      <button data-settings class="settings-toggle" aria-haspopup="dialog" aria-controls="settings" aria-label="切换主题" title="切换主题"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18h1.5a1.5 1.5 0 0 0 0-3H13a2 2 0 0 1 0-4h3a5 5 0 0 0 5-5 6 6 0 0 0-9-6Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="7.5" cy="10" r="1.2" fill="currentColor"/><circle cx="10" cy="6.5" r="1.2" fill="currentColor"/><circle cx="14" cy="6.5" r="1.2" fill="currentColor"/></svg></button>
     </div>
   </header>
 
@@ -256,5 +256,6 @@
     </div>
   </dialog>
   <dialog id="previewModal" aria-labelledby="dialog-title"></dialog>
+  <iframe id="classicFrame" class="classic-frame" data-src="./classic.html?embed=1" title="Classic 原版日报"></iframe>
 </body>
 </html>

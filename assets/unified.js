@@ -432,7 +432,15 @@
     $("[data-theme-name]").textContent = name;
     $$("[data-section-name]").forEach(el => { el.textContent = section; });
     document.title = `AI 羊毛日报 · ${name} ${section}`;
-    $('meta[name="theme-color"]').content = getComputedStyle(root).getPropertyValue("--ground").trim();
+    $('meta[name="theme-color"]').content = theme === "classic"
+      ? "#0c1a28"
+      : getComputedStyle(root).getPropertyValue("--ground").trim();
+    if (theme === "classic") {
+      const frame = $("#classicFrame");
+      if (frame && !frame.getAttribute("src") && frame.dataset.src) {
+        frame.src = frame.dataset.src;
+      }
+    }
     if (theme === "terminal" && !planetDrawn) {
       drawPlanet();
       planetDrawn = true;
@@ -440,12 +448,15 @@
   }
 
   function switchTheme(theme) {
-    if (theme === "classic") {
-      persist("ai-wool-daily:theme", "classic");
-      location.href = "./classic.html";
+    persist("ai-wool-daily:theme", theme);
+    // Classic keeps the original edition inside the same page, so there is no
+    // navigation between two "versions" anymore.
+    if (theme === "classic" || root.dataset.theme === "classic") {
+      applyTheme(theme);
+      if (settings.open) settings.close();
+      window.scrollTo(0, 0);
       return;
     }
-    persist("ai-wool-daily:theme", theme);
     const top = $(".masthead").offsetHeight;
     const board = $("#board");
     // Anchor to the first visible card when switching deep in the list.
@@ -471,10 +482,6 @@
   }
 
   function initAppearance() {
-    if (root.dataset.theme === "classic") {
-      location.replace("./classic.html");
-      return false;
-    }
     $$("[data-icon]").forEach(el => { el.outerHTML = icon(el.dataset.icon); });
     applyTheme(root.dataset.theme);
     $(`input[value="${root.dataset.theme}"]`, settings).checked = true;
@@ -485,6 +492,14 @@
       });
     });
     settings.addEventListener("change", event => switchTheme(event.target.value));
+    // The original edition is embedded as a theme; it asks the parent page to
+    // switch themes instead of navigating to another document.
+    window.addEventListener("message", event => {
+      if (!event.data || event.data.type !== "ai-wool-theme" || !themes[event.data.theme]) return;
+      const frame = $("#classicFrame");
+      if (frame && event.source !== frame.contentWindow) return;
+      switchTheme(event.data.theme);
+    });
     const motion = $("#motion");
     motion.setAttribute("aria-checked", root.hasAttribute("data-reduced"));
     motion.addEventListener("click", () => {

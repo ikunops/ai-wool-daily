@@ -133,6 +133,8 @@ nav { gap: clamp(12px, 2vw, 30px); margin-left: auto; color: var(--sub); font-we
 kbd { border: 1px solid var(--line); border-radius: 5px; background: var(--surface); padding: 0 6px; font: 12px/20px var(--mono); }
 [data-settings] { border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); flex: none; padding: 0 15px; font-weight: 550; }
 [data-settings]:hover { border-color: var(--accent); }
+.settings-toggle { width: 40px; justify-content: center; padding: 0; gap: 0; }
+.settings-toggle .icon { width: 19px; height: 19px; }
 .primary,.more button,.empty button,.favorite.with-text {
   min-height: 42px; gap: 10px; justify-content: center; padding: 0 18px; border-radius: var(--radius); font-weight: 600;
 }
@@ -712,3 +714,13 @@ fieldset input { margin: 0 2px 0 auto; width: 18px; height: 18px; accent-color: 
 @media (max-height: 615px) {
   .instruments { position: static; }
 }
+
+/* Classic edition is hosted by the same document as an embedded theme. */
+.classic-frame {
+  position: fixed; inset: 0; z-index: 30; width: 100%; height: 100%;
+  border: 0; background: #eef3f6;
+}
+:root:not([data-theme="classic"]) .classic-frame { display: none; }
+html[data-theme="classic"] { overflow: hidden; background: #eef3f6; }
+html[data-theme="classic"] > body > :not(.classic-frame) { display: none !important; }
+html[data-theme="classic"] .masthead { display: none; }
