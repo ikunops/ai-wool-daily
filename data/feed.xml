@@ -5,8 +5,48 @@
     <link>https://ikunops.github.io/ai-wool-daily/</link>
     <description>每小时自动汇总全球与国内的 AI 免费额度、学生认证福利、新用户赠送、限时活动和第三方中转站情报。官方来源优先，社区线索单独标注风险。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 10:12:54 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 11:56:11 GMT</lastBuildDate>
     <atom:link href="https://ikunops.github.io/ai-wool-daily/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>联想 ThinkBook 六合一 AI PC 概念笔记本曝光：双屏双铰链，可拆卸键盘</title>
+      <link>https://www.ithome.com/1/049/356.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/049/356.htm</guid>
+      <pubDate>Tue, 29 Dec 2026 11:19:12 GMT</pubDate>
+      <description>IT之家 12 月 29 日消息，科技媒体 Windows Latest 今日独家曝光了联想 ThinkBook 6-in-1 AI PC 概念笔记本。这款运行 Windows 11 的设备配备两块屏幕、可拆卸键盘以及独特的双铰链结构，支持六种使用模式。该媒体获得的宣传图片和文案显示，这款设备即将亮相，预计会在美国太平洋时间 2027 年 1 月 6 日下午 5 时（北京时间 1 月 7 日上午 9 时）开幕的 CES 2027 联想… · 额度：快讯</description>
+      <category>行业动态</category>
+    </item>
+    <item>
+      <title>Anthropic removes Claude feature that silently scanned your devices</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</guid>
+      <pubDate>Tue, 29 Dec 2026 11:11:29 GMT</pubDate>
+      <description>Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users&apos; devices, following backlash that described the inspection feature as &quot;spyware.&quot; The un… · 额度：快讯</description>
+      <category>工具更新</category>
+    </item>
+    <item>
+      <title>Mistral 坦言无法确认遭黑客复制走的具体数据内容，敦促用户速换密码及 API 密钥</title>
+      <link>https://www.ithome.com/1/049/346.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/049/346.htm</guid>
+      <pubDate>Tue, 29 Dec 2026 10:57:22 GMT</pubDate>
+      <description>IT之家 12 月 29 日消息，AI 公司 Mistral 近日披露有身份不明的第三方未经授权访问了旗下 Vibe 沙盒环境。该事件可能导致部分用户的源代码、上传文件及 AI 对话记录等敏感信息面临泄露风险。Mistral 表示，此次攻击在数小时内得到控制，遭到入侵的沙盒环境也已关闭。公司已经直接通知受影响客户，并与相关主管部门开展独立调查，同时采取必要措施加强平台安全防护。目前，Mistral 尚未公布具体受影响用户数量，不过该公… · 额度：快讯</description>
+      <category>政策监管</category>
+    </item>
+    <item>
+      <title>刘强东内部启动“涅槃计划”：在 AI、机器人浪潮下力保京东一线员工岗位</title>
+      <link>https://www.ithome.com/1/049/324.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/049/324.htm</guid>
+      <pubDate>Tue, 29 Dec 2026 10:11:25 GMT</pubDate>
+      <description>IT之家 12 月 29 日消息，京东集团今日宣布在江苏宿迁布局智能体、机器人、无人车、无人机四大全球运控中心，与当地已有的全球客服中心、全球培训中心共同组成六大全球运营中心。京东集团 SEC 副主席、京东集团 CEO 许冉现场表示，京东创始人刘强东今年在京东内部启动了“涅槃计划”，根本目的是在 AI、机器人的浪潮中，尽最大努力保住员工，尤其是一线员工的就业岗位。“京东不希望任何一名员工在新时代中掉队，为此京东已在全国签约超过 120… · 额度：快讯</description>
+      <category>行业动态</category>
+    </item>
+    <item>
+      <title>韩国首个 AI 除雪机器人项目开启试点：首批两台落地首尔江西区，支持行人识别与语音交互</title>
+      <link>https://www.ithome.com/1/049/297.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/049/297.htm</guid>
+      <pubDate>Tue, 29 Dec 2026 10:03:03 GMT</pubDate>
+      <description>IT之家 12 月 29 日消息，据韩媒 ETNews 报道，韩国宣布在首尔江西区启动全国首个基于 AI 的除雪机器人试点项目，在麻谷站附近的人行道部署了两台除雪机器人，以保障行人出行安全。据报道，此次投入使用的除雪机器人高度约 1.2 米、长度约 1.4 米，重量约 150 千克，其能够推动积雪、喷洒融雪剂，还具备行人识别、自动停车和语音识别等功能，可在执行除雪任务的同时兼顾周围行人的安全。江西区政府表示，相关负责人及工作人员从今年… · 额度：快讯</description>
+      <category>政策监管</category>
+    </item>
     <item>
       <title>免费 AI 截图软件，历经 2 年迭代，终于发布 1.0 版本</title>
       <link>https://www.v2ex.com/t/1268559</link>
@@ -53,46 +93,6 @@
       <guid isPermaLink="true">https://www.ithome.com/1/049/223.htm</guid>
       <pubDate>Tue, 29 Dec 2026 08:20:47 GMT</pubDate>
       <description>IT之家 12 月 29 日消息，深度操作系统昨日发布 deepin 27 前瞻，提出打造面向各类 AI Agent 的操作系统安全底座 ——Agent OS。该方案围绕系统上下文、任务执行、权限管理、记忆和安全审计等能力展开，希望通过操作系统层面的统一管理，让不同 Agent 在获得系统能力的同时，受到可追踪、可撤销的权限约束。据深度 deepin 官方介绍，小 U 同学已经历多个版本迭代：1.0 主要提供 AI 问答能力，2.0… · 额度：快讯</description>
-      <category>模型发布</category>
-    </item>
-    <item>
-      <title>[SuhubAI] 中转站开业大酬宾，倍率低至 0.1x，充值赠送最高 900 刀</title>
-      <link>https://www.v2ex.com/t/1268521</link>
-      <guid isPermaLink="true">https://www.v2ex.com/t/1268521</guid>
-      <pubDate>Tue, 29 Dec 2026 08:05:22 GMT</pubDate>
-      <description>## 开业大酬宾 * claude 低至 0.5x 倍率 * openai 生图 0.08 一张 * chatgpt 低至 0.3x 倍率 * deepseek 低至 0.2x 倍率 ## 免费体验活动 * 登录注册送 1 刀 * 帖子留言送 2 刀 * 加群留言送 2 刀 ## 充值赠送活动 * 充值 50 送 10 * 充值 100 送 25 * 充值 200 送 60 * 充值 500 送 175 * 充值 1000 送 400… · 额度：免费福利</description>
-      <category>社区线索</category>
-    </item>
-    <item>
-      <title>公安部刑侦局：银企直联遭 AI 攻击，请企事业单位立即排查安全风险</title>
-      <link>https://www.ithome.com/1/049/169.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/049/169.htm</guid>
-      <pubDate>Tue, 29 Dec 2026 07:57:39 GMT</pubDate>
-      <description>IT之家 12 月 29 日消息，公安部刑侦局官方微信公众号今日发布《银企直联遭 AI 攻击，请企事业单位立即排查安全风险》一文。IT之家附全文内容如下：近日，网络黑客借助 AI 攻击全球金融系统，多家支付机构的银企直联业务端口遭到入侵，已有企业账户资金被盗。黑客借助 AI 工具批量扫描企业 OA、ERP 系统，查找系统漏洞，获取控制权限，伪造付款指令，盗窃企业资金。犯罪分子往往在周末、节假日、夜间作案，受害单位发现报案不及时，资金拦… · 额度：快讯</description>
-      <category>模型发布</category>
-    </item>
-    <item>
-      <title>韩国国家情报院预计 2027 年自主黑客 AI 将扩散，家用电器都会成为目标</title>
-      <link>https://www.ithome.com/1/049/156.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/049/156.htm</guid>
-      <pubDate>Tue, 29 Dec 2026 07:37:39 GMT</pubDate>
-      <description>IT之家 12 月 29 日消息，据韩联社于韩国标准时间 12 月 29 日报道，韩国国家情报院于 29 日发布《2026 年网络威胁评估与明年五大威胁展望》，警告称明年在无需人工介入的情况下自主发起攻击的“自主黑客 AI”将进一步扩散，甚至连日常家电都可能沦为网络攻击目标。同时，AI 本身也可能被恶意利用为入侵通道，在多项服务之间引发大规模连锁损害。韩国国家情报院认为，今年“会黑客攻击的 AI”正式登场，叠加国家间网络谍报战加剧，网… · 额度：快讯</description>
-      <category>模型发布</category>
-    </item>
-    <item>
-      <title>京东四大全球运控中心落地宿迁，包括智能体、机器人、无人车等</title>
-      <link>https://www.ithome.com/1/049/134.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/049/134.htm</guid>
-      <pubDate>Tue, 29 Dec 2026 07:30:06 GMT</pubDate>
-      <description>IT之家 12 月 29 日消息，京东集团今日宣布在江苏宿迁布局智能体、机器人、无人车、无人机四大全球运控中心，与当地已有的全球客服中心、全球培训中心共同组成六大全球运营中心。据财联社报道，京东集团 CEO 许冉在发布会上宣布，京东将在宿迁设立其所称的全球首个智能体运控中心，同步启用机器人、无人机和无人车全球运控中心。许冉表示，未来五年，京东将依托 JoyAI、具身智能和六大运营中心，完成超过 100 亿次真实世界任务，采集超过 10… · 额度：快讯</description>
-      <category>模型发布</category>
-    </item>
-    <item>
-      <title>AI 重塑美国就业：初级程序员招聘暴跌，老员工反而更抢手</title>
-      <link>https://www.ithome.com/1/049/111.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/049/111.htm</guid>
-      <pubDate>Tue, 29 Dec 2026 07:17:37 GMT</pubDate>
-      <description>IT之家 12 月 29 日消息，《华尔街日报》昨日（12 月 28 日）发布博文，梳理了 2026 年 AI 对劳动力市场的实际影响，并展望 2027 年的走向。初级程序员受冲击，资深人才更抢手麻省理工学院经济学家林赛 · 雷蒙德（Lindsey Raymond）与微软研究院的埃莉诺 · 狄龙（Eleanor Dillon），分析了一大批科技公司在推出 AI 工具后的招聘变化。结果显示，AI 显著减少了企业对初级程序员的招聘需求。高… · 额度：快讯</description>
       <category>模型发布</category>
     </item>
     <item>
