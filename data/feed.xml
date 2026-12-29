@@ -5,8 +5,80 @@
     <link>https://ikunops.github.io/ai-wool-daily/</link>
     <description>每小时自动汇总全球与国内的 AI 免费额度、学生认证福利、新用户赠送、限时活动和第三方中转站情报。官方来源优先，社区线索单独标注风险。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 02:19:15 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 03:24:41 GMT</lastBuildDate>
     <atom:link href="https://ikunops.github.io/ai-wool-daily/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>蚂蚁灵波完成 60 亿元 A 轮融资，加速具身原生基础模型研发、商业化落地</title>
+      <link>https://www.ithome.com/1/048/937.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/048/937.htm</guid>
+      <pubDate>Tue, 29 Dec 2026 03:22:14 GMT</pubDate>
+      <description>IT之家 12 月 29 日消息，蚂蚁灵波科技今日宣布完成 60 亿元 A 轮融资，20 余家产业和财务投资机构参投，本轮融资资金将主要用于具身原生基础模型研发以及商业化落地。蚂蚁灵波将持续推进具身基础模型研发，公司已围绕物理原生模态，及高效动作模型取得阶段性成果，逐步构建起从感知、预测到执行的机器人能力闭环。公司在具身智能的原生多模态模型训练，以及覆盖端、边、云的全链路基础设施建设方面，也取得了新的进展。商业化方面，蚂蚁灵波正与钛虎… · 额度：快讯</description>
+      <category>模型发布</category>
+    </item>
+    <item>
+      <title>Infini 过不了chatgpt team 免费体验一个月活动</title>
+      <link>https://www.nodeseek.com/post-1165132-1</link>
+      <guid isPermaLink="true">https://www.nodeseek.com/post-1165132-1</guid>
+      <pubDate>Tue, 29 Dec 2026 03:22:05 GMT</pubDate>
+      <description>折腾了两天的，通过了infini的申请制卡，充币转币，今天试了几次，无法付费。。晕了 · 额度：免费福利</description>
+      <category>社区线索</category>
+    </item>
+    <item>
+      <title>AI 工厂算力底座：摩尔线程发布 MTT C256 超节点，算力可达 610 PFLOPS</title>
+      <link>https://www.ithome.com/1/048/933.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/048/933.htm</guid>
+      <pubDate>Tue, 29 Dec 2026 03:09:46 GMT</pubDate>
+      <description>IT之家 12 月 29 日现场消息，摩尔线程今日召开 MUSA 开发者大会 · 2026（MDC 2026），现场发布 MTT C256 超节点，该产品主打 10 万亿参数模型训推，是 AI 工厂的算力底座。据介绍，MTT C256 超节点由 256 颗 MTT S6000 组成，面向 10 万亿级大模型训练与高并发云端推理。AI 算力可达 610 PFLOPS。IT之家从发布会现场了解到，MTT C256 超节点拥有 8192 根… · 额度：快讯</description>
+      <category>模型发布</category>
+    </item>
+    <item>
+      <title>摩尔线程 MTT T1000 数据中心级 AI 推理 GPU 发布：192GB 显存，还有 32 卡互联超节点</title>
+      <link>https://www.ithome.com/1/048/915.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/048/915.htm</guid>
+      <pubDate>Tue, 29 Dec 2026 02:54:52 GMT</pubDate>
+      <description>IT之家 12 月 29 日现场消息，在今日的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）中，摩尔线程 MTT T1000 数据中心级 AI 推理 GPU 正式发布。MTT T1000 支持原生 FP4 精度，搭载 192GB 大显存，宣称可单卡支撑全场景 AI 应用。“一般的中小企业，可能买一张卡就可以完成推理。”IT之家在大会现场获悉，对于需要更强推理能力的企业，摩尔线程为其打造了 MTT C32 超节点，可以… · 额度：快讯</description>
+      <category>模型发布</category>
+    </item>
+    <item>
+      <title>定位驱动 AI 基础设施核心算力的旗舰级 GPU，摩尔线程 MTT S6000 发布</title>
+      <link>https://www.ithome.com/1/048/908.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/048/908.htm</guid>
+      <pubDate>Tue, 29 Dec 2026 02:51:36 GMT</pubDate>
+      <description>IT之家 12 月 29 日现场消息，在今天上午的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）活动中，摩尔线程正式发布驱动 AI 基础设施核心算力的旗舰级 GPU——MTT S6000。IT之家从发布会现场获悉，MTT S6000 具备全精度、高算力、大带宽、超互联的特性。大显存高带宽，面向万亿级大模型训练与高并发推理负载，减少模型切分、跨卡通信和数据搬运开销支持 MXFP4 等低精度计算，提供高密度稠密算力，在保… · 额度：快讯</description>
+      <category>模型发布</category>
+    </item>
+    <item>
+      <title>摩尔线程第一台 AI 智算服务器 MTT SGX6000H 发布，号称单台性能强于“国际旗舰 BXXX”</title>
+      <link>https://www.ithome.com/1/048/902.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/048/902.htm</guid>
+      <pubDate>Tue, 29 Dec 2026 02:49:59 GMT</pubDate>
+      <description>IT之家 12 月 29 日现场消息，摩尔线程今日发布其首台 AI 智算服务器 MTT SGX6000H。该产品基于摩尔线程新一代旗舰级 GPU S6000 打造，单台性能号称强于某“国际旗舰 BXXX”。IT之家从发布会现场获悉，MTT SGX6000H 主打高密度、大空间、全互联。该产品采用单机 16 芯设计，打造超大本地 GPU 资源池，满足高密度训练、推理负载。拥有双 FCB 全互联架构，配备 2 个 8 芯全互联域，多任务互… · 额度：快讯</description>
+      <category>模型发布</category>
+    </item>
+    <item>
+      <title>摩尔线程夸娥 3.0 十万卡超级智算集群发布，支持 10 万亿参数 AI 训练</title>
+      <link>https://www.ithome.com/1/048/893.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/048/893.htm</guid>
+      <pubDate>Tue, 29 Dec 2026 02:35:44 GMT</pubDate>
+      <description>IT之家 12 月 29 日现场消息，在今日的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）中，摩尔线程夸娥 3.0 十万卡超级智算集群正式发布。据摩尔线程官方介绍，夸娥 3.0 是一个十万卡级的超级计算机，支持 10 万亿参数以上的超大规模 AI 训练，采用十万卡单体液冷超节点集群设计，AI 算力可达 240 EFLOPS，系统内存达 25PB，存储容量达 350PB。IT之家在大会现场获悉，夸娥 3.0 的运行稳… · 额度：快讯</description>
+      <category>模型发布</category>
+    </item>
+    <item>
+      <title>三呆科技（Sand.ai）开源 MAGI-2 视频生成模型，支持多场景生成与多硬件适配</title>
+      <link>https://www.ithome.com/1/048/891.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/048/891.htm</guid>
+      <pubDate>Tue, 29 Dec 2026 02:33:03 GMT</pubDate>
+      <description>IT之家 12 月 29 日消息，三呆科技（Sand.ai）今日宣布开源 MAGI-2 视频生成模型。本次开源的基础模型支持文生视频（T2V）、参考生成（R2V）及首帧图生视频（I2V）。据介绍，MAGI-2 开源版本采用全注意力机制（Full Attention），支持 16 步采样，可直接输出 540p 或 720p 的有声视频，两种分辨率均支持每秒 25 帧或 12.5 帧。此次开放的推理代码采用纯 PyTorch 和 Flas… · 额度：快讯</description>
+      <category>模型发布</category>
+    </item>
+    <item>
+      <title>曝马斯克的 Grok 4.8 智能指数将超越 Gemini 4 Neon，有望跻身全球第四 AI</title>
+      <link>https://www.ithome.com/1/048/890.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/048/890.htm</guid>
+      <pubDate>Tue, 29 Dec 2026 02:27:54 GMT</pubDate>
+      <description>IT之家 12 月 29 日消息，消息源 @icedritual 昨日（12 月 28 日）在 X 平台发布推文，爆料称 Grok 4.8 模型在 Artificial Analysis 智能指数上的得分约为 60 分。IT之家查询公开资料，@icedritual 在 AI 模型爆料圈内有较高可信度，以“发布日历”著称。消息源称 SpaceXSI（前身为 xAI）的新一代模型 Grok 4.8 将于本周二发布，在 Artificial… · 额度：快讯</description>
+      <category>模型发布</category>
+    </item>
     <item>
       <title>建议连夜卸载 Claude，这才叫 AI 安全</title>
       <link>https://www.ifanr.com/1705064?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign</link>
@@ -24,60 +96,12 @@
       <category>社区线索</category>
     </item>
     <item>
-      <title>AI 冲击音乐人“饭碗”，过半韩国音乐表演者预计将导致表演收入减少</title>
-      <link>https://www.ithome.com/1/048/867.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/048/867.htm</guid>
-      <pubDate>Tue, 29 Dec 2026 01:47:56 GMT</pubDate>
-      <description>IT之家 12 月 29 日消息，据韩国《电子时报》今天（29 日）上午报道，韩国音乐表演者联合会最新调查显示，超半数韩国音乐表演者预计，AI 音乐的普及将导致自己的表演收入减少。八成受访者认为，利用自己的声音和演奏制作 AI 合成内容，应事先征得本人同意。这项调查于本月 16 日至 27 日面向全体会员展开，了解音乐表演者对 AI 音乐普及的看法及权益保护诉求。结果显示，41.0% 的受访者对 AI 音乐普及持负面态度，高于持正面态… · 额度：快讯</description>
-      <category>行业动态</category>
-    </item>
-    <item>
-      <title>一段手机视频，GPT-6.3 Astra AI 还原出可漫步的 3D 卧室</title>
-      <link>https://www.ithome.com/1/048/865.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/048/865.htm</guid>
-      <pubDate>Tue, 29 Dec 2026 01:45:11 GMT</pubDate>
-      <description>IT之家 12 月 29 日消息，科技媒体 XDA-Developers 昨日（12 月 28 日）发布博文，报道称 GPT-6.3 Astra 仅凭一段手机视频，就生成了可以“走进去”的卧室 3D 模型。作者马赫努尔 · 费萨尔（Mahnoor Faisal）用 iPhone（文中并未提及具体型号）拍摄了一段卧室环视视频，交给 OpenAI 的 GPT-6.3 Astra，让它生成可交互的 3D 模型。结果显示，该模型还原了卧室的大… · 额度：快讯</description>
-      <category>模型发布</category>
-    </item>
-    <item>
-      <title>通过对话就能检测可疑文件，国家计算机病毒协同分析平台推出智能体技能包</title>
-      <link>https://www.ithome.com/1/048/850.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/048/850.htm</guid>
-      <pubDate>Tue, 29 Dec 2026 01:30:16 GMT</pubDate>
-      <description>IT之家 12 月 29 日消息，国家计算机病毒应急处理中心今天（29 日）上午宣布，国家计算机病毒协同分析平台正式面向广大用户提供智能体技能包。IT之家获悉，安装后，用户可无需手动登录协同分析平台网页端，在智能体提供的对话界面即可完成可疑文件上传检测、文件信誉批量核验等操作，也可直接通过提示词指挥智能体自动通过协同分析平台对网络检索结果中的可疑文件进行安全鉴别。根据介绍，当前，各类 AI 大模型服务已经成为广大网民获取信息资讯、专业… · 额度：快讯</description>
-      <category>模型发布</category>
-    </item>
-    <item>
-      <title>微软更新 Copilot Cowork 模型清单：5 款 Claude 在列，自家 MAI 缺席</title>
-      <link>https://www.ithome.com/1/048/844.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/048/844.htm</guid>
-      <pubDate>Tue, 29 Dec 2026 01:11:28 GMT</pubDate>
-      <description>IT之家 12 月 29 日消息，科技媒体 Windows Latest 昨日（12 月 28 日）发布博文，报道称微软于圣诞节（25 日）更新 Copilot Cowork 列表，自家 MAI 系列模型依然缺席。模型说明备注 Auto为任务选择最合适的模型。默认选项。包含 Fast(快速) 选项, 响应更快。Cowork 会根据请求的类型和复杂度, 从贵组织已启用的模型中挑选模型。OpenAIGPT 6.2 Sol智能高效, 适合处… · 额度：快讯</description>
-      <category>模型发布</category>
-    </item>
-    <item>
-      <title>英国监管机构提醒消费者：别把你的银行密码交给 AI 智能体</title>
-      <link>https://www.ithome.com/1/048/841.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/048/841.htm</guid>
-      <pubDate>Tue, 29 Dec 2026 01:05:37 GMT</pubDate>
-      <description>IT之家 12 月 29 日消息，据路透社报道，当地时间 29 日，英国金融行为监管局（FCA）提醒消费者，切勿将银行账户密码或登录信息交给 AI 智能体。随着能够自主处理日常事务的 AI 智能体越来越受欢迎，英国金融行为监管局也加强了监管审查。英国金融行为监管局公布的一项调查显示，八分之一的受访成年人愿意拿出 100 英镑（IT之家注：现汇率约合 854.4 元人民币）交给 AI 智能体投资，不必每笔交易都经本人批准。监管机构为此提… · 额度：快讯</description>
-      <category>政策监管</category>
-    </item>
-    <item>
       <title>早报｜影石拟自研卡口做微单相机/《王者荣耀》适配iPhone Duo/AI版《鬼灭之刃》电影遭下架</title>
       <link>https://www.ifanr.com/1705017?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign</link>
       <guid isPermaLink="true">https://www.ifanr.com/1705017?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign</guid>
       <pubDate>Tue, 29 Dec 2026 00:41:46 GMT</pubDate>
       <description>· 消息称英伟达重组 AI 芯片测试团队 · 追觅最高 6000 万美元贷款获批，仍待签约 · 小鹏成立芯片公司极睿智芯，首批合作瞄准 L4 级重载运输#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。 · 额度：快讯</description>
       <category>行业动态</category>
-    </item>
-    <item>
-      <title>三星首款“安卓本”新线索浮出水面，Bixby 代码暗示 AI 键唤醒、文本拖放等功能</title>
-      <link>https://www.ithome.com/1/048/836.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/048/836.htm</guid>
-      <pubDate>Tue, 29 Dec 2026 00:36:31 GMT</pubDate>
-      <description>IT之家 12 月 29 日消息，外媒 Sammobile 今天（29 日）上午披露，三星正在开发搭载安卓和 One UI 的笔记本电脑。新版 Bixby 应用透露了三星语音助手在电脑上的部分使用方式：或支持通过 AI 按键唤醒 Bixby。应用开发者法哈德 · 阿里 · 贾韦德在分析 Bixby 5.0.20.14 版时发现，应用内有一段代码专门判断设备是否为笔记本电脑。一旦识别出电脑，Bixby 就会在设置页面显示专门的说明文字，… · 额度：快讯</description>
-      <category>工具更新</category>
     </item>
     <item>
       <title>派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等</title>
@@ -88,20 +112,12 @@
       <category>工具更新</category>
     </item>
     <item>
-      <title>《幻兽帕鲁》开发商 Pocketpair 高管认为 Steam 不应封禁 AI 游戏，交给评价机制自然淘汰即可</title>
-      <link>https://www.ithome.com/1/048/827.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/048/827.htm</guid>
-      <pubDate>Mon, 28 Dec 2026 23:53:31 GMT</pubDate>
-      <description>IT之家 12 月 29 日消息，《幻兽帕鲁》开发商 Pocketpair 传播与发行负责人约翰・巴克利近日接受 GamesRadar 采访，他认为V社不应该禁止 AI 游戏上架 Steam，只需要让平台的评价机制自然淘汰那些垃圾作品就好。Pocketpair 曾在此前承诺，不会在公司游戏项目中使用生成式 AI。约翰・巴克利则认为，Steam 平台不应该封禁使用 AI 的游戏，他还预测V社很快就会给 Steam 加上新标签，让玩家能从… · 额度：快讯</description>
-      <category>行业动态</category>
-    </item>
-    <item>
-      <title>IT早报 1229：特朗普称拒签署芯片管制法案；王传福要求比亚迪高管只能夸同行；DeepSeek 刘胜与称 AI 明年底强到难以想象；零跑成首个年销百万辆新势力...</title>
-      <link>https://www.ithome.com/1/048/822.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/048/822.htm</guid>
-      <pubDate>Mon, 28 Dec 2026 23:26:55 GMT</pubDate>
-      <description>“IT早报”时间，大家好，现在是 2026 年 12 月 29 日星期二，今天的重要科技资讯有：1. 特朗普：我不会签署《出口管制现代化法案》，因为它严重损害中美关系特朗普在 X 平台发文明确表示不会签署该法案，理由是法案“没有必要”且会严重损害中美关系。他还强调几乎所有的芯片都是在中国台湾制造的。&gt;&gt; 查看详情2. 王传福要求比亚迪所有高管“只能夸同行”：过头的话不能说，尽可能不要评价同行或者竞品比亚迪集团-品牌及公关处总经理李云飞… · 额度：快讯</description>
-      <category>政策监管</category>
+      <title>AMD的Token工厂，刚注册免费额度蛮多的</title>
+      <link>https://news.google.com/rss/articles/CBMiUEFVX3lxTFBHaExSTDNMbDlEMUlCWURZY3JVaU1RQkxodnVTYWZTTEdOaHdvLUV0NFAtMDE4a2UyeGdacTNRbTZ5N3Awd0VHU1BVYUo4aW1I?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiUEFVX3lxTFBHaExSTDNMbDlEMUlCWURZY3JVaU1RQkxodnVTYWZTTEdOaHdvLUV0NFAtMDE4a2UyeGdacTNRbTZ5N3Awd0VHU1BVYUo4aW1I?oc=5</guid>
+      <pubDate>Mon, 28 Dec 2026 23:00:17 GMT</pubDate>
+      <description>NodeSeek 社区免费福利线报，点击查看原帖确认领取条件。 · 额度：免费福利</description>
+      <category>社区线索</category>
     </item>
     <item>
       <title>AI’s gift to workers in 2027 could be more security holes to patch</title>
@@ -309,22 +325,6 @@
       <guid isPermaLink="true">https://www.qbitai.com/2026/12/519893.html</guid>
       <pubDate>Mon, 28 Dec 2026 03:59:39 GMT</pubDate>
       <description>企业发现攻击、判断影响和启动应急处置的时间窗口被大幅压缩。 · 额度：快讯</description>
-      <category>模型发布</category>
-    </item>
-    <item>
-      <title>20%任务吃掉80%Token预算！大模型算账指南来了</title>
-      <link>https://www.qbitai.com/2026/12/519889.html</link>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519889.html</guid>
-      <pubDate>Mon, 28 Dec 2026 02:58:09 GMT</pubDate>
-      <description>Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。 · 额度：快讯</description>
-      <category>免费额度</category>
-    </item>
-    <item>
-      <title>当 AI 视频模型卷起排行榜，筷子科技开起了「人才市场」</title>
-      <link>https://www.ifanr.com/1704707?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign</link>
-      <guid isPermaLink="true">https://www.ifanr.com/1704707?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign</guid>
-      <pubDate>Mon, 28 Dec 2026 02:00:38 GMT</pubDate>
-      <description>让 AI 视频模型按需上岗#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。 · 额度：快讯</description>
       <category>模型发布</category>
     </item>
   </channel>
