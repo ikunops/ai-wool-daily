@@ -1286,8 +1286,24 @@
         }
       }
     } catch (error) {
-      lastStatusError = "立即抓取失败（本地预览服务需在线）：" + error.message;
-      showToast("立即抓取失败，请确认本地预览服务在运行");
+      const statusMatch = /HTTP (\d+)/.exec(error.message || "");
+      const code = statusMatch ? Number(statusMatch[1]) : 0;
+      if (code === 404 || code === 405) {
+        // Static hosting (e.g. GitHub Pages) has no /api/refresh: the hourly
+        // GitHub Actions job does the fetching, the page only re-reads data.
+        liveApiAvailable = false;
+        try {
+          await applyFreshData("static");
+          lastStatusError = null;
+          showToast("线上为静态托管，已重新读取最新数据；自动抓取由 GitHub Actions 每小时执行");
+        } catch (readError) {
+          lastStatusError = "读取最新数据失败：" + (readError.message || readError);
+          showToast("读取最新数据失败，请稍后重试");
+        }
+      } else {
+        lastStatusError = "立即抓取失败（本地预览服务需在线）：" + error.message;
+        showToast("立即抓取失败，请确认本地预览服务在运行");
+      }
     } finally {
       manualRefreshing = false;
       renderLiveStatus();

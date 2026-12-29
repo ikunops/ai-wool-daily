@@ -15,8 +15,8 @@
       if (localStorage.getItem("ai-wool-daily:reduce-motion") === "1") document.documentElement.dataset.reduced = "";
     } catch { /* Storage may be disabled. */ }
   </script>
-  <link rel="stylesheet" href="./assets/unified.css">
-  <script src="./assets/unified.js" defer></script>
+  <link rel="stylesheet" href="./assets/unified.css?v=20261229">
+  <script src="./assets/unified.js?v=20261229" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#board">跳到情报列表</a>
@@ -210,7 +210,7 @@
           <div class="tools">
             <button data-official aria-pressed="false"><i class="toggle"></i>只看官方核验</button>
             <label class="sort"><i data-icon="sort"></i><select data-sort aria-label="排序方式">
-              <option value="score">推荐优先</option><option value="latest">最新发布</option><option value="deadline">即将截止</option>
+              <option value="latest" selected>最新发布</option><option value="score">推荐优先</option><option value="deadline">即将截止</option>
             </select><i data-icon="down"></i></label>
           </div>
         </div>

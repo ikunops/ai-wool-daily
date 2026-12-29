@@ -57,12 +57,14 @@
   const regions = { cn: "国内", global: "海外" };
   const isStudent = item => item.category === "student" || item.tags?.some(tag => tag.includes("学生"));
   const state = {
-    filter: "all", query: "", date: "", sort: "score", officialOnly: false,
+    filter: "all", query: "", date: "", sort: "latest", officialOnly: false,
     saved: loadSaved(), selected: 0, limit: pageSize,
   };
   let library;
   let results = [];
   let deadlines = [];
+  let lastUpdatedAt = "";
+  let refreshing = false;
 
   function loadSaved() {
     try {
@@ -648,10 +650,38 @@
     flare(965, 181, 1.4, 53, "#d1afff");
   }
 
+  function applyData(data) {
+    library = buildLibrary(data);
+    lastUpdatedAt = library.meta?.updatedAt || "";
+    renderOverview();
+    renderTrend();
+    renderDeadlines();
+    updateSaved();
+    renderResults();
+  }
+
+  async function refreshData() {
+    if (refreshing || location.protocol === "file:") return;
+    refreshing = true;
+    try {
+      const data = await loadData();
+      if (!data || !Array.isArray(data.items)) return;
+      const nextAt = data.meta?.updatedAt || "";
+      if ((nextAt && nextAt !== lastUpdatedAt) || data.items.length !== library.items.length) {
+        applyData(data);
+      }
+    } catch {
+      /* Keep the last good data if the refresh request fails. */
+    } finally {
+      refreshing = false;
+    }
+  }
+
   async function init() {
     if (initAppearance() === false) return;
     try {
       library = buildLibrary(await loadData());
+      lastUpdatedAt = library.meta?.updatedAt || "";
     } catch {
       $(".loading").innerHTML = '日报数据暂时不可用。<button class="primary">重新加载</button>';
       $(".loading button").onclick = () => location.reload();
@@ -668,6 +698,12 @@
     renderResults();
     $(".loading").remove();
     $(".overview").hidden = $(".workspace").hidden = false;
+    setInterval(() => {
+      if (document.visibilityState === "visible") void refreshData();
+    }, 60_000);
+    document.addEventListener("visibilitychange", () => {
+      if (document.visibilityState === "visible") void refreshData();
+    });
   }
 
   init();
