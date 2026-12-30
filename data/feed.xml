@@ -5,79 +5,111 @@
     <link>https://ikunops.github.io/ai-wool-daily/</link>
     <description>每小时自动汇总全球与国内的 AI 免费额度、学生认证福利、新用户赠送、限时活动和第三方中转站情报。官方来源优先，社区线索单独标注风险。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 12:38:36 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 16:45:52 GMT</lastBuildDate>
     <atom:link href="https://ikunops.github.io/ai-wool-daily/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>宝玉 on X: &quot;【领取方法】 1. 在 ChatGPT 账单中领取您的 API ...</title>
-      <link>https://x.com/dotey/status/2115610195053220343</link>
-      <guid isPermaLink="true">https://x.com/dotey/status/2115610195053220343</guid>
-      <pubDate>Wed, 30 Dec 2026 12:38:34 GMT</pubDate>
-      <description>ChatGPT Pro 和 Business 订阅即日起每月送最高 500 美元 API 额度，不另收费，Plus 没有 OpenAI 10 月 28 日宣布，付费的 ChatGPT Pro 和 Business 订阅用户，每月可以免费领一笔 API 额度，最多 500 美元。 · 额度：免费福利</description>
+      <title>Coding agents, automation, and Git under the hood: Top blog posts of 2026</title>
+      <link>https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/</link>
+      <guid isPermaLink="true">https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/</guid>
+      <pubDate>Wed, 30 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blo… · 额度：快讯</description>
+      <category>工具更新</category>
+    </item>
+    <item>
+      <title>马斯克被曝利用 Anthropic 模型训练 Grok 遭封禁，SpaceX 相关员工被永久切断访问权限</title>
+      <link>https://www.ithome.com/1/050/061.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/050/061.htm</guid>
+      <pubDate>Wed, 30 Dec 2026 15:58:41 GMT</pubDate>
+      <description>IT之家 12 月 30 日消息，据《纽约时报》报道，马斯克旗下 SpaceX 工程师秘密利用 Anthropic 的人工智能模型训练自家 Grok 聊天机器人，被 Anthropic 发现后，相关访问权限遭到切断，涉及数百名参与数据标注和模型训练的员工。Anthropic 发现后向 SpaceX 管理层提出交涉，SpaceX 随后关闭相关员工的模型访问权限，并叫停利用 Anthropic 模型训练 Grok 的项目。十余名 Spac… · 额度：快讯</description>
+      <category>模型发布</category>
+    </item>
+    <item>
+      <title>AI 用 4 分钟破解马航 MH370 坠毁之谜？真相令人失望，模拟扫描被包装成真实发现</title>
+      <link>https://www.ithome.com/1/050/058.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/050/058.htm</guid>
+      <pubDate>Wed, 30 Dec 2026 15:39:26 GMT</pubDate>
+      <description>IT之家 12 月 30 日消息，X 用户 @ayro0x 昨日发帖称，OpenAI 最新 GPT-6.3 Astra 模型仅用 3 分钟 51 秒就找到了 MH370。相比之下，人类耗时 12 年，花费约 2 亿美元（IT之家注：现汇率约合 13.36 亿元人民币），扫描超过 12 万平方公里海域，仍未找到飞机主体残骸。这一消息很快在各大平台传播开来，仅 X 平台原文目前浏览量就已经超过 56 万次。但实际上，目前没有任何证据证明… · 额度：快讯</description>
+      <category>模型发布</category>
+    </item>
+    <item>
+      <title>How to get the AI pop-ups in your Google Docs to go away</title>
+      <link>https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/</guid>
+      <pubDate>Wed, 30 Dec 2026 15:27:00 GMT</pubDate>
+      <description>Here&apos;s what you need to do to get those pesky &quot;write with Gemini&quot; pop-ups to go away. · 额度：快讯</description>
+      <category>行业动态</category>
+    </item>
+    <item>
+      <title>玉渊潭天：智谱等国产大模型企业正推进国产芯片适配工作，近期会有好消息发布</title>
+      <link>https://www.ithome.com/1/050/053.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/050/053.htm</guid>
+      <pubDate>Wed, 30 Dec 2026 15:05:16 GMT</pubDate>
+      <description>IT之家 12 月 30 日消息，据中央广播电视总台新媒体新闻专栏“玉渊潭天”报道，智谱等国产大模型企业正在推进国产芯片适配工作，并在实际模型开发中取得成效。近期，就会有好消息发布。中国国产 AI 芯片的市场格局正在发生显著变化。上海财经大学特聘教授胡延平分享了一组行业内部的数据：去年国产 AI 芯片整体市场份额约六成，今年预计将升至 80% 以上。目前，中国首个全国产十万卡 AI 超集群已经正式落成，并接入国家超算互联网。上面提到的… · 额度：快讯</description>
+      <category>模型发布</category>
+    </item>
+    <item>
+      <title>字节 TRAE Agent Team 官宣支持本地运行：直接访问本地文件、工具，可连接多台电脑</title>
+      <link>https://www.ithome.com/1/050/050.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/050/050.htm</guid>
+      <pubDate>Wed, 30 Dec 2026 14:41:59 GMT</pubDate>
+      <description>IT之家 12 月 30 日消息，字节 TRAE 昨日（29 日）宣布，TRAE Agent Team 现已支持本地运行。可直接访问本地文件与工具，支持连接多台设备，云端与本地按需协同。TRAE 此前上线了 Agent Team，支持用户根据具体工作场景创建多角色 AI 团队。在该协作模式下，用户保留目标设定与决策判断的职责，而团队助理则承担拆解任务并协调多个 Agent 共同执行的工作。无需将项目上传至 GitHub，Agent T… · 额度：快讯</description>
+      <category>模型发布</category>
+    </item>
+    <item>
+      <title>Google’s Gemini AI code breach is being investigated by the FBI</title>
+      <link>https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi</guid>
+      <pubDate>Wed, 30 Dec 2026 14:28:47 GMT</pubDate>
+      <description>The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing &quot;a person familiar with the matter,&quot; the Financial Times reports… · 额度：快讯</description>
+      <category>模型发布</category>
+    </item>
+    <item>
+      <title>使用Krak卡成功订阅GPT plus免费优惠</title>
+      <link>https://news.google.com/rss/articles/CBMiR0FVX3lxTFBGaEI1Y0F0YTZYV040YWJyZHF6dzkyWlJ0VkVTZEZuZWlyVWROUTJ0VFdKbjdNYnBmRkFuSHN6allMeGRsVzBV?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiR0FVX3lxTFBGaEI1Y0F0YTZYV040YWJyZHF6dzkyWlJ0VkVTZEZuZWlyVWROUTJ0VFdKbjdNYnBmRkFuSHN6allMeGRsVzBV?oc=5</guid>
+      <pubDate>Wed, 30 Dec 2026 14:06:34 GMT</pubDate>
+      <description>LINUX DO 社区免费福利线报，点击查看原帖确认领取条件。 · 额度：免费福利</description>
       <category>社区线索</category>
     </item>
     <item>
-      <title>野生变量 on X: &quot;GPT退出了新的活动，可以免费领API额度 ...</title>
-      <link>https://x.com/WildVariable01/status/2115675518951633215</link>
-      <guid isPermaLink="true">https://x.com/WildVariable01/status/2115675518951633215</guid>
-      <pubDate>Wed, 30 Dec 2026 12:38:34 GMT</pubDate>
-      <description>GPT退出了新的活动，可以免费领API额度，我的Business领到40美元 符条合件的ChatGPT Pro／Business可领取API额度。 需足满付费时长、所者有身份激及活条件；Plus和用试不适用 在 ChatGPT 账中单领取您的 API 积分： chatgpt.com/settings/bill 领方取法： 订阅满 7 天 进入 ChatGPT → Settings → Billing 找到 API credits be… · 额度：免费福利</description>
-      <category>社区线索</category>
+      <title>最高法：人工智能系统不能作为专利法意义上的发明人</title>
+      <link>https://www.ithome.com/1/050/031.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/050/031.htm</guid>
+      <pubDate>Wed, 30 Dec 2026 13:34:09 GMT</pubDate>
+      <description>IT之家 12 月 30 日消息，最高人民法院知识产权法庭今日发文，称人工智能系统不能作为专利法意义上的发明人。据介绍，史蒂芬 ·L· 泰勒（Stephen·Lee·Thaler，以下简称泰勒）向包括我国在内的全球 18 个主要法域提出同族专利申请，并要求将其人工智能系统“达布斯（DABUS）”登记为发明人。近日，最高人民法院知识产权法庭对泰勒提起的发明专利申请驳回复审行政纠纷案件作出终审判决，明确人工智能系统不属于民事主体，不能被认… · 额度：快讯</description>
+      <category>行业动态</category>
     </item>
     <item>
-      <title>陆子冶 on X: &quot;别再给 AI API 充钱了，这 6 家免费额度够个人 ...</title>
-      <link>https://x.com/nacesea/status/2136381668533342573</link>
-      <guid isPermaLink="true">https://x.com/nacesea/status/2136381668533342573</guid>
-      <pubDate>Wed, 30 Dec 2026 12:38:34 GMT</pubDate>
-      <description>别再给 AI API 充钱了，这 6 家免费额度够个人用了 我把 12 月 24 日核实过的免费档筛了一遍，只留免绑卡、长期有效的： 1️⃣ 智谱 GLM Flash：多款模型直接标免费，200K 上下文，国内直连 2️⃣ Gemini Flash-Lite：每天 500 次免费，太平洋时间零点重置 3️⃣ Groq：主力模型每天 20 万 token，不用绑卡，速度极快 4️⃣ OpenRouter :free 模型：每天 50 次… · 额度：免费福利</description>
-      <category>社区线索</category>
+      <title>这款空间相机抢先打入硅谷供应链，数据荒有解了！</title>
+      <link>https://www.qbitai.com/2026/12/520243.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/520243.html</guid>
+      <pubDate>Wed, 30 Dec 2026 13:32:06 GMT</pubDate>
+      <description>鸡蛋大小，5毫米精度，30米测距不衰减 · 额度：快讯</description>
+      <category>行业动态</category>
     </item>
     <item>
-      <title>jackluos on X: &quot;这下真不缺免费的 AI API 了！ 有人直接把全 ...</title>
-      <link>https://x.com/jackluos3lpo/status/2131726767325057045</link>
-      <guid isPermaLink="true">https://x.com/jackluos3lpo/status/2131726767325057045</guid>
-      <pubDate>Wed, 30 Dec 2026 12:38:34 GMT</pubDate>
-      <description>这下真不缺免费的 AI API 了！ 有人直接把全网 89 家 AI API 服务商、458 个免费模型接口整理成了一个开源项目！ 其中 82 家连信用卡都不用绑，免费额度、接口地址、模型列表全给你扒好了。 甚至连 Claude Code、Codex、Cursor 怎么接入都写好了。 · 额度：免费福利</description>
-      <category>社区线索</category>
+      <title>微软 AI 掌舵者苏莱曼预测超级智能有望在 2027 年底前出现、明年有超 10 万台人形机器人出货，大多数在中国制造</title>
+      <link>https://www.ithome.com/1/050/027.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/050/027.htm</guid>
+      <pubDate>Wed, 30 Dec 2026 13:14:12 GMT</pubDate>
+      <description>IT之家 12 月 30 日消息，微软 AI 负责人穆斯塔法 · 苏莱曼（Mustafa Suleyman）今日发文，阐述了他对于 2027 年人工智能发展的 15 项预测。他认为未来一年 AI 领域可能迎来重大变化。苏莱曼预计，递归自我改进（RSI）有望推动 AI 智能水平快速跃升，超级智能很有可能在 2027 年底前达到远超人类的水平。苏莱曼表示，AI 研究人员正面临越来越大的压力，需要将人类从 AI 自我改进的研发循环中移除。他… · 额度：快讯</description>
+      <category>研究前沿</category>
     </item>
     <item>
-      <title>RUBY红颜 on X: &quot;这种“拿对话换无限额度”的免费 API，最大的 ...</title>
-      <link>https://x.com/xiaojiu367688/status/2136401312585527389</link>
-      <guid isPermaLink="true">https://x.com/xiaojiu367688/status/2136401312585527389</guid>
-      <pubDate>Wed, 30 Dec 2026 12:38:34 GMT</pubDate>
-      <description>这种“拿对话换无限额度”的免费 API，最大的坑从来不是额度缩水，而是所谓“脱敏”兜不住代码里的业务上下文和误贴进去的密钥。 真想薅这波免费额度，建议只拿它跑公开算法题、一次性脚手架或独立测试沙盒，绝对别直接挂公司仓库和带 .env 的本地项目。 · 额度：免费福利</description>
-      <category>社区线索</category>
+      <title>Nvidia funded an explosion of AI companies — now it might leave them hanging</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 GMT</pubDate>
+      <description>Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The c… · 额度：快讯</description>
+      <category>模型发布</category>
     </item>
     <item>
-      <title>2026最全免费AI API盘点！每月白嫖16亿Token，零成本实现 ...</title>
-      <link>https://x.com/Eianunbits/article/2068967333134295264</link>
-      <guid isPermaLink="true">https://x.com/Eianunbits/article/2068967333134295264</guid>
-      <pubDate>Wed, 30 Dec 2026 12:38:34 GMT</pubDate>
-      <description>Ollama Cloud：官方云端 API，有免费额度（Free Tier，轻度使用可用）。 · 额度：免费 16亿 Token</description>
-      <category>社区线索</category>
-    </item>
-    <item>
-      <title>Jonny（X最真诚的人） on X: &quot; 卧槽！原来谷歌免费 API ...</title>
-      <link>https://x.com/Jonnyhlkw/status/2137352834873958478</link>
-      <guid isPermaLink="true">https://x.com/Jonnyhlkw/status/2137352834873958478</guid>
-      <pubDate>Wed, 30 Dec 2026 12:38:34 GMT</pubDate>
-      <description>🚨 卧槽！原来谷歌免费 API 额度这么多 每天 10000 次免费额度，还有 Gemini Helium 等模型随便用 不少开发者还在纠结测试项目要烧多少 Token，结果 Google AI Studio 登录就送一套现成免费调用权，连卡都不用绑 看完这一长串免费名单，那些动不动先充值才能试跑的接口突然就不香了🤣 Gemini Decision 1：每天 ... · 额度：免费福利</description>
-      <category>社区线索</category>
-    </item>
-    <item>
-      <title>老白（每日 AI 干货 ） on X: &quot;一个人做游戏，20 个免费仓库 ...</title>
-      <link>https://x.com/laobaishare/status/2137428342530011456</link>
-      <guid isPermaLink="true">https://x.com/laobaishare/status/2137428342530011456</guid>
-      <pubDate>Wed, 30 Dec 2026 12:38:34 GMT</pubDate>
-      <description>一个人做游戏，20 个免费仓库够你凑一间工作室了。 【引擎】 1 Godot：免费引擎，AI 读得懂它的文件 github.com/godotengine/go… 2 three.js：网页 3D github.com/mrdoob/three.js 3 Unity MCP：让 AI 直接操作 Unity github.com/CoplayDev/unit… 4 Godot AI：让 AI 直接操作 Godot github.com/… · 额度：免费福利</description>
-      <category>免费额度</category>
-    </item>
-    <item>
-      <title>Locy on X: &quot;学术圈直接白嫖顶级 AI！Anthropic 官宣：高校 ...</title>
-      <link>https://x.com/cloud56754564/status/2137889817719382509</link>
-      <guid isPermaLink="true">https://x.com/cloud56754564/status/2137889817719382509</guid>
-      <pubDate>Wed, 30 Dec 2026 12:38:34 GMT</pubDate>
-      <description>学术圈直接白嫖顶级 AI！Anthropic 官宣：高校和科研院所的科学家，可以免费开始用 Claude Anthropic 官方教育页写得很直接：全球的学术和科研机构的科学家，现在可以「at no cost to start」免费开始使用 Claude，不用先掏钱 这是官方给科研人员的 Claude Team 计划，专门面向学术和公益研究机构，把顶级 AI ... · 额度：免费福利</description>
-      <category>免费额度</category>
+      <title>马斯克又“画饼”？承诺年内推出的 AI 版《奥德赛》悬了</title>
+      <link>https://www.ithome.com/1/050/019.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/050/019.htm</guid>
+      <pubDate>Wed, 30 Dec 2026 12:53:14 GMT</pubDate>
+      <description>IT之家 12 月 30 日消息，据《商业内幕》（Business Insider）今日报道，埃隆・马斯克（Elon Musk）今年 7 月曾放话称，Grok Imagine 将打造一部完整的《奥德赛》AI 改编作品，但如今距离他自定的年底期限仅剩约一天，外界纷纷质疑这部作品究竟身在何处。随着年底期限日益临近，不少 X 平台用户开始频频催更马斯克。有用户留言称“时间不多了”，也有人直接发问：“有进展了吗？”甚至还有部分网友配上了 20… · 额度：快讯</description>
+      <category>行业动态</category>
     </item>
     <item>
       <title>联想 AI 主机 P7 正式版开售：80GB 内存、至高可运行 125B MoE 大模型，19999 元</title>
@@ -88,35 +120,27 @@
       <category>模型发布</category>
     </item>
     <item>
-      <title>美国车商遇上“AI 砍价王”：大批智能体代客询价，经销商拟开发“反机器人”工具应对</title>
-      <link>https://www.ithome.com/1/050/004.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/050/004.htm</guid>
-      <pubDate>Wed, 30 Dec 2026 11:48:20 GMT</pubDate>
-      <description>IT之家 12 月 30 日消息，美国消费者开始用 AI 智能体代替自己与汽车经销商谈判，通过同时联系多家门店、反复追问落地价等方式压低购车成本。相对的，这一趋势也让部分经销商开始寻求应对方案，开发能够识别 AI 询价的“反机器人”识别工具。据《华尔街日报》今日报道，已退休的机器人行业高管尼尔 · 杜韦克（Neil Dueweke）由于不愿浪费半天时间去与汽车经销商反复谈价，于是让一个化名“马库斯 · 凯利”的 AI 智能体代为沟通。… · 额度：快讯</description>
-      <category>工具更新</category>
+      <title>The year AI hacked it all</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
+      <description>2026 was the year of fibermaxxing, Robert Pattinson&apos;s omnipresence, and the Knicks&apos; historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting i… · 额度：快讯</description>
+      <category>行业动态</category>
     </item>
     <item>
-      <title>OpenAI 董事长布雷特：AI 将取代一线电销岗位，单通电话成本可降两个数量级</title>
-      <link>https://www.ithome.com/1/049/999.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/049/999.htm</guid>
-      <pubDate>Wed, 30 Dec 2026 11:16:50 GMT</pubDate>
-      <description>IT之家 12 月 30 日消息，据《商业内幕》（Business Insider）北京时间 12 月 30 日报道，OpenAI 董事长兼初创公司 Sierra 联合创始人布雷特・泰勒（Bret Taylor）表示，企业未来可以保留核心销售团队，同时将与潜在客户的首次对话交由 AI 处理，这可能会消除对一线销售开发（SDR）人员的需求。在当地时间周日（12 月 27 日）发布的《大卫・森拉》（David Senra）播客节目中，泰勒… · 额度：快讯</description>
-      <category>模型发布</category>
+      <title>国产GPU高光时刻：这片晶圆，纯国产的！</title>
+      <link>https://www.qbitai.com/2026/12/520127.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/520127.html</guid>
+      <pubDate>Wed, 30 Dec 2026 11:51:56 GMT</pubDate>
+      <description>10余款新品齐发，开发者突破100万 · 额度：快讯</description>
+      <category>行业动态</category>
     </item>
     <item>
-      <title>中国科学院研发自进化元求解器：引入 AI 大语言模型智能体自主设计和优化算法，用一套算法解决多个问题</title>
-      <link>https://www.ithome.com/1/049/998.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/049/998.htm</guid>
-      <pubDate>Wed, 30 Dec 2026 11:10:31 GMT</pubDate>
-      <description>IT之家 12 月 30 日消息，据新华社今日报道，中国科学院软件研究所团队自主研发出自进化元求解器 Yuan-Solver，通过大语言模型智能体自主设计算法、优化求解器，实现不同类型约束与优化问题的协同求解。中国科学院软件研究所约束求解与决策智能研究中心蔡少伟团队与晞德求索公司联合研发了这一系统。该求解器在布尔可满足性（SAT）、伪布尔问题（PBS）和混合整数规划（MIP）多个标准测试集上实现全部实例求解。IT之家注：求解器是指用于… · 额度：快讯</description>
-      <category>模型发布</category>
-    </item>
-    <item>
-      <title>雷军宣布小米计划近期全面开源 Xiaomi-Robotics-2，号称国内首个“真实场景开箱即用”具身模型</title>
-      <link>https://www.ithome.com/1/049/986.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/049/986.htm</guid>
-      <pubDate>Wed, 30 Dec 2026 10:52:56 GMT</pubDate>
-      <description>IT之家 12 月 30 日消息，小米今天正式发布新一代通用机器人基座模型 Xiaomi-Robotics-2，号称国内首个“真实场景开箱即用”具身模型。IT之家注意到，小米创办人、董事长兼 CEO 雷军刚刚发文宣布，小米计划于近期全面开源 Xiaomi-Robotics-2 模型。他表示，这将进一步推动通用机器人从“能演示”走向“真干活”。小米今天正式发布新一代通用机器人基座模型 Xiaomi-Robotics-2。这是国内首个实现… · 额度：快讯</description>
+      <title>Google pulls yet another Pixel AI feature that it hyped at launch</title>
+      <link>https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature</guid>
+      <pubDate>Wed, 30 Dec 2026 11:00:48 GMT</pubDate>
+      <description>After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that&apos;s designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automa… · 额度：快讯</description>
       <category>模型发布</category>
     </item>
     <item>
@@ -128,22 +152,6 @@
       <category>行业动态</category>
     </item>
     <item>
-      <title>AI 出手又圆一梦：华为 Mate 40 Pro 手机成功用上鸿蒙 HarmonyOS 7 系统</title>
-      <link>https://www.ithome.com/1/049/979.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/049/979.htm</guid>
-      <pubDate>Wed, 30 Dec 2026 10:13:19 GMT</pubDate>
-      <description>IT之家 12 月 30 日消息，据博主 @小白测评 分享，在 AI 的辅助下，他成功让华为 Mate 40 Pro 手机用上了鸿蒙 HarmonyOS 7 系统。从博主分享的照片来看，他手中的华为 Mate 40 Pro 用上的是鸿蒙 HarmonyOS 7.0.0.107 SP8 版本，设备型号能正常显示为 HUAWEI Mate 40 Pro。同时画面还显示，沉浸光感等特性也可以正常触发。据IT之家了解，华为 Mate 40 P… · 额度：快讯</description>
-      <category>行业动态</category>
-    </item>
-    <item>
-      <title>韩国启动前沿 AI 开发计划，将投入逾 9 万亿韩元挑战 10 万亿参数模型</title>
-      <link>https://www.ithome.com/1/049/956.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/049/956.htm</guid>
-      <pubDate>Wed, 30 Dec 2026 09:56:50 GMT</pubDate>
-      <description>IT之家 12 月 30 日消息，据韩联社韩国时间 12 月 30 日报道，为追赶美国和中国的前沿人工智能（AI）技术，韩国政府将携手民间力量投入逾 9 万亿韩元（IT之家注：现汇率约合 449.91 亿元人民币），启动自主前沿 AI（Frontier AI）开发计划。韩国政府判断，仅靠现有“自主 AI 基础模型”项目的支持规模，难以缩小与全球科技巨头的技术差距，因此决定从长期出发，挑战参数规模达 10 万亿个的 AI 模型。未来，前… · 额度：快讯</description>
-      <category>模型发布</category>
-    </item>
-    <item>
       <title>边看、边听、边说，还能边干活，实时交互 AI 又有了新玩法｜实测面壁智能 MiniCPM-o 5.5</title>
       <link>https://www.ifanr.com/1705424?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign</link>
       <guid isPermaLink="true">https://www.ifanr.com/1705424?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign</guid>
@@ -152,12 +160,12 @@
       <category>行业动态</category>
     </item>
     <item>
-      <title>AI 挑战“数学大统一理论”：约 1800 万行代码、近 100GB 的“神级证明”空降开源社区</title>
-      <link>https://www.ithome.com/1/049/914.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/049/914.htm</guid>
-      <pubDate>Wed, 30 Dec 2026 09:20:02 GMT</pubDate>
-      <description>IT之家 12 月 30 日消息，《科学美国人》12 月 29 日报道，一名匿名 GitHub 用户借助人工智能（AI），公开了一份包含约 1,800 万行代码的数学研究成果，声称证明朗兰兹纲领（Langlands program）的大部分内容。IT之家注：朗兰兹纲领也称“数学大统一理论”由数学家罗伯特 · 朗兰兹在 20 世纪 60 年代末提出。它想在数论、表示论和代数几何之间建立系统的对应关系。1966 年圣诞节期间，朗兰兹给安德… · 额度：快讯</description>
-      <category>模型发布</category>
+      <title>元旦福利升级！成为超算互联网“推荐官” 可领1920核时、1.2亿Tokens、热门视频会员</title>
+      <link>https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NcnhaYUlkOW93WnY5WEZGQzU4MzZiZVZzVFI4UXo4MUNmYUd1VVJIeUtIZHg3TDFOalVvZURVeEhfMGVHMTFwM0ZFZVFUVE45Q04tM3F0V1k?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NcnhaYUlkOW93WnY5WEZGQzU4MzZiZVZzVFI4UXo4MUNmYUd1VVJIeUtIZHg3TDFOalVvZURVeEhfMGVHMTFwM0ZFZVFUVE45Q04tM3F0V1k?oc=5</guid>
+      <pubDate>Wed, 30 Dec 2026 09:12:00 GMT</pubDate>
+      <description>元旦福利升级！成为超算互联网“推荐官” 可领1920核时、1.2亿Tokens、热门视频会员 驱动之家 · 额度：免费 1.2亿 Token</description>
+      <category>免费额度</category>
     </item>
     <item>
       <title>gpt plus 与标准 team 免费试用 Skydive</title>
@@ -286,14 +294,6 @@
       <pubDate>Tue, 29 Dec 2026 15:45:00 GMT</pubDate>
       <description>AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets. · 额度：快讯</description>
       <category>行业动态</category>
-    </item>
-    <item>
-      <title>千问年终送Token 邀好友最高可得10亿_深圳晚报数字报</title>
-      <link>http://www.baidu.com/link?url=XMSFssDc3q9QQHjhl37CLE0w2EmrrE-mkpcVxmPWgeM2W9Q-PaVigrtcFuKBGcaGLDkl38xeYrERsLJWXqADOIHOERrZNWXoZB75LEVhaEW</link>
-      <guid isPermaLink="true">http://www.baidu.com/link?url=XMSFssDc3q9QQHjhl37CLE0w2EmrrE-mkpcVxmPWgeM2W9Q-PaVigrtcFuKBGcaGLDkl38xeYrERsLJWXqADOIHOERrZNWXoZB75LEVhaEW</guid>
-      <pubDate>Tue, 29 Dec 2026 15:38:31 GMT</pubDate>
-      <description>21小时前深圳晚报讯 (深圳报业集团记者 任宪平) 近日,千问宣布上线免费“送Token”活动。用户每成功邀请一位新朋友注册千问App或电脑版,即可获得一张1亿Token加量卡,最多邀请10人,累计最高可获10亿Token。 Token是AI处理文本时消耗的计量单位,可理解为AI运行所需的“燃料”。据介绍,1个Token大约对应1至2个汉字。按照... 深圳晚报数字报 · 额度：免费额度</description>
-      <category>免费额度</category>
     </item>
     <item>
       <title>60 of our biggest announcements in 2026</title>
