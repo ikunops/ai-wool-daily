@@ -5,79 +5,319 @@
     <link>https://ikunops.github.io/ai-wool-daily/</link>
     <description>每小时自动汇总全球与国内的 AI 免费额度、学生认证福利、新用户赠送、限时活动和第三方中转站情报。官方来源优先，社区线索单独标注风险。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 03:24:41 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 08:54:20 GMT</lastBuildDate>
     <atom:link href="https://ikunops.github.io/ai-wool-daily/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>蚂蚁灵波完成 60 亿元 A 轮融资，加速具身原生基础模型研发、商业化落地</title>
-      <link>https://www.ithome.com/1/048/937.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/048/937.htm</guid>
-      <pubDate>Tue, 29 Dec 2026 03:22:14 GMT</pubDate>
-      <description>IT之家 12 月 29 日消息，蚂蚁灵波科技今日宣布完成 60 亿元 A 轮融资，20 余家产业和财务投资机构参投，本轮融资资金将主要用于具身原生基础模型研发以及商业化落地。蚂蚁灵波将持续推进具身基础模型研发，公司已围绕物理原生模态，及高效动作模型取得阶段性成果，逐步构建起从感知、预测到执行的机器人能力闭环。公司在具身智能的原生多模态模型训练，以及覆盖端、边、云的全链路基础设施建设方面，也取得了新的进展。商业化方面，蚂蚁灵波正与钛虎… · 额度：快讯</description>
-      <category>模型发布</category>
+      <title>上海：到 2030 年实现 L4 级自智网络，智能算力规模力争突破 500EFlops、互联网国际出口带宽力争突破 15Tbps</title>
+      <link>https://www.ithome.com/1/049/849.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/049/849.htm</guid>
+      <pubDate>Wed, 30 Dec 2026 08:42:00 GMT</pubDate>
+      <description>IT之家 12 月 30 日消息，上海市经济和信息化委员会 12 月 29 日印发《上海市新型信息基础设施高质量发展行动方案（2027-2030 年）》。其中提出，到 2030 年形成“万兆接入、千星互联、百 E 计算、十 T 出口”的基础设施服务能力。《方案》明确，上海到 2030 年要实现 L4 级自智网络（IT之家注：L4 级自智网络指网络在限定范围内具备自动感知、决策与闭环优化能力），并持续扩大量子城域网覆盖范围。网络升级方面… · 额度：快讯</description>
+      <category>行业动态</category>
     </item>
     <item>
-      <title>Infini 过不了chatgpt team 免费体验一个月活动</title>
-      <link>https://www.nodeseek.com/post-1165132-1</link>
-      <guid isPermaLink="true">https://www.nodeseek.com/post-1165132-1</guid>
-      <pubDate>Tue, 29 Dec 2026 03:22:05 GMT</pubDate>
-      <description>折腾了两天的，通过了infini的申请制卡，充币转币，今天试了几次，无法付费。。晕了 · 额度：免费福利</description>
+      <title>gpt plus 与标准 team 免费试用 Skydive</title>
+      <link>https://www.v2ex.com/t/1268818</link>
+      <guid isPermaLink="true">https://www.v2ex.com/t/1268818</guid>
+      <pubDate>Wed, 30 Dec 2026 08:30:19 GMT</pubDate>
+      <description>看清楚截止日期，就这几天的羊毛 用这个是不走你套餐内的 token 量的，每周一小时 客户端更新到最新版 · 额度：限时试用</description>
       <category>社区线索</category>
     </item>
     <item>
-      <title>AI 工厂算力底座：摩尔线程发布 MTT C256 超节点，算力可达 610 PFLOPS</title>
-      <link>https://www.ithome.com/1/048/933.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/048/933.htm</guid>
-      <pubDate>Tue, 29 Dec 2026 03:09:46 GMT</pubDate>
-      <description>IT之家 12 月 29 日现场消息，摩尔线程今日召开 MUSA 开发者大会 · 2026（MDC 2026），现场发布 MTT C256 超节点，该产品主打 10 万亿参数模型训推，是 AI 工厂的算力底座。据介绍，MTT C256 超节点由 256 颗 MTT S6000 组成，面向 10 万亿级大模型训练与高并发云端推理。AI 算力可达 610 PFLOPS。IT之家从发布会现场了解到，MTT C256 超节点拥有 8192 根… · 额度：快讯</description>
+      <title>全球首个原生全双工全模态智能体模型，面壁智能 MiniCPM-o 5.5 正式开源</title>
+      <link>https://www.ithome.com/1/049/823.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/049/823.htm</guid>
+      <pubDate>Wed, 30 Dec 2026 08:19:22 GMT</pubDate>
+      <description>IT之家 12 月 30 日消息，面壁智能官方今日宣布，MiniCPM-o 5.5 正式开源。据介绍，这也是全球首个原生全双工全模态智能体模型（35B-A3B MoE），支持“边听边看边说，边思考边行动”。支持实时语音回应、静默操作与智能 UI 呈现。边聊边在后台推进任务，随时打断、随时调整。根据看到的实时画面，触发 IoT 设备与机器人。据IT之家此前报道，面壁智能 12 月 23 日在 TechDay 发布 MiniCPM-o 5… · 额度：快讯</description>
       <category>模型发布</category>
     </item>
     <item>
-      <title>摩尔线程 MTT T1000 数据中心级 AI 推理 GPU 发布：192GB 显存，还有 32 卡互联超节点</title>
-      <link>https://www.ithome.com/1/048/915.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/048/915.htm</guid>
-      <pubDate>Tue, 29 Dec 2026 02:54:52 GMT</pubDate>
-      <description>IT之家 12 月 29 日现场消息，在今日的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）中，摩尔线程 MTT T1000 数据中心级 AI 推理 GPU 正式发布。MTT T1000 支持原生 FP4 精度，搭载 192GB 大显存，宣称可单卡支撑全场景 AI 应用。“一般的中小企业，可能买一张卡就可以完成推理。”IT之家在大会现场获悉，对于需要更强推理能力的企业，摩尔线程为其打造了 MTT C32 超节点，可以… · 额度：快讯</description>
+      <title>安卓版 Skydive？谷歌 Gemini Live 新功能曝光：让 AI 直接操控安卓应用</title>
+      <link>https://www.ithome.com/1/049/817.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/049/817.htm</guid>
+      <pubDate>Wed, 30 Dec 2026 08:13:32 GMT</pubDate>
+      <description>IT之家 12 月 30 日消息，科技媒体 Android Authority 今日发文，报道称其在拆解安卓版 Google App 17.88 版本后，发现谷歌可能在给 Gemini Live 谋划新功能，让 AI 能够直接操控安卓应用，听起来似乎有些像 OpenAI 的 Skydive。据报道，谷歌在聊天输入栏的 Gemini Live 快捷入口旁新增了鼠标指针形状的按钮，长按后会显示“Start Real Time Comput… · 额度：快讯</description>
+      <category>工具更新</category>
+    </item>
+    <item>
+      <title>美国 AI 数据中心与居民争水：100MW 设施日耗水约 200 万升可抵 6500 户家庭用量，微软赞助人工海狸水坝推进生态修复</title>
+      <link>https://www.ithome.com/1/049/816.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/049/816.htm</guid>
+      <pubDate>Wed, 30 Dec 2026 08:09:50 GMT</pubDate>
+      <description>IT之家 12 月 30 日消息，据《金融时报》今日报道，美国 AI 数据中心扩张正在加剧当地水资源竞争。数据显示，亚马逊、微软、谷歌、Meta 在美国运营的数据中心中，近四分之三位于水资源高度紧张地区及其周边。而四家公司在美国规划中的站点里，约四分之一处于“极高”水资源压力区域。随着这些科技巨头不断建设大型数据中心，企业开始通过修复河流、建设湿地、改善供水管网等项目抵消用水量，但相关做法也引发争议。有研究显示，一座功率为 100MW… · 额度：快讯</description>
+      <category>研究前沿</category>
+    </item>
+    <item>
+      <title>阿里千问发布 Qwen-Image-3.5 模型：生图编辑一体化，百轮操作稳如初</title>
+      <link>https://www.ithome.com/1/049/815.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/049/815.htm</guid>
+      <pubDate>Wed, 30 Dec 2026 08:04:43 GMT</pubDate>
+      <description>IT之家 12 月 30 日消息，千问大模型官方微信公众今日发布公告，宣布阿里巴巴 Qwen-Image-3.5 新一代图像生成与编辑一体模型正式发布。官方称，Qwen-Image-3.5 支持文生图、图生图和多轮连续编辑。相比上一代，模型生成图像更快，对指令的理解更准确，也更善于保留画面中不需要改动的部分。据介绍，从电商和品牌广告到影视分镜、社交媒体创作，这次升级主要带来了四项能力。改得稳：连续编辑上百轮，仍能保留早先写下的字迹、人… · 额度：快讯</description>
       <category>模型发布</category>
     </item>
     <item>
-      <title>定位驱动 AI 基础设施核心算力的旗舰级 GPU，摩尔线程 MTT S6000 发布</title>
-      <link>https://www.ithome.com/1/048/908.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/048/908.htm</guid>
-      <pubDate>Tue, 29 Dec 2026 02:51:36 GMT</pubDate>
-      <description>IT之家 12 月 29 日现场消息，在今天上午的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）活动中，摩尔线程正式发布驱动 AI 基础设施核心算力的旗舰级 GPU——MTT S6000。IT之家从发布会现场获悉，MTT S6000 具备全精度、高算力、大带宽、超互联的特性。大显存高带宽，面向万亿级大模型训练与高并发推理负载，减少模型切分、跨卡通信和数据搬运开销支持 MXFP4 等低精度计算，提供高密度稠密算力，在保… · 额度：快讯</description>
+      <title>微软 CEO 纳德拉长文谈 AI：只有能够掌握自己命运的人，才会觉得自己身处黄金时代</title>
+      <link>https://www.ithome.com/1/049/814.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/049/814.htm</guid>
+      <pubDate>Wed, 30 Dec 2026 08:03:47 GMT</pubDate>
+      <description>IT之家 12 月 30 日消息，读完艾达 · 帕尔默的历史著作《发明文艺复兴：黄金时代的神话》后，微软 CEO 萨提亚 · 纳德拉开始思考两个更大的问题：AI 究竟会把世界带向何方？这项技术究竟能否利大于弊？在这本书中，帕尔默对人们眼中文艺复兴的浪漫色彩提出质疑，挑战了 14 至 17 世纪是艺术与科学蓬勃发展的黄金时代这一传统认知。当地时间 27 日，纳德拉在领英上发表长文写道：“帕尔默在书中写道，文艺复兴究竟算不算黄金时代，很大… · 额度：快讯</description>
+      <category>行业动态</category>
+    </item>
+    <item>
+      <title>豆包元旦福利羊毛</title>
+      <link>https://news.google.com/rss/articles/CBMiR0FVX3lxTE01SmJkTV9KNXNVamVlZjk3VDBhM0luallQSjdmM0JSZnRIalZHYTd2NHZQaF80TzRKSTMycnhYN2JRUkVwNUpB?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiR0FVX3lxTE01SmJkTV9KNXNVamVlZjk3VDBhM0luallQSjdmM0JSZnRIalZHYTd2NHZQaF80TzRKSTMycnhYN2JRUkVwNUpB?oc=5</guid>
+      <pubDate>Wed, 30 Dec 2026 07:55:30 GMT</pubDate>
+      <description>LINUX DO 社区免费福利线报，点击查看原帖确认领取条件。 · 额度：免费福利</description>
+      <category>社区线索</category>
+    </item>
+    <item>
+      <title>小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型</title>
+      <link>https://www.qbitai.com/2026/12/520099.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/520099.html</guid>
+      <pubDate>Wed, 30 Dec 2026 07:52:09 GMT</pubDate>
+      <description>12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型 · 额度：快讯</description>
       <category>模型发布</category>
     </item>
     <item>
-      <title>摩尔线程第一台 AI 智算服务器 MTT SGX6000H 发布，号称单台性能强于“国际旗舰 BXXX”</title>
-      <link>https://www.ithome.com/1/048/902.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/048/902.htm</guid>
-      <pubDate>Tue, 29 Dec 2026 02:49:59 GMT</pubDate>
-      <description>IT之家 12 月 29 日现场消息，摩尔线程今日发布其首台 AI 智算服务器 MTT SGX6000H。该产品基于摩尔线程新一代旗舰级 GPU S6000 打造，单台性能号称强于某“国际旗舰 BXXX”。IT之家从发布会现场获悉，MTT SGX6000H 主打高密度、大空间、全互联。该产品采用单机 16 芯设计，打造超大本地 GPU 资源池，满足高密度训练、推理负载。拥有双 FCB 全互联架构，配备 2 个 8 芯全互联域，多任务互… · 额度：快讯</description>
+      <title>消息称字节 Seedance 3.0 规模在视频生成模型中“前所未见”，并强化 Agent 能力</title>
+      <link>https://www.ithome.com/1/049/808.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/049/808.htm</guid>
+      <pubDate>Wed, 30 Dec 2026 07:51:12 GMT</pubDate>
+      <description>IT之家 12 月 30 日消息，据晚点 LatePost 今日消息，字节计划在 2027 年春节前后推出 Seedance 3.0，报道称“其参数规模在视频生成模型中前所未见”，字节还将重点强化该模型的 Agent 功能。12 月 16 日，字节跳动火山引擎推出 Seedance 2.6 模型。谈及推出 Seedance 2.6 的原因，火山引擎总裁谭待称：“我们在训练过程中发现部分能力可以直接平移过来，也能形成一个不错的版本，因此… · 额度：快讯</description>
       <category>模型发布</category>
     </item>
     <item>
-      <title>摩尔线程夸娥 3.0 十万卡超级智算集群发布，支持 10 万亿参数 AI 训练</title>
-      <link>https://www.ithome.com/1/048/893.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/048/893.htm</guid>
-      <pubDate>Tue, 29 Dec 2026 02:35:44 GMT</pubDate>
-      <description>IT之家 12 月 29 日现场消息，在今日的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）中，摩尔线程夸娥 3.0 十万卡超级智算集群正式发布。据摩尔线程官方介绍，夸娥 3.0 是一个十万卡级的超级计算机，支持 10 万亿参数以上的超大规模 AI 训练，采用十万卡单体液冷超节点集群设计，AI 算力可达 240 EFLOPS，系统内存达 25PB，存储容量达 350PB。IT之家在大会现场获悉，夸娥 3.0 的运行稳… · 额度：快讯</description>
+      <title>“AI 黑客”威胁日益严峻，曝印度央行下令要求各银行开展网络攻防演练</title>
+      <link>https://www.ithome.com/1/049/805.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/049/805.htm</guid>
+      <pubDate>Wed, 30 Dec 2026 07:45:37 GMT</pubDate>
+      <description>IT之家 12 月 30 日消息，今天（30 日）下午，路透社援引三名直接知情人士消息称，印度央行将要求各银行模拟超过 24 种网络攻击和欺诈场景，检验自身防御能力。全球金融机构正面临黑客利用先进 AI 工具发动攻击的威胁。据知情人士透露，印度储备银行上周向各银行下发书面指导意见，要求银行评估一旦遭遇可能危及客户数据和资金安全的网络攻击，能否有效抵御并作出应对。第一名知情人士透露，各银行必须在完成测试后的 10 天内向央行上报结果。随… · 额度：快讯</description>
+      <category>政策监管</category>
+    </item>
+    <item>
+      <title>B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐</title>
+      <link>https://www.qbitai.com/2026/12/520088.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/520088.html</guid>
+      <pubDate>Wed, 30 Dec 2026 06:13:28 GMT</pubDate>
+      <description>12月30日，B站「AI无限竞技场」发布2026 AI测评趋势观察，同步升级模型测评榜单 · 额度：快讯</description>
       <category>模型发布</category>
     </item>
     <item>
-      <title>三呆科技（Sand.ai）开源 MAGI-2 视频生成模型，支持多场景生成与多硬件适配</title>
-      <link>https://www.ithome.com/1/048/891.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/048/891.htm</guid>
-      <pubDate>Tue, 29 Dec 2026 02:33:03 GMT</pubDate>
-      <description>IT之家 12 月 29 日消息，三呆科技（Sand.ai）今日宣布开源 MAGI-2 视频生成模型。本次开源的基础模型支持文生视频（T2V）、参考生成（R2V）及首帧图生视频（I2V）。据介绍，MAGI-2 开源版本采用全注意力机制（Full Attention），支持 16 步采样，可直接输出 540p 或 720p 的有声视频，两种分辨率均支持每秒 25 帧或 12.5 帧。此次开放的推理代码采用纯 PyTorch 和 Flas… · 额度：快讯</description>
+      <title>阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一</title>
+      <link>https://www.qbitai.com/2026/12/520085.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/520085.html</guid>
+      <pubDate>Wed, 30 Dec 2026 06:06:28 GMT</pubDate>
+      <description>12月30日，阿里发布全新一代语音模型Qwen-Audio-4系列 · 额度：快讯</description>
       <category>模型发布</category>
     </item>
     <item>
-      <title>曝马斯克的 Grok 4.8 智能指数将超越 Gemini 4 Neon，有望跻身全球第四 AI</title>
-      <link>https://www.ithome.com/1/048/890.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/048/890.htm</guid>
-      <pubDate>Tue, 29 Dec 2026 02:27:54 GMT</pubDate>
-      <description>IT之家 12 月 29 日消息，消息源 @icedritual 昨日（12 月 28 日）在 X 平台发布推文，爆料称 Grok 4.8 模型在 Artificial Analysis 智能指数上的得分约为 60 分。IT之家查询公开资料，@icedritual 在 AI 模型爆料圈内有较高可信度，以“发布日历”著称。消息源称 SpaceXSI（前身为 xAI）的新一代模型 Grok 4.8 将于本周二发布，在 Artificial… · 额度：快讯</description>
+      <title>AI USB Hub</title>
+      <link>https://www.producthunt.com/products/ai-usb-hub</link>
+      <guid isPermaLink="true">https://www.producthunt.com/products/ai-usb-hub</guid>
+      <pubDate>Wed, 30 Dec 2026 05:44:16 GMT</pubDate>
+      <description>Let your AI agent reboot one USB device at a time Discussion | Link · 额度：快讯</description>
+      <category>行业动态</category>
+    </item>
+    <item>
+      <title>真闹心！最强 Gemini 被「零元购」了，2026 年 AI 圈迎来荒诞收尾</title>
+      <link>https://www.ifanr.com/1705335?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign</link>
+      <guid isPermaLink="true">https://www.ifanr.com/1705335?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign</guid>
+      <pubDate>Wed, 30 Dec 2026 01:04:43 GMT</pubDate>
+      <description>功夫再高，也怕菜刀#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。 · 额度：快讯</description>
+      <category>行业动态</category>
+    </item>
+    <item>
+      <title>Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture</title>
+      <link>https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:02:26 GMT</pubDate>
+      <description>If you think anything is private anymore, ask Alexandr Wang how his day is going. · 额度：快讯</description>
+      <category>行业动态</category>
+    </item>
+    <item>
+      <title>We dug, we pestered, we published: our favorite scoops of 2026</title>
+      <link>https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/</guid>
+      <pubDate>Tue, 29 Dec 2026 23:23:56 GMT</pubDate>
+      <description>Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech. · 额度：快讯</description>
+      <category>行业动态</category>
+    </item>
+    <item>
+      <title>Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording</guid>
+      <pubDate>Tue, 29 Dec 2026 22:44:41 GMT</pubDate>
+      <description>Alexandr Wang, Meta&apos;s 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would &quot;obviously&quot; outrun their capabilities at some point, repor… · 额度：快讯</description>
+      <category>行业动态</category>
+    </item>
+    <item>
+      <title>那个巴黎免费ai服务器有排队注册的吗，听说半小时不用就撤机</title>
+      <link>https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pUmRzX0VRdDN5WlZOdkx2NjBWbG1uNjRJWlB5cWFiRjJNSGwzbFdtM3JDQ1JyNXpFVEc3T2tTRjZKSUUyOWFGT0NBVWVtcWdV?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pUmRzX0VRdDN5WlZOdkx2NjBWbG1uNjRJWlB5cWFiRjJNSGwzbFdtM3JDQ1JyNXpFVEc3T2tTRjZKSUUyOWFGT0NBVWVtcWdV?oc=5</guid>
+      <pubDate>Tue, 29 Dec 2026 21:18:42 GMT</pubDate>
+      <description>NodeSeek 社区免费福利线报，点击查看原帖确认领取条件。 · 额度：免费福利</description>
+      <category>社区线索</category>
+    </item>
+    <item>
+      <title>XPeng CEO says humanoid robots could become more profitable than its cars</title>
+      <link>https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/</guid>
+      <pubDate>Tue, 29 Dec 2026 20:15:00 GMT</pubDate>
+      <description>XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years. · 额度：快讯</description>
+      <category>行业动态</category>
+    </item>
+    <item>
+      <title>Nvidia’s biggest startup bets since 2023, from AI labs to robots</title>
+      <link>https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/</guid>
+      <pubDate>Tue, 29 Dec 2026 16:05:00 GMT</pubDate>
+      <description>Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant&apos;s largest investments. · 额度：快讯</description>
+      <category>行业动态</category>
+    </item>
+    <item>
+      <title>Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong</title>
+      <link>https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/</link>
+      <guid isPermaLink="true">https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/</guid>
+      <pubDate>Tue, 29 Dec 2026 16:00:00 GMT</pubDate>
+      <description>The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeyp… · 额度：快讯</description>
+      <category>行业动态</category>
+    </item>
+    <item>
+      <title>AI will get cheaper to use, and pricier to build, in 2027</title>
+      <link>https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/</guid>
+      <pubDate>Tue, 29 Dec 2026 15:45:00 GMT</pubDate>
+      <description>AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets. · 额度：快讯</description>
+      <category>行业动态</category>
+    </item>
+    <item>
+      <title>60 of our biggest announcements in 2026</title>
+      <link>https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/</link>
+      <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/</guid>
+      <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
+      <description>&lt;img src=&quot;https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp&quot;&gt;A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemi… · 额度：快讯</description>
       <category>模型发布</category>
+    </item>
+    <item>
+      <title>The latest AI news we announced in December 2026</title>
+      <link>https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/</link>
+      <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/</guid>
+      <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
+      <description>&lt;img src=&quot;https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-mode.max-600x600.format-webp.webp&quot;&gt;Here are Google’s latest AI updates from December 2026 · 额度：快讯</description>
+      <category>行业动态</category>
+    </item>
+    <item>
+      <title>PlayStation has been training AI on your personal data for months</title>
+      <link>https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training</link>
+      <guid isPermaLink="true">https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training</guid>
+      <pubDate>Tue, 29 Dec 2026 13:57:14 GMT</pubDate>
+      <description>Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notificatio… · 额度：快讯</description>
+      <category>行业动态</category>
+    </item>
+    <item>
+      <title>A guide to Congress’ big plans for Big Tech</title>
+      <link>https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers</link>
+      <guid isPermaLink="true">https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers</guid>
+      <pubDate>Tue, 29 Dec 2026 13:00:00 GMT</pubDate>
+      <description>Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they&apos;ll get a chance to put those plans into action. The election was dominated by messaging about accountabi… · 额度：快讯</description>
+      <category>政策监管</category>
+    </item>
+    <item>
+      <title>Claude’s office suite is a logical step toward workplace slopification</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop</guid>
+      <pubDate>Tue, 29 Dec 2026 13:00:00 GMT</pubDate>
+      <description>Claude&apos;s version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? Bu… · 额度：快讯</description>
+      <category>行业动态</category>
+    </item>
+    <item>
+      <title>Anthropic removes Claude feature that silently scanned your devices</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</guid>
+      <pubDate>Tue, 29 Dec 2026 11:11:29 GMT</pubDate>
+      <description>Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users&apos; devices, following backlash that described the inspection feature as &quot;spyware.&quot; The un… · 额度：快讯</description>
+      <category>工具更新</category>
+    </item>
+    <item>
+      <title>周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系</title>
+      <link>https://www.qbitai.com/2026/12/520070.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/520070.html</guid>
+      <pubDate>Tue, 29 Dec 2026 09:43:52 GMT</pubDate>
+      <description>12月29日，360集团就近期发生的银企直联系统遭AI攻击事件举办媒体说明会 · 额度：快讯</description>
+      <category>行业动态</category>
+    </item>
+    <item>
+      <title>A社无底线！白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密</title>
+      <link>https://www.qbitai.com/2026/12/520049.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/520049.html</guid>
+      <pubDate>Tue, 29 Dec 2026 09:20:50 GMT</pubDate>
+      <description>连夜换上DeepSeek · 额度：快讯</description>
+      <category>模型发布</category>
+    </item>
+    <item>
+      <title>社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单</title>
+      <link>https://sspai.com/post/121846</link>
+      <guid isPermaLink="true">https://sspai.com/post/121846</guid>
+      <pubDate>Tue, 29 Dec 2026 09:03:00 GMT</pubDate>
+      <description>除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...查看全文 · 额度：快讯</description>
+      <category>工具更新</category>
+    </item>
+    <item>
+      <title>OpenAI 初代机器人负责人“倒戈”：端到端学习十年，不如让大模型替人写代码</title>
+      <link>https://www.qbitai.com/2026/12/520043.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/520043.html</guid>
+      <pubDate>Tue, 29 Dec 2026 07:58:20 GMT</pubDate>
+      <description>今天慢的，明天就会变快；今天贵的，明天就会变便宜。 · 额度：快讯</description>
+      <category>模型发布</category>
+    </item>
+    <item>
+      <title>GitHub Copilot Automations for JetBrains</title>
+      <link>https://www.producthunt.com/products/github-copilot</link>
+      <guid isPermaLink="true">https://www.producthunt.com/products/github-copilot</guid>
+      <pubDate>Tue, 29 Dec 2026 07:13:40 GMT</pubDate>
+      <description>Schedule recurring AI coding tasks in JetBrains IDEs Discussion | Link · 额度：快讯</description>
+      <category>行业动态</category>
+    </item>
+    <item>
+      <title>96GB 显存！摩尔线程发布新游戏显卡，但瞄准的还是 AI</title>
+      <link>https://www.ifanr.com/1705261?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign</link>
+      <guid isPermaLink="true">https://www.ifanr.com/1705261?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign</guid>
+      <pubDate>Tue, 29 Dec 2026 07:00:11 GMT</pubDate>
+      <description>国产算力的新家底#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。 · 额度：快讯</description>
+      <category>模型发布</category>
+    </item>
+    <item>
+      <title>视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重</title>
+      <link>https://www.qbitai.com/2026/12/520025.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/520025.html</guid>
+      <pubDate>Tue, 29 Dec 2026 06:47:36 GMT</pubDate>
+      <description>国产算力快速适配 · 额度：快讯</description>
+      <category>模型发布</category>
+    </item>
+    <item>
+      <title>用iPhone直接开发App，OpenAI新功能把Mac省了</title>
+      <link>https://www.qbitai.com/2026/12/520014.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/520014.html</guid>
+      <pubDate>Tue, 29 Dec 2026 04:56:02 GMT</pubDate>
+      <description>OpenAI又把编程门槛打下来了！ · 额度：快讯</description>
+      <category>工具更新</category>
+    </item>
+    <item>
+      <title>NVIDIA Open Computer Agent (NOCA)</title>
+      <link>https://www.producthunt.com/products/nvidia</link>
+      <guid isPermaLink="true">https://www.producthunt.com/products/nvidia</guid>
+      <pubDate>Tue, 29 Dec 2026 04:33:00 GMT</pubDate>
+      <description>Open-source AI agent for secure computer automation Discussion | Link · 额度：快讯</description>
+      <category>行业动态</category>
+    </item>
+    <item>
+      <title>当 AI 成为密码学「破壁人」，手机安全的底牌是什么？</title>
+      <link>https://www.ifanr.com/1704864?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign</link>
+      <guid isPermaLink="true">https://www.ifanr.com/1704864?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign</guid>
+      <pubDate>Tue, 29 Dec 2026 04:00:51 GMT</pubDate>
+      <description>全球密码体系加速迁移，移动终端该如何应对？#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。 · 额度：快讯</description>
+      <category>政策监管</category>
     </item>
     <item>
       <title>建议连夜卸载 Claude，这才叫 AI 安全</title>
@@ -86,246 +326,6 @@
       <pubDate>Tue, 29 Dec 2026 02:07:36 GMT</pubDate>
       <description>谁允许你偷偷检查我电脑了？？#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。 · 额度：快讯</description>
       <category>政策监管</category>
-    </item>
-    <item>
-      <title>[开发者活动] 🔥 邀请你完成新年作品 pirouter.ai 免费三天</title>
-      <link>https://www.v2ex.com/t/1268377</link>
-      <guid isPermaLink="true">https://www.v2ex.com/t/1268377</guid>
-      <pubDate>Tue, 29 Dec 2026 02:05:50 GMT</pubDate>
-      <description>## pirouter 的开发者活动又更新了 - 两款趁手的模型，陪你把想法做成作品 - GPT-6.2-Sol 完全免费 - GPT-6.3-Astra Tier2 用户完全免费 --- 活动页面：[https://pirouter.ai/zh/events/newyear](https://pirouter.ai/zh/events/newyear?utm_source=v2ex) ![邀请你完成新年作品 pirouter.ai… · 额度：免费福利</description>
-      <category>社区线索</category>
-    </item>
-    <item>
-      <title>早报｜影石拟自研卡口做微单相机/《王者荣耀》适配iPhone Duo/AI版《鬼灭之刃》电影遭下架</title>
-      <link>https://www.ifanr.com/1705017?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign</link>
-      <guid isPermaLink="true">https://www.ifanr.com/1705017?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign</guid>
-      <pubDate>Tue, 29 Dec 2026 00:41:46 GMT</pubDate>
-      <description>· 消息称英伟达重组 AI 芯片测试团队 · 追觅最高 6000 万美元贷款获批，仍待签约 · 小鹏成立芯片公司极睿智芯，首批合作瞄准 L4 级重载运输#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。 · 额度：快讯</description>
-      <category>行业动态</category>
-    </item>
-    <item>
-      <title>派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等</title>
-      <link>https://sspai.com/post/121835</link>
-      <guid isPermaLink="true">https://sspai.com/post/121835</guid>
-      <pubDate>Tue, 29 Dec 2026 00:26:12 GMT</pubDate>
-      <description>少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一日一技|用BetterTouchTo ...查看全文 · 额度：快讯</description>
-      <category>工具更新</category>
-    </item>
-    <item>
-      <title>AMD的Token工厂，刚注册免费额度蛮多的</title>
-      <link>https://news.google.com/rss/articles/CBMiUEFVX3lxTFBHaExSTDNMbDlEMUlCWURZY3JVaU1RQkxodnVTYWZTTEdOaHdvLUV0NFAtMDE4a2UyeGdacTNRbTZ5N3Awd0VHU1BVYUo4aW1I?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiUEFVX3lxTFBHaExSTDNMbDlEMUlCWURZY3JVaU1RQkxodnVTYWZTTEdOaHdvLUV0NFAtMDE4a2UyeGdacTNRbTZ5N3Awd0VHU1BVYUo4aW1I?oc=5</guid>
-      <pubDate>Mon, 28 Dec 2026 23:00:17 GMT</pubDate>
-      <description>NodeSeek 社区免费福利线报，点击查看原帖确认领取条件。 · 额度：免费福利</description>
-      <category>社区线索</category>
-    </item>
-    <item>
-      <title>AI’s gift to workers in 2027 could be more security holes to patch</title>
-      <link>https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/</guid>
-      <pubDate>Mon, 28 Dec 2026 22:30:28 GMT</pubDate>
-      <description>AI hasn&apos;t brought a job apocalypse yet, but it&apos;s squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats. · 额度：快讯</description>
-      <category>行业动态</category>
-    </item>
-    <item>
-      <title>Can a word-guessing game keep AI under control?</title>
-      <link>https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/</guid>
-      <pubDate>Mon, 28 Dec 2026 21:27:00 GMT</pubDate>
-      <description>Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it&apos;s not as simple as it sounds. · 额度：快讯</description>
-      <category>模型发布</category>
-    </item>
-    <item>
-      <title>When OpenAI ships your roadmap: 5 lessons for AI founders in 2027</title>
-      <link>https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/</guid>
-      <pubDate>Mon, 28 Dec 2026 20:33:01 GMT</pubDate>
-      <description>As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027. · 额度：快讯</description>
-      <category>行业动态</category>
-    </item>
-    <item>
-      <title>duet 送的 Claude pro 试用一周 3 个名额</title>
-      <link>https://www.v2ex.com/t/1268331</link>
-      <guid isPermaLink="true">https://www.v2ex.com/t/1268331</guid>
-      <pubDate>Mon, 28 Dec 2026 18:48:31 GMT</pubDate>
-      <description>https://claude.ai/referral/YQ9HGjX_-Q?s=duet&amp;e=android_settings 来源如图，今天刚看到的，有条件的网友可以领一下 · 额度：限时试用</description>
-      <category>社区线索</category>
-    </item>
-    <item>
-      <title>NodeSeek：模型公益帖子整合贴</title>
-      <link>https://www.nodeseek.com/post-1120613-1</link>
-      <guid isPermaLink="true">https://www.nodeseek.com/post-1120613-1</guid>
-      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
-      <description>社区用户整理的模型公益帖合集，包含地址与解锁条件。只适合围观和低成本测试，第三方站点可能跑路或看到你的请求内容。 · 额度：社区</description>
-      <category>社区线索</category>
-    </item>
-    <item>
-      <title>Linux.do：实测还能白嫖的免费 AI API / 额度合集</title>
-      <link>https://linux.do/t/topic/3322047</link>
-      <guid isPermaLink="true">https://linux.do/t/topic/3322047</guid>
-      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
-      <description>社区实测帖，汇总当前还能用的免费 AI API 与额度来源，包含 DeepSeek、GLM 等模型。帖子里的第三方站点仅作情报，不代表本站推荐。 · 额度：社区</description>
-      <category>社区线索</category>
-    </item>
-    <item>
-      <title>V2EX：AI 公益站 + 自动检测是否可用</title>
-      <link>https://www.v2ex.com/t/1266194</link>
-      <guid isPermaLink="true">https://www.v2ex.com/t/1266194</guid>
-      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
-      <description>社区帖子分享 AI 公益站清单与可用性检测思路，适合了解当前有哪些第三方站点在运行，但不要把它当成官方额度。 · 额度：社区</description>
-      <category>社区线索</category>
-    </item>
-    <item>
-      <title>Re-architecting GitHub’s DNS: Building a simpler, more resilient stack</title>
-      <link>https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/</link>
-      <guid isPermaLink="true">https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/</guid>
-      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
-      <description>When an internal DNS lookup failed at GitHub, identifying the root cause wasn&apos;t always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-archit… · 额度：快讯</description>
-      <category>行业动态</category>
-    </item>
-    <item>
-      <title>6 ways to stick to your 2027 resolutions with Search</title>
-      <link>https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/</link>
-      <guid isPermaLink="true">https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/</guid>
-      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
-      <description>&lt;img src=&quot;https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.max-600x600.format-webp.webp&quot;&gt;See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s res… · 额度：快讯</description>
-      <category>行业动态</category>
-    </item>
-    <item>
-      <title>Trump refuses to sign tougher AI export control bill — but will let it become law</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act</link>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act</guid>
-      <pubDate>Mon, 28 Dec 2026 15:13:10 GMT</pubDate>
-      <description>President Donald Trump says he won&apos;t sign an export control bill limiting China&apos;s access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes… · 额度：快讯</description>
-      <category>政策监管</category>
-    </item>
-    <item>
-      <title>英伟达的 1240 亿参数大模型 API 可以免费用了，刚实测注册成功</title>
-      <link>https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jODZ6bmVDdTVHN3Fiam9lak53MWRFZ28yOU9zQTRjeW1KZF9xalAtbkY2UlZrZmZVNktwZmd0c3pBcndrdUJNTGNxOW5tU2J1?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jODZ6bmVDdTVHN3Fiam9lak53MWRFZ28yOU9zQTRjeW1KZF9xalAtbkY2UlZrZmZVNktwZmd0c3pBcndrdUJNTGNxOW5tU2J1?oc=5</guid>
-      <pubDate>Mon, 28 Dec 2026 14:36:26 GMT</pubDate>
-      <description>NodeSeek 社区免费福利线报，点击查看原帖确认领取条件。 · 额度：免费福利</description>
-      <category>社区线索</category>
-    </item>
-    <item>
-      <title>2026 was the year that AI changed security forever</title>
-      <link>https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/</link>
-      <guid isPermaLink="true">https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/</guid>
-      <pubDate>Mon, 28 Dec 2026 13:00:38 GMT</pubDate>
-      <description>The good, the bad, and the hype of AI&apos;s role in today&apos;s security regimens. · 额度：快讯</description>
-      <category>行业动态</category>
-    </item>
-    <item>
-      <title>I’m ready to hand my inbox over to AI</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents</link>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents</guid>
-      <pubDate>Mon, 28 Dec 2026 13:00:00 GMT</pubDate>
-      <description>I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I&apos;m signed right back up. Managing an inbox is a cho… · 额度：快讯</description>
-      <category>行业动态</category>
-    </item>
-    <item>
-      <title>🇩🇪 德国 Vodafone × Google AI Pro +Youtobe Premium特惠：免费领取2 个月Google AI Pro Paid Plan 留档</title>
-      <link>https://news.google.com/rss/articles/CBMiUEFVX3lxTE5KQVhNalA2UXR1dVZ2bnVYd0QzVkFnak1mM2lkMHhRN0RfckRrQjJvODczRVh0Z1hUXy1adEw2em1hYTRjRi1LZloxTGhsMEJK?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiUEFVX3lxTE5KQVhNalA2UXR1dVZ2bnVYd0QzVkFnak1mM2lkMHhRN0RfckRrQjJvODczRVh0Z1hUXy1adEw2em1hYTRjRi1LZloxTGhsMEJK?oc=5</guid>
-      <pubDate>Mon, 28 Dec 2026 12:54:13 GMT</pubDate>
-      <description>NodeSeek 社区免费福利线报，点击查看原帖确认领取条件。 · 额度：免费 2个月</description>
-      <category>社区线索</category>
-    </item>
-    <item>
-      <title>treg 每天350次免费API调用：工具版OpenRouter，一个token调4600+接口</title>
-      <link>https://news.google.com/rss/articles/CBMiUEFVX3lxTE43ZXlxYm5XV0tHNXU1aXp4STg0WGZwajBTaTgyNTZrSEdPbnNKcms3cnFoaVB3LS1ZZmZqVkZ0ZzUzNmc2NkRlRnVHOUZHdU9j?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiUEFVX3lxTE43ZXlxYm5XV0tHNXU1aXp4STg0WGZwajBTaTgyNTZrSEdPbnNKcms3cnFoaVB3LS1ZZmZqVkZ0ZzUzNmc2NkRlRnVHOUZHdU9j?oc=5</guid>
-      <pubDate>Mon, 28 Dec 2026 12:52:07 GMT</pubDate>
-      <description>NodeSeek 社区免费福利线报，点击查看原帖确认领取条件。 · 额度：免费福利</description>
-      <category>社区线索</category>
-    </item>
-    <item>
-      <title>英伟达免费API，邮箱注册就能领</title>
-      <link>https://news.google.com/rss/articles/CBMiR0FVX3lxTE5xUmF6Nzl2ek9NQjhNMXFIS2R3SGsyMGVmeXJlUlBUTzY1NkJkOXZTYXFlUlEydnBJV2hUdWpOQmJNT25KVXpv?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiR0FVX3lxTE5xUmF6Nzl2ek9NQjhNMXFIS2R3SGsyMGVmeXJlUlBUTzY1NkJkOXZTYXFlUlEydnBJV2hUdWpOQmJNT25KVXpv?oc=5</guid>
-      <pubDate>Mon, 28 Dec 2026 12:38:00 GMT</pubDate>
-      <description>LINUX DO 社区免费福利线报，点击查看原帖确认领取条件。 · 额度：免费福利</description>
-      <category>社区线索</category>
-    </item>
-    <item>
-      <title>The year AI broke our faith in the written world</title>
-      <link>https://www.theverge.com/tech/1062023/pangram-ai-writing-2026</link>
-      <guid isPermaLink="true">https://www.theverge.com/tech/1062023/pangram-ai-writing-2026</guid>
-      <pubDate>Mon, 28 Dec 2026 12:30:00 GMT</pubDate>
-      <description>AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you&apos;ve never heard of, and magazines you have. Publishers are pulling books whose authors have been… · 额度：快讯</description>
-      <category>研究前沿</category>
-    </item>
-    <item>
-      <title>The AI race to where?</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win</link>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win</guid>
-      <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Whatever it is we&apos;re trying to achieve with AI, it feels like we&apos;re not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of… · 额度：快讯</description>
-      <category>行业动态</category>
-    </item>
-    <item>
-      <title>一手实测 Claude Opus 5.6，我让它拍了一条史上「AI 味」最冲的视频</title>
-      <link>https://www.ifanr.com/1704965?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign</link>
-      <guid isPermaLink="true">https://www.ifanr.com/1704965?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign</guid>
-      <pubDate>Mon, 28 Dec 2026 11:50:33 GMT</pubDate>
-      <description>我们让 Opus 5.6 拍一条全网最有 AI 味的视频，它挑了一把十二块钱的红色塑料凳。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。 · 额度：快讯</description>
-      <category>行业动态</category>
-    </item>
-    <item>
-      <title>德国 Vodafone 免费领取两个月Google AI Pro（5TB），可开通即退订，附赠YouTube Premium 羊毛</title>
-      <link>https://news.google.com/rss/articles/CBMiUEFVX3lxTE9qdXpHYzV1OHpXVGVTZy1nN3psZ05Sb1ZzQWV1WnpWdnM4MkFxT3FBelRlV19wWWZTX0tJTmlYY1ViRHRqMGYxajhSNVRGSGZN?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiUEFVX3lxTE9qdXpHYzV1OHpXVGVTZy1nN3psZ05Sb1ZzQWV1WnpWdnM4MkFxT3FBelRlV19wWWZTX0tJTmlYY1ViRHRqMGYxajhSNVRGSGZN?oc=5</guid>
-      <pubDate>Mon, 28 Dec 2026 09:24:30 GMT</pubDate>
-      <description>NodeSeek 社区免费福利线报，点击查看原帖确认领取条件。 · 额度：免费福利</description>
-      <category>社区线索</category>
-    </item>
-    <item>
-      <title>分享一个gpt plus 0刀试用优惠码</title>
-      <link>https://news.google.com/rss/articles/CBMiR0FVX3lxTFBKaVpSM3Mxdm5VVlNMdkNDTlJoSExLeVM1UlIxSFVETGxQNC1aQ180Q0lVVWdfSk42U1doSDdRTTliMng5YV9F?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiR0FVX3lxTFBKaVpSM3Mxdm5VVlNMdkNDTlJoSExLeVM1UlIxSFVETGxQNC1aQ180Q0lVVWdfSk42U1doSDdRTTliMng5YV9F?oc=5</guid>
-      <pubDate>Mon, 28 Dec 2026 08:56:50 GMT</pubDate>
-      <description>LINUX DO 社区免费福利线报，点击查看原帖确认领取条件。 · 额度：优惠码</description>
-      <category>社区线索</category>
-    </item>
-    <item>
-      <title>ai号弄了几个，白嫖的花钱的都弄了，但现在却没有啥项目做了</title>
-      <link>https://news.google.com/rss/articles/CBMiUEFVX3lxTE5hbzdBQlBOV2dsTTVWSF9GZHBORV9UN0lZcW1mZi1ES0M1cFlES0U1Z2ZnMDVra0szSTdKc0RKMTRsVVhCcE4yRFljTFNSaUJT?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiUEFVX3lxTE5hbzdBQlBOV2dsTTVWSF9GZHBORV9UN0lZcW1mZi1ES0M1cFlES0U1Z2ZnMDVra0szSTdKc0RKMTRsVVhCcE4yRFljTFNSaUJT?oc=5</guid>
-      <pubDate>Mon, 28 Dec 2026 07:51:13 GMT</pubDate>
-      <description>NodeSeek 社区免费福利线报，点击查看原帖确认领取条件。 · 额度：免费福利</description>
-      <category>社区线索</category>
-    </item>
-    <item>
-      <title>突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答</title>
-      <link>https://www.qbitai.com/2026/12/519945.html</link>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519945.html</guid>
-      <pubDate>Mon, 28 Dec 2026 07:32:44 GMT</pubDate>
-      <description>巨头集体拉闸 · 额度：快讯</description>
-      <category>行业动态</category>
-    </item>
-    <item>
-      <title>openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本</title>
-      <link>https://www.qbitai.com/2026/12/519915.html</link>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519915.html</guid>
-      <pubDate>Mon, 28 Dec 2026 07:02:16 GMT</pubDate>
-      <description>成本节省率最高达66.5% · 额度：快讯</description>
-      <category>模型发布</category>
-    </item>
-    <item>
-      <title>MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务</title>
-      <link>https://www.qbitai.com/2026/12/519897.html</link>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519897.html</guid>
-      <pubDate>Mon, 28 Dec 2026 05:51:57 GMT</pubDate>
-      <description>通过一条可以持续数月的主对话，最多同时推进20项独立任务。 · 额度：快讯</description>
-      <category>行业动态</category>
-    </item>
-    <item>
-      <title>360首次起底“打金”攻击，发布金融行业专项AI安全防护方案</title>
-      <link>https://www.qbitai.com/2026/12/519893.html</link>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519893.html</guid>
-      <pubDate>Mon, 28 Dec 2026 03:59:39 GMT</pubDate>
-      <description>企业发现攻击、判断影响和启动应急处置的时间窗口被大幅压缩。 · 额度：快讯</description>
-      <category>模型发布</category>
     </item>
   </channel>
 </rss>
