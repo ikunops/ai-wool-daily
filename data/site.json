@@ -8,9 +8,9 @@
     "pagesUrl": "https://ikunops.github.io/ai-wool-daily/",
     "timezone": "Asia/Shanghai",
     "refreshIntervalMinutes": 60,
-    "generatedAt": "2026-12-30T20:27:48.541Z",
-    "updatedAt": "2026-12-30T20:27:48.541Z",
-    "updatedLabel": "2026-12-31 04:27",
+    "generatedAt": "2026-12-30T20:28:39.142Z",
+    "updatedAt": "2026-12-30T20:28:39.142Z",
+    "updatedLabel": "2026-12-31 04:28",
     "nextUpdateAt": "2026-12-30T21:00:00.000Z",
     "nextUpdateLabel": "2026-12-31 05:00",
     "edition": "2026.12.31",
@@ -32,114 +32,6 @@
     }
   },
   "featured": [
-    {
-      "id": "community-25389a742c51",
-      "type": "community",
-      "category": "community",
-      "categoryLabel": "社区线索",
-      "title": "Jonny（X最真诚的人） on X: \" 卧槽！原来谷歌免费 API ...",
-      "summary": "原来谷歌免费 API 额度这么多 每天 10000 次免费额度，还有 Gemini Helium 等模型随便用 不少开发者还在纠结测试项目要烧多少 Token，结果 Google AI Studio 登录就送一套现成免费调用权，连卡都不用绑 看完这一长串免费名单，那些动不动先充值才能试跑的接口突然就不 ...",
-      "value": "免费福利",
-      "valueNote": "社区线报 · 自辨风险",
-      "region": "cn",
-      "tags": [
-        "社区线索",
-        "第三方"
-      ],
-      "eligibility": [],
-      "deadline": null,
-      "url": "https://x.com/Jonnyhlkw/status/2137352834873958478",
-      "officialUrl": null,
-      "source": "X · Bing 搜索",
-      "sourceName": "Bing",
-      "sourceDetail": "X · Bing 搜索",
-      "contextHint": "site:nodeseek.com 免费 API 额度",
-      "sourceType": "community",
-      "verified": false,
-      "verifiedAt": null,
-      "featured": null,
-      "risk": "high",
-      "score": 38,
-      "steps": [],
-      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-30T20:27:46.101Z",
-      "discoveredAt": "2026-12-30T20:27:46.101Z",
-      "curated": false,
-      "firstSeenAt": "2026-12-30T20:27:46.101Z",
-      "firstSeenLabel": "2026-12-31 04:27"
-    },
-    {
-      "id": "community-3b8de6e2b5b2",
-      "type": "community",
-      "category": "community",
-      "categoryLabel": "社区线索",
-      "title": "宝玉 on X: \"【领取方法】 1. 在 ChatGPT 账单中领取您的 API ...",
-      "summary": "ChatGPT Pro 和 Business 订阅即日起每月送最高 500 美元 API 额度，不另收费，Plus 没有 OpenAI 10 月 28 日宣布，付费的 ChatGPT Pro 和 Business 订阅用户，每月可以免费领一笔 API 额度，最多 500 美元。",
-      "value": "免费福利",
-      "valueNote": "社区线报 · 自辨风险",
-      "region": "cn",
-      "tags": [
-        "社区线索",
-        "第三方"
-      ],
-      "eligibility": [],
-      "deadline": null,
-      "url": "https://x.com/dotey/status/2115610195053220343",
-      "officialUrl": null,
-      "source": "X · Bing 搜索",
-      "sourceName": "Bing",
-      "sourceDetail": "X · Bing 搜索",
-      "contextHint": "site:nodeseek.com 免费 API 额度",
-      "sourceType": "community",
-      "verified": false,
-      "verifiedAt": null,
-      "featured": null,
-      "risk": "high",
-      "score": 38,
-      "steps": [],
-      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-30T20:27:46.101Z",
-      "discoveredAt": "2026-12-30T20:27:46.101Z",
-      "curated": false,
-      "firstSeenAt": "2026-12-30T20:27:46.101Z",
-      "firstSeenLabel": "2026-12-31 04:27"
-    },
-    {
-      "id": "community-4fa50aa81830",
-      "type": "community",
-      "category": "community",
-      "categoryLabel": "社区线索",
-      "title": "陆子冶 on X: \"别再给 AI API 充钱了，这 6 家免费额度够个人 ...",
-      "summary": "别再给 AI API 充钱了，这 6 家免费额度够个人用了 我把 12 月 24 日核实过的免费档筛了一遍，只留免绑卡、长期有效的： 1️⃣ 智谱 GLM Flash：多款模型直接标免费，200K 上下文，国内直连 2️⃣ Gemini Flash-Lite：每天 500 次免费，太平洋时间零点重置 3️⃣ Groq：主力模型每天 20 万 token，不用绑卡，速度极快 4️⃣ OpenRouter :free 模型：每天 50 次…",
-      "value": "免费福利",
-      "valueNote": "社区线报 · 自辨风险",
-      "region": "cn",
-      "tags": [
-        "社区线索",
-        "第三方"
-      ],
-      "eligibility": [],
-      "deadline": null,
-      "url": "https://x.com/nacesea/status/2136381668533342573",
-      "officialUrl": null,
-      "source": "X · Bing 搜索",
-      "sourceName": "Bing",
-      "sourceDetail": "X · Bing 搜索",
-      "contextHint": "site:nodeseek.com 免费 API 额度",
-      "sourceType": "community",
-      "verified": false,
-      "verifiedAt": null,
-      "featured": null,
-      "risk": "high",
-      "score": 38,
-      "steps": [],
-      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-30T20:27:46.101Z",
-      "discoveredAt": "2026-12-30T20:27:46.101Z",
-      "curated": false,
-      "firstSeenAt": "2026-12-30T20:27:46.101Z",
-      "firstSeenLabel": "2026-12-31 04:27"
-    },
     {
       "id": "community-78b753e3b36a",
       "type": "community",
@@ -170,11 +62,11 @@
       "score": 38,
       "steps": [],
       "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-30T20:27:46.101Z",
-      "discoveredAt": "2026-12-30T20:27:46.101Z",
+      "publishedAt": "2026-12-30T20:28:37.653Z",
+      "discoveredAt": "2026-12-30T20:28:37.653Z",
       "curated": false,
-      "firstSeenAt": "2026-12-30T20:27:46.101Z",
-      "firstSeenLabel": "2026-12-31 04:27"
+      "firstSeenAt": "2026-12-30T20:28:37.653Z",
+      "firstSeenLabel": "2026-12-31 04:28"
     },
     {
       "id": "community-795670eccd5e",
@@ -206,47 +98,11 @@
       "score": 38,
       "steps": [],
       "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-30T20:27:46.101Z",
-      "discoveredAt": "2026-12-30T20:27:46.101Z",
+      "publishedAt": "2026-12-30T20:28:37.653Z",
+      "discoveredAt": "2026-12-30T20:28:37.653Z",
       "curated": false,
-      "firstSeenAt": "2026-12-30T20:27:46.101Z",
-      "firstSeenLabel": "2026-12-31 04:27"
-    },
-    {
-      "id": "community-d55fefe46154",
-      "type": "community",
-      "category": "community",
-      "categoryLabel": "社区线索",
-      "title": "RUBY红颜 on X: \"这种“拿对话换无限额度”的免费 API，最大的 ...",
-      "summary": "这种“拿对话换无限额度”的免费 API，最大的坑从来不是额度缩水，而是所谓“脱敏”兜不住代码里的业务上下文和误贴进去的密钥。 真想薅这波免费额度，建议只拿它跑公开算法题、一次性脚手架或独立测试沙盒，绝对别直接挂公司仓库和带 .env 的本地项目。",
-      "value": "免费福利",
-      "valueNote": "社区线报 · 自辨风险",
-      "region": "cn",
-      "tags": [
-        "社区线索",
-        "第三方"
-      ],
-      "eligibility": [],
-      "deadline": null,
-      "url": "https://x.com/xiaojiu367688/status/2136401312585527389",
-      "officialUrl": null,
-      "source": "X · Bing 搜索",
-      "sourceName": "Bing",
-      "sourceDetail": "X · Bing 搜索",
-      "contextHint": "site:nodeseek.com 免费 API 额度",
-      "sourceType": "community",
-      "verified": false,
-      "verifiedAt": null,
-      "featured": null,
-      "risk": "high",
-      "score": 38,
-      "steps": [],
-      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-30T20:27:46.101Z",
-      "discoveredAt": "2026-12-30T20:27:46.101Z",
-      "curated": false,
-      "firstSeenAt": "2026-12-30T20:27:46.101Z",
-      "firstSeenLabel": "2026-12-31 04:27"
+      "firstSeenAt": "2026-12-30T20:28:37.653Z",
+      "firstSeenLabel": "2026-12-31 04:28"
     },
     {
       "id": "community-239fad9a30e1",
@@ -278,19 +134,19 @@
       "score": 38,
       "steps": [],
       "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-30T20:27:46.100Z",
-      "discoveredAt": "2026-12-30T20:27:46.101Z",
+      "publishedAt": "2026-12-30T20:28:37.652Z",
+      "discoveredAt": "2026-12-30T20:28:37.652Z",
       "curated": false,
-      "firstSeenAt": "2026-12-30T20:27:46.101Z",
-      "firstSeenLabel": "2026-12-31 04:27"
+      "firstSeenAt": "2026-12-30T20:28:37.652Z",
+      "firstSeenLabel": "2026-12-31 04:28"
     },
     {
-      "id": "community-d5ed1bbf6574",
+      "id": "community-25389a742c51",
       "type": "community",
-      "category": "free_quota",
-      "categoryLabel": "免费额度",
-      "title": "暴富财阀 on X: \"卧槽！！！Lightning AI 直接送免费云电脑了 ...",
-      "summary": "配置相当可以： * 4 核 CPU + 15GB 内存，运行在 Google Cloud（GCP） * 331GB 可用硬盘，免费档持久存储至少 50GB * 自带 VS Code 和终端，开箱即用 领取方式也简单： 1. 用 Google 或 GitHub 登录 2. 点击 Start a Studio 3. 选择 Free → Default（CPU） 4. 等待云电脑启动，直接开干！",
+      "category": "community",
+      "categoryLabel": "社区线索",
+      "title": "Jonny（X最真诚的人） on X: \" 卧槽！原来谷歌免费 API ...",
+      "summary": "原来谷歌免费 API 额度这么多 每天 10000 次免费额度，还有 Gemini Helium 等模型随便用 不少开发者还在纠结测试项目要烧多少 Token，结果 Google AI Studio 登录就送一套现成免费调用权，连卡都不用绑 看完这一长串免费名单，那些动不动先充值才能试跑的接口突然就不 ...",
       "value": "免费福利",
       "valueNote": "社区线报 · 自辨风险",
       "region": "cn",
@@ -300,12 +156,12 @@
       ],
       "eligibility": [],
       "deadline": null,
-      "url": "https://x.com/syexiansheng/status/2135953110451331153",
+      "url": "https://x.com/Jonnyhlkw/status/2137352834873958478",
       "officialUrl": null,
       "source": "X · Bing 搜索",
       "sourceName": "Bing",
       "sourceDetail": "X · Bing 搜索",
-      "contextHint": "免费 API 额度 领取 AI",
+      "contextHint": "site:nodeseek.com 免费 API 额度",
       "sourceType": "community",
       "verified": false,
       "verifiedAt": null,
@@ -314,11 +170,119 @@
       "score": 38,
       "steps": [],
       "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-30T20:27:45.873Z",
-      "discoveredAt": "2026-12-30T20:27:45.873Z",
+      "publishedAt": "2026-12-30T20:28:37.652Z",
+      "discoveredAt": "2026-12-30T20:28:37.652Z",
       "curated": false,
-      "firstSeenAt": "2026-12-30T20:27:45.873Z",
-      "firstSeenLabel": "2026-12-31 04:27"
+      "firstSeenAt": "2026-12-30T20:28:37.652Z",
+      "firstSeenLabel": "2026-12-31 04:28"
+    },
+    {
+      "id": "community-3b8de6e2b5b2",
+      "type": "community",
+      "category": "community",
+      "categoryLabel": "社区线索",
+      "title": "宝玉 on X: \"【领取方法】 1. 在 ChatGPT 账单中领取您的 API ...",
+      "summary": "ChatGPT Pro 和 Business 订阅即日起每月送最高 500 美元 API 额度，不另收费，Plus 没有 OpenAI 10 月 28 日宣布，付费的 ChatGPT Pro 和 Business 订阅用户，每月可以免费领一笔 API 额度，最多 500 美元。",
+      "value": "免费福利",
+      "valueNote": "社区线报 · 自辨风险",
+      "region": "cn",
+      "tags": [
+        "社区线索",
+        "第三方"
+      ],
+      "eligibility": [],
+      "deadline": null,
+      "url": "https://x.com/dotey/status/2115610195053220343",
+      "officialUrl": null,
+      "source": "X · Bing 搜索",
+      "sourceName": "Bing",
+      "sourceDetail": "X · Bing 搜索",
+      "contextHint": "site:nodeseek.com 免费 API 额度",
+      "sourceType": "community",
+      "verified": false,
+      "verifiedAt": null,
+      "featured": null,
+      "risk": "high",
+      "score": 38,
+      "steps": [],
+      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
+      "publishedAt": "2026-12-30T20:28:37.652Z",
+      "discoveredAt": "2026-12-30T20:28:37.652Z",
+      "curated": false,
+      "firstSeenAt": "2026-12-30T20:28:37.652Z",
+      "firstSeenLabel": "2026-12-31 04:28"
+    },
+    {
+      "id": "community-4fa50aa81830",
+      "type": "community",
+      "category": "community",
+      "categoryLabel": "社区线索",
+      "title": "陆子冶 on X: \"别再给 AI API 充钱了，这 6 家免费额度够个人 ...",
+      "summary": "别再给 AI API 充钱了，这 6 家免费额度够个人用了 我把 12 月 24 日核实过的免费档筛了一遍，只留免绑卡、长期有效的： 1️⃣ 智谱 GLM Flash：多款模型直接标免费，200K 上下文，国内直连 2️⃣ Gemini Flash-Lite：每天 500 次免费，太平洋时间零点重置 3️⃣ Groq：主力模型每天 20 万 token，不用绑卡，速度极快 4️⃣ OpenRouter :free 模型：每天 50 次…",
+      "value": "免费福利",
+      "valueNote": "社区线报 · 自辨风险",
+      "region": "cn",
+      "tags": [
+        "社区线索",
+        "第三方"
+      ],
+      "eligibility": [],
+      "deadline": null,
+      "url": "https://x.com/nacesea/status/2136381668533342573",
+      "officialUrl": null,
+      "source": "X · Bing 搜索",
+      "sourceName": "Bing",
+      "sourceDetail": "X · Bing 搜索",
+      "contextHint": "site:nodeseek.com 免费 API 额度",
+      "sourceType": "community",
+      "verified": false,
+      "verifiedAt": null,
+      "featured": null,
+      "risk": "high",
+      "score": 38,
+      "steps": [],
+      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
+      "publishedAt": "2026-12-30T20:28:37.652Z",
+      "discoveredAt": "2026-12-30T20:28:37.652Z",
+      "curated": false,
+      "firstSeenAt": "2026-12-30T20:28:37.652Z",
+      "firstSeenLabel": "2026-12-31 04:28"
+    },
+    {
+      "id": "community-d55fefe46154",
+      "type": "community",
+      "category": "community",
+      "categoryLabel": "社区线索",
+      "title": "RUBY红颜 on X: \"这种“拿对话换无限额度”的免费 API，最大的 ...",
+      "summary": "这种“拿对话换无限额度”的免费 API，最大的坑从来不是额度缩水，而是所谓“脱敏”兜不住代码里的业务上下文和误贴进去的密钥。 真想薅这波免费额度，建议只拿它跑公开算法题、一次性脚手架或独立测试沙盒，绝对别直接挂公司仓库和带 .env 的本地项目。",
+      "value": "免费福利",
+      "valueNote": "社区线报 · 自辨风险",
+      "region": "cn",
+      "tags": [
+        "社区线索",
+        "第三方"
+      ],
+      "eligibility": [],
+      "deadline": null,
+      "url": "https://x.com/xiaojiu367688/status/2136401312585527389",
+      "officialUrl": null,
+      "source": "X · Bing 搜索",
+      "sourceName": "Bing",
+      "sourceDetail": "X · Bing 搜索",
+      "contextHint": "site:nodeseek.com 免费 API 额度",
+      "sourceType": "community",
+      "verified": false,
+      "verifiedAt": null,
+      "featured": null,
+      "risk": "high",
+      "score": 38,
+      "steps": [],
+      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
+      "publishedAt": "2026-12-30T20:28:37.652Z",
+      "discoveredAt": "2026-12-30T20:28:37.652Z",
+      "curated": false,
+      "firstSeenAt": "2026-12-30T20:28:37.652Z",
+      "firstSeenLabel": "2026-12-31 04:28"
     },
     {
       "id": "community-1840ac6ba48a",
@@ -350,11 +314,47 @@
       "score": 38,
       "steps": [],
       "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-30T20:27:45.872Z",
-      "discoveredAt": "2026-12-30T20:27:45.872Z",
+      "publishedAt": "2026-12-30T20:28:37.289Z",
+      "discoveredAt": "2026-12-30T20:28:37.289Z",
       "curated": false,
-      "firstSeenAt": "2026-12-30T20:27:45.872Z",
-      "firstSeenLabel": "2026-12-31 04:27"
+      "firstSeenAt": "2026-12-30T20:28:37.289Z",
+      "firstSeenLabel": "2026-12-31 04:28"
+    },
+    {
+      "id": "community-d5ed1bbf6574",
+      "type": "community",
+      "category": "free_quota",
+      "categoryLabel": "免费额度",
+      "title": "暴富财阀 on X: \"卧槽！！！Lightning AI 直接送免费云电脑了 ...",
+      "summary": "配置相当可以： * 4 核 CPU + 15GB 内存，运行在 Google Cloud（GCP） * 331GB 可用硬盘，免费档持久存储至少 50GB * 自带 VS Code 和终端，开箱即用 领取方式也简单： 1. 用 Google 或 GitHub 登录 2. 点击 Start a Studio 3. 选择 Free → Default（CPU） 4. 等待云电脑启动，直接开干！",
+      "value": "免费福利",
+      "valueNote": "社区线报 · 自辨风险",
+      "region": "cn",
+      "tags": [
+        "社区线索",
+        "第三方"
+      ],
+      "eligibility": [],
+      "deadline": null,
+      "url": "https://x.com/syexiansheng/status/2135953110451331153",
+      "officialUrl": null,
+      "source": "X · Bing 搜索",
+      "sourceName": "Bing",
+      "sourceDetail": "X · Bing 搜索",
+      "contextHint": "免费 API 额度 领取 AI",
+      "sourceType": "community",
+      "verified": false,
+      "verifiedAt": null,
+      "featured": null,
+      "risk": "high",
+      "score": 38,
+      "steps": [],
+      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
+      "publishedAt": "2026-12-30T20:28:37.289Z",
+      "discoveredAt": "2026-12-30T20:28:37.289Z",
+      "curated": false,
+      "firstSeenAt": "2026-12-30T20:28:37.289Z",
+      "firstSeenLabel": "2026-12-31 04:28"
     },
     {
       "id": "offer-6c7cd18bc457",
@@ -387,10 +387,10 @@
       "steps": [],
       "warning": "自动抓取的优惠线索，领取前请以官方页面为准。",
       "publishedAt": "2026-12-30T19:31:39.000Z",
-      "discoveredAt": "2026-12-30T20:27:40.148Z",
+      "discoveredAt": "2026-12-30T20:28:31.382Z",
       "curated": false,
-      "firstSeenAt": "2026-12-30T20:27:40.148Z",
-      "firstSeenLabel": "2026-12-31 04:27"
+      "firstSeenAt": "2026-12-30T20:28:31.382Z",
+      "firstSeenLabel": "2026-12-31 04:28"
     },
     {
       "id": "offer-28240d6f2262",
@@ -783,10 +783,10 @@
       "steps": [],
       "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
       "publishedAt": "2026-12-27T13:28:46.000Z",
-      "discoveredAt": "2026-12-30T20:27:41.081Z",
+      "discoveredAt": "2026-12-30T20:28:32.180Z",
       "curated": false,
-      "firstSeenAt": "2026-12-30T20:27:41.081Z",
-      "firstSeenLabel": "2026-12-31 04:27"
+      "firstSeenAt": "2026-12-30T20:28:32.180Z",
+      "firstSeenLabel": "2026-12-31 04:28"
     },
     {
       "id": "community-babfd38898f3",
@@ -899,114 +899,6 @@
   ],
   "latest": [
     {
-      "id": "community-25389a742c51",
-      "type": "community",
-      "category": "community",
-      "categoryLabel": "社区线索",
-      "title": "Jonny（X最真诚的人） on X: \" 卧槽！原来谷歌免费 API ...",
-      "summary": "原来谷歌免费 API 额度这么多 每天 10000 次免费额度，还有 Gemini Helium 等模型随便用 不少开发者还在纠结测试项目要烧多少 Token，结果 Google AI Studio 登录就送一套现成免费调用权，连卡都不用绑 看完这一长串免费名单，那些动不动先充值才能试跑的接口突然就不 ...",
-      "value": "免费福利",
-      "valueNote": "社区线报 · 自辨风险",
-      "region": "cn",
-      "tags": [
-        "社区线索",
-        "第三方"
-      ],
-      "eligibility": [],
-      "deadline": null,
-      "url": "https://x.com/Jonnyhlkw/status/2137352834873958478",
-      "officialUrl": null,
-      "source": "X · Bing 搜索",
-      "sourceName": "Bing",
-      "sourceDetail": "X · Bing 搜索",
-      "contextHint": "site:nodeseek.com 免费 API 额度",
-      "sourceType": "community",
-      "verified": false,
-      "verifiedAt": null,
-      "featured": null,
-      "risk": "high",
-      "score": 38,
-      "steps": [],
-      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-30T20:27:46.101Z",
-      "discoveredAt": "2026-12-30T20:27:46.101Z",
-      "curated": false,
-      "firstSeenAt": "2026-12-30T20:27:46.101Z",
-      "firstSeenLabel": "2026-12-31 04:27"
-    },
-    {
-      "id": "community-3b8de6e2b5b2",
-      "type": "community",
-      "category": "community",
-      "categoryLabel": "社区线索",
-      "title": "宝玉 on X: \"【领取方法】 1. 在 ChatGPT 账单中领取您的 API ...",
-      "summary": "ChatGPT Pro 和 Business 订阅即日起每月送最高 500 美元 API 额度，不另收费，Plus 没有 OpenAI 10 月 28 日宣布，付费的 ChatGPT Pro 和 Business 订阅用户，每月可以免费领一笔 API 额度，最多 500 美元。",
-      "value": "免费福利",
-      "valueNote": "社区线报 · 自辨风险",
-      "region": "cn",
-      "tags": [
-        "社区线索",
-        "第三方"
-      ],
-      "eligibility": [],
-      "deadline": null,
-      "url": "https://x.com/dotey/status/2115610195053220343",
-      "officialUrl": null,
-      "source": "X · Bing 搜索",
-      "sourceName": "Bing",
-      "sourceDetail": "X · Bing 搜索",
-      "contextHint": "site:nodeseek.com 免费 API 额度",
-      "sourceType": "community",
-      "verified": false,
-      "verifiedAt": null,
-      "featured": null,
-      "risk": "high",
-      "score": 38,
-      "steps": [],
-      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-30T20:27:46.101Z",
-      "discoveredAt": "2026-12-30T20:27:46.101Z",
-      "curated": false,
-      "firstSeenAt": "2026-12-30T20:27:46.101Z",
-      "firstSeenLabel": "2026-12-31 04:27"
-    },
-    {
-      "id": "community-4fa50aa81830",
-      "type": "community",
-      "category": "community",
-      "categoryLabel": "社区线索",
-      "title": "陆子冶 on X: \"别再给 AI API 充钱了，这 6 家免费额度够个人 ...",
-      "summary": "别再给 AI API 充钱了，这 6 家免费额度够个人用了 我把 12 月 24 日核实过的免费档筛了一遍，只留免绑卡、长期有效的： 1️⃣ 智谱 GLM Flash：多款模型直接标免费，200K 上下文，国内直连 2️⃣ Gemini Flash-Lite：每天 500 次免费，太平洋时间零点重置 3️⃣ Groq：主力模型每天 20 万 token，不用绑卡，速度极快 4️⃣ OpenRouter :free 模型：每天 50 次…",
-      "value": "免费福利",
-      "valueNote": "社区线报 · 自辨风险",
-      "region": "cn",
-      "tags": [
-        "社区线索",
-        "第三方"
-      ],
-      "eligibility": [],
-      "deadline": null,
-      "url": "https://x.com/nacesea/status/2136381668533342573",
-      "officialUrl": null,
-      "source": "X · Bing 搜索",
-      "sourceName": "Bing",
-      "sourceDetail": "X · Bing 搜索",
-      "contextHint": "site:nodeseek.com 免费 API 额度",
-      "sourceType": "community",
-      "verified": false,
-      "verifiedAt": null,
-      "featured": null,
-      "risk": "high",
-      "score": 38,
-      "steps": [],
-      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-30T20:27:46.101Z",
-      "discoveredAt": "2026-12-30T20:27:46.101Z",
-      "curated": false,
-      "firstSeenAt": "2026-12-30T20:27:46.101Z",
-      "firstSeenLabel": "2026-12-31 04:27"
-    },
-    {
       "id": "community-78b753e3b36a",
       "type": "community",
       "category": "community",
@@ -1036,11 +928,11 @@
       "score": 38,
       "steps": [],
       "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-30T20:27:46.101Z",
-      "discoveredAt": "2026-12-30T20:27:46.101Z",
+      "publishedAt": "2026-12-30T20:28:37.653Z",
+      "discoveredAt": "2026-12-30T20:28:37.653Z",
       "curated": false,
-      "firstSeenAt": "2026-12-30T20:27:46.101Z",
-      "firstSeenLabel": "2026-12-31 04:27"
+      "firstSeenAt": "2026-12-30T20:28:37.653Z",
+      "firstSeenLabel": "2026-12-31 04:28"
     },
     {
       "id": "community-795670eccd5e",
@@ -1072,83 +964,11 @@
       "score": 38,
       "steps": [],
       "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-30T20:27:46.101Z",
-      "discoveredAt": "2026-12-30T20:27:46.101Z",
+      "publishedAt": "2026-12-30T20:28:37.653Z",
+      "discoveredAt": "2026-12-30T20:28:37.653Z",
       "curated": false,
-      "firstSeenAt": "2026-12-30T20:27:46.101Z",
-      "firstSeenLabel": "2026-12-31 04:27"
-    },
-    {
-      "id": "community-a63fa87afa80",
-      "type": "community",
-      "category": "community",
-      "categoryLabel": "社区线索",
-      "title": "瑟提 on X: \"卧槽！这波AMD官方扛大旗！之前免费送显卡算 ...",
-      "summary": "卧槽！ 这波AMD官方扛大旗！ 之前免费送显卡算力，现在连API额度都开始送了！ 注册领个 Key 就能调，每天零点自动重置额度，还不扣之前领的 GPU 算力积分，同时兼容 OpenAI 和 Anthropic 格式，能免费用DeepSeek V4.1 Flash 1214！",
-      "value": "免费福利",
-      "valueNote": "社区线报 · 自辨风险",
-      "region": "cn",
-      "tags": [
-        "社区线索",
-        "第三方"
-      ],
-      "eligibility": [],
-      "deadline": null,
-      "url": "https://x.com/SeTi553191/status/2138229108475678869",
-      "officialUrl": null,
-      "source": "X · Bing 搜索",
-      "sourceName": "Bing",
-      "sourceDetail": "X · Bing 搜索",
-      "contextHint": "site:nodeseek.com 免费 API 额度",
-      "sourceType": "community",
-      "verified": false,
-      "verifiedAt": null,
-      "featured": null,
-      "risk": "high",
-      "score": 38,
-      "steps": [],
-      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-30T20:27:46.101Z",
-      "discoveredAt": "2026-12-30T20:27:46.101Z",
-      "curated": false,
-      "firstSeenAt": "2026-12-30T20:27:46.101Z",
-      "firstSeenLabel": "2026-12-31 04:27"
-    },
-    {
-      "id": "community-d55fefe46154",
-      "type": "community",
-      "category": "community",
-      "categoryLabel": "社区线索",
-      "title": "RUBY红颜 on X: \"这种“拿对话换无限额度”的免费 API，最大的 ...",
-      "summary": "这种“拿对话换无限额度”的免费 API，最大的坑从来不是额度缩水，而是所谓“脱敏”兜不住代码里的业务上下文和误贴进去的密钥。 真想薅这波免费额度，建议只拿它跑公开算法题、一次性脚手架或独立测试沙盒，绝对别直接挂公司仓库和带 .env 的本地项目。",
-      "value": "免费福利",
-      "valueNote": "社区线报 · 自辨风险",
-      "region": "cn",
-      "tags": [
-        "社区线索",
-        "第三方"
-      ],
-      "eligibility": [],
-      "deadline": null,
-      "url": "https://x.com/xiaojiu367688/status/2136401312585527389",
-      "officialUrl": null,
-      "source": "X · Bing 搜索",
-      "sourceName": "Bing",
-      "sourceDetail": "X · Bing 搜索",
-      "contextHint": "site:nodeseek.com 免费 API 额度",
-      "sourceType": "community",
-      "verified": false,
-      "verifiedAt": null,
-      "featured": null,
-      "risk": "high",
-      "score": 38,
-      "steps": [],
-      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-30T20:27:46.101Z",
-      "discoveredAt": "2026-12-30T20:27:46.101Z",
-      "curated": false,
-      "firstSeenAt": "2026-12-30T20:27:46.101Z",
-      "firstSeenLabel": "2026-12-31 04:27"
+      "firstSeenAt": "2026-12-30T20:28:37.653Z",
+      "firstSeenLabel": "2026-12-31 04:28"
     },
     {
       "id": "community-239fad9a30e1",
@@ -1180,19 +1000,19 @@
       "score": 38,
       "steps": [],
       "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-30T20:27:46.100Z",
-      "discoveredAt": "2026-12-30T20:27:46.101Z",
+      "publishedAt": "2026-12-30T20:28:37.652Z",
+      "discoveredAt": "2026-12-30T20:28:37.652Z",
       "curated": false,
-      "firstSeenAt": "2026-12-30T20:27:46.101Z",
-      "firstSeenLabel": "2026-12-31 04:27"
+      "firstSeenAt": "2026-12-30T20:28:37.652Z",
+      "firstSeenLabel": "2026-12-31 04:28"
     },
     {
-      "id": "community-d5ed1bbf6574",
+      "id": "community-25389a742c51",
       "type": "community",
-      "category": "free_quota",
-      "categoryLabel": "免费额度",
-      "title": "暴富财阀 on X: \"卧槽！！！Lightning AI 直接送免费云电脑了 ...",
-      "summary": "配置相当可以： * 4 核 CPU + 15GB 内存，运行在 Google Cloud（GCP） * 331GB 可用硬盘，免费档持久存储至少 50GB * 自带 VS Code 和终端，开箱即用 领取方式也简单： 1. 用 Google 或 GitHub 登录 2. 点击 Start a Studio 3. 选择 Free → Default（CPU） 4. 等待云电脑启动，直接开干！",
+      "category": "community",
+      "categoryLabel": "社区线索",
+      "title": "Jonny（X最真诚的人） on X: \" 卧槽！原来谷歌免费 API ...",
+      "summary": "原来谷歌免费 API 额度这么多 每天 10000 次免费额度，还有 Gemini Helium 等模型随便用 不少开发者还在纠结测试项目要烧多少 Token，结果 Google AI Studio 登录就送一套现成免费调用权，连卡都不用绑 看完这一长串免费名单，那些动不动先充值才能试跑的接口突然就不 ...",
       "value": "免费福利",
       "valueNote": "社区线报 · 自辨风险",
       "region": "cn",
@@ -1202,12 +1022,12 @@
       ],
       "eligibility": [],
       "deadline": null,
-      "url": "https://x.com/syexiansheng/status/2135953110451331153",
+      "url": "https://x.com/Jonnyhlkw/status/2137352834873958478",
       "officialUrl": null,
       "source": "X · Bing 搜索",
       "sourceName": "Bing",
       "sourceDetail": "X · Bing 搜索",
-      "contextHint": "免费 API 额度 领取 AI",
+      "contextHint": "site:nodeseek.com 免费 API 额度",
       "sourceType": "community",
       "verified": false,
       "verifiedAt": null,
@@ -1216,11 +1036,155 @@
       "score": 38,
       "steps": [],
       "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-30T20:27:45.873Z",
-      "discoveredAt": "2026-12-30T20:27:45.873Z",
+      "publishedAt": "2026-12-30T20:28:37.652Z",
+      "discoveredAt": "2026-12-30T20:28:37.652Z",
       "curated": false,
-      "firstSeenAt": "2026-12-30T20:27:45.873Z",
-      "firstSeenLabel": "2026-12-31 04:27"
+      "firstSeenAt": "2026-12-30T20:28:37.652Z",
+      "firstSeenLabel": "2026-12-31 04:28"
+    },
+    {
+      "id": "community-3b8de6e2b5b2",
+      "type": "community",
+      "category": "community",
+      "categoryLabel": "社区线索",
+      "title": "宝玉 on X: \"【领取方法】 1. 在 ChatGPT 账单中领取您的 API ...",
+      "summary": "ChatGPT Pro 和 Business 订阅即日起每月送最高 500 美元 API 额度，不另收费，Plus 没有 OpenAI 10 月 28 日宣布，付费的 ChatGPT Pro 和 Business 订阅用户，每月可以免费领一笔 API 额度，最多 500 美元。",
+      "value": "免费福利",
+      "valueNote": "社区线报 · 自辨风险",
+      "region": "cn",
+      "tags": [
+        "社区线索",
+        "第三方"
+      ],
+      "eligibility": [],
+      "deadline": null,
+      "url": "https://x.com/dotey/status/2115610195053220343",
+      "officialUrl": null,
+      "source": "X · Bing 搜索",
+      "sourceName": "Bing",
+      "sourceDetail": "X · Bing 搜索",
+      "contextHint": "site:nodeseek.com 免费 API 额度",
+      "sourceType": "community",
+      "verified": false,
+      "verifiedAt": null,
+      "featured": null,
+      "risk": "high",
+      "score": 38,
+      "steps": [],
+      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
+      "publishedAt": "2026-12-30T20:28:37.652Z",
+      "discoveredAt": "2026-12-30T20:28:37.652Z",
+      "curated": false,
+      "firstSeenAt": "2026-12-30T20:28:37.652Z",
+      "firstSeenLabel": "2026-12-31 04:28"
+    },
+    {
+      "id": "community-4fa50aa81830",
+      "type": "community",
+      "category": "community",
+      "categoryLabel": "社区线索",
+      "title": "陆子冶 on X: \"别再给 AI API 充钱了，这 6 家免费额度够个人 ...",
+      "summary": "别再给 AI API 充钱了，这 6 家免费额度够个人用了 我把 12 月 24 日核实过的免费档筛了一遍，只留免绑卡、长期有效的： 1️⃣ 智谱 GLM Flash：多款模型直接标免费，200K 上下文，国内直连 2️⃣ Gemini Flash-Lite：每天 500 次免费，太平洋时间零点重置 3️⃣ Groq：主力模型每天 20 万 token，不用绑卡，速度极快 4️⃣ OpenRouter :free 模型：每天 50 次…",
+      "value": "免费福利",
+      "valueNote": "社区线报 · 自辨风险",
+      "region": "cn",
+      "tags": [
+        "社区线索",
+        "第三方"
+      ],
+      "eligibility": [],
+      "deadline": null,
+      "url": "https://x.com/nacesea/status/2136381668533342573",
+      "officialUrl": null,
+      "source": "X · Bing 搜索",
+      "sourceName": "Bing",
+      "sourceDetail": "X · Bing 搜索",
+      "contextHint": "site:nodeseek.com 免费 API 额度",
+      "sourceType": "community",
+      "verified": false,
+      "verifiedAt": null,
+      "featured": null,
+      "risk": "high",
+      "score": 38,
+      "steps": [],
+      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
+      "publishedAt": "2026-12-30T20:28:37.652Z",
+      "discoveredAt": "2026-12-30T20:28:37.652Z",
+      "curated": false,
+      "firstSeenAt": "2026-12-30T20:28:37.652Z",
+      "firstSeenLabel": "2026-12-31 04:28"
+    },
+    {
+      "id": "community-a63fa87afa80",
+      "type": "community",
+      "category": "community",
+      "categoryLabel": "社区线索",
+      "title": "瑟提 on X: \"卧槽！这波AMD官方扛大旗！之前免费送显卡算 ...",
+      "summary": "卧槽！ 这波AMD官方扛大旗！ 之前免费送显卡算力，现在连API额度都开始送了！ 注册领个 Key 就能调，每天零点自动重置额度，还不扣之前领的 GPU 算力积分，同时兼容 OpenAI 和 Anthropic 格式，能免费用DeepSeek V4.1 Flash 1214！",
+      "value": "免费福利",
+      "valueNote": "社区线报 · 自辨风险",
+      "region": "cn",
+      "tags": [
+        "社区线索",
+        "第三方"
+      ],
+      "eligibility": [],
+      "deadline": null,
+      "url": "https://x.com/SeTi553191/status/2138229108475678869",
+      "officialUrl": null,
+      "source": "X · Bing 搜索",
+      "sourceName": "Bing",
+      "sourceDetail": "X · Bing 搜索",
+      "contextHint": "site:nodeseek.com 免费 API 额度",
+      "sourceType": "community",
+      "verified": false,
+      "verifiedAt": null,
+      "featured": null,
+      "risk": "high",
+      "score": 38,
+      "steps": [],
+      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
+      "publishedAt": "2026-12-30T20:28:37.652Z",
+      "discoveredAt": "2026-12-30T20:28:37.652Z",
+      "curated": false,
+      "firstSeenAt": "2026-12-30T20:28:37.652Z",
+      "firstSeenLabel": "2026-12-31 04:28"
+    },
+    {
+      "id": "community-d55fefe46154",
+      "type": "community",
+      "category": "community",
+      "categoryLabel": "社区线索",
+      "title": "RUBY红颜 on X: \"这种“拿对话换无限额度”的免费 API，最大的 ...",
+      "summary": "这种“拿对话换无限额度”的免费 API，最大的坑从来不是额度缩水，而是所谓“脱敏”兜不住代码里的业务上下文和误贴进去的密钥。 真想薅这波免费额度，建议只拿它跑公开算法题、一次性脚手架或独立测试沙盒，绝对别直接挂公司仓库和带 .env 的本地项目。",
+      "value": "免费福利",
+      "valueNote": "社区线报 · 自辨风险",
+      "region": "cn",
+      "tags": [
+        "社区线索",
+        "第三方"
+      ],
+      "eligibility": [],
+      "deadline": null,
+      "url": "https://x.com/xiaojiu367688/status/2136401312585527389",
+      "officialUrl": null,
+      "source": "X · Bing 搜索",
+      "sourceName": "Bing",
+      "sourceDetail": "X · Bing 搜索",
+      "contextHint": "site:nodeseek.com 免费 API 额度",
+      "sourceType": "community",
+      "verified": false,
+      "verifiedAt": null,
+      "featured": null,
+      "risk": "high",
+      "score": 38,
+      "steps": [],
+      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
+      "publishedAt": "2026-12-30T20:28:37.652Z",
+      "discoveredAt": "2026-12-30T20:28:37.652Z",
+      "curated": false,
+      "firstSeenAt": "2026-12-30T20:28:37.652Z",
+      "firstSeenLabel": "2026-12-31 04:28"
     },
     {
       "id": "community-1840ac6ba48a",
@@ -1252,11 +1216,47 @@
       "score": 38,
       "steps": [],
       "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-30T20:27:45.872Z",
-      "discoveredAt": "2026-12-30T20:27:45.872Z",
+      "publishedAt": "2026-12-30T20:28:37.289Z",
+      "discoveredAt": "2026-12-30T20:28:37.289Z",
       "curated": false,
-      "firstSeenAt": "2026-12-30T20:27:45.872Z",
-      "firstSeenLabel": "2026-12-31 04:27"
+      "firstSeenAt": "2026-12-30T20:28:37.289Z",
+      "firstSeenLabel": "2026-12-31 04:28"
+    },
+    {
+      "id": "community-d5ed1bbf6574",
+      "type": "community",
+      "category": "free_quota",
+      "categoryLabel": "免费额度",
+      "title": "暴富财阀 on X: \"卧槽！！！Lightning AI 直接送免费云电脑了 ...",
+      "summary": "配置相当可以： * 4 核 CPU + 15GB 内存，运行在 Google Cloud（GCP） * 331GB 可用硬盘，免费档持久存储至少 50GB * 自带 VS Code 和终端，开箱即用 领取方式也简单： 1. 用 Google 或 GitHub 登录 2. 点击 Start a Studio 3. 选择 Free → Default（CPU） 4. 等待云电脑启动，直接开干！",
+      "value": "免费福利",
+      "valueNote": "社区线报 · 自辨风险",
+      "region": "cn",
+      "tags": [
+        "社区线索",
+        "第三方"
+      ],
+      "eligibility": [],
+      "deadline": null,
+      "url": "https://x.com/syexiansheng/status/2135953110451331153",
+      "officialUrl": null,
+      "source": "X · Bing 搜索",
+      "sourceName": "Bing",
+      "sourceDetail": "X · Bing 搜索",
+      "contextHint": "免费 API 额度 领取 AI",
+      "sourceType": "community",
+      "verified": false,
+      "verifiedAt": null,
+      "featured": null,
+      "risk": "high",
+      "score": 38,
+      "steps": [],
+      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
+      "publishedAt": "2026-12-30T20:28:37.289Z",
+      "discoveredAt": "2026-12-30T20:28:37.289Z",
+      "curated": false,
+      "firstSeenAt": "2026-12-30T20:28:37.289Z",
+      "firstSeenLabel": "2026-12-31 04:28"
     },
     {
       "id": "offer-6c7cd18bc457",
@@ -1289,10 +1289,10 @@
       "steps": [],
       "warning": "自动抓取的优惠线索，领取前请以官方页面为准。",
       "publishedAt": "2026-12-30T19:31:39.000Z",
-      "discoveredAt": "2026-12-30T20:27:40.148Z",
+      "discoveredAt": "2026-12-30T20:28:31.382Z",
       "curated": false,
-      "firstSeenAt": "2026-12-30T20:27:40.148Z",
-      "firstSeenLabel": "2026-12-31 04:27"
+      "firstSeenAt": "2026-12-30T20:28:31.382Z",
+      "firstSeenLabel": "2026-12-31 04:28"
     },
     {
       "id": "news-fd1a7158e094",
@@ -3124,10 +3124,10 @@
       "steps": [],
       "warning": "自动抓取的优惠线索，领取前请以官方页面为准。",
       "publishedAt": "2026-12-30T19:31:39.000Z",
-      "discoveredAt": "2026-12-30T20:27:40.148Z",
+      "discoveredAt": "2026-12-30T20:28:31.382Z",
       "curated": false,
-      "firstSeenAt": "2026-12-30T20:27:40.148Z",
-      "firstSeenLabel": "2026-12-31 04:27"
+      "firstSeenAt": "2026-12-30T20:28:31.382Z",
+      "firstSeenLabel": "2026-12-31 04:28"
     },
     {
       "id": "offer-28240d6f2262",
@@ -3808,10 +3808,10 @@
       "steps": [],
       "warning": "自动抓取的优惠线索，领取前请以官方页面为准。",
       "publishedAt": "2026-10-28T07:00:00.000Z",
-      "discoveredAt": "2026-12-30T20:27:40.152Z",
+      "discoveredAt": "2026-12-30T20:28:31.386Z",
       "curated": false,
-      "firstSeenAt": "2026-12-30T20:27:40.152Z",
-      "firstSeenLabel": "2026-12-31 04:27"
+      "firstSeenAt": "2026-12-30T20:28:31.386Z",
+      "firstSeenLabel": "2026-12-31 04:28"
     },
     {
       "id": "offer-a0af8ecab861",
@@ -6236,114 +6236,6 @@
   ],
   "community": [
     {
-      "id": "community-25389a742c51",
-      "type": "community",
-      "category": "community",
-      "categoryLabel": "社区线索",
-      "title": "Jonny（X最真诚的人） on X: \" 卧槽！原来谷歌免费 API ...",
-      "summary": "原来谷歌免费 API 额度这么多 每天 10000 次免费额度，还有 Gemini Helium 等模型随便用 不少开发者还在纠结测试项目要烧多少 Token，结果 Google AI Studio 登录就送一套现成免费调用权，连卡都不用绑 看完这一长串免费名单，那些动不动先充值才能试跑的接口突然就不 ...",
-      "value": "免费福利",
-      "valueNote": "社区线报 · 自辨风险",
-      "region": "cn",
-      "tags": [
-        "社区线索",
-        "第三方"
-      ],
-      "eligibility": [],
-      "deadline": null,
-      "url": "https://x.com/Jonnyhlkw/status/2137352834873958478",
-      "officialUrl": null,
-      "source": "X · Bing 搜索",
-      "sourceName": "Bing",
-      "sourceDetail": "X · Bing 搜索",
-      "contextHint": "site:nodeseek.com 免费 API 额度",
-      "sourceType": "community",
-      "verified": false,
-      "verifiedAt": null,
-      "featured": null,
-      "risk": "high",
-      "score": 38,
-      "steps": [],
-      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-30T20:27:46.101Z",
-      "discoveredAt": "2026-12-30T20:27:46.101Z",
-      "curated": false,
-      "firstSeenAt": "2026-12-30T20:27:46.101Z",
-      "firstSeenLabel": "2026-12-31 04:27"
-    },
-    {
-      "id": "community-3b8de6e2b5b2",
-      "type": "community",
-      "category": "community",
-      "categoryLabel": "社区线索",
-      "title": "宝玉 on X: \"【领取方法】 1. 在 ChatGPT 账单中领取您的 API ...",
-      "summary": "ChatGPT Pro 和 Business 订阅即日起每月送最高 500 美元 API 额度，不另收费，Plus 没有 OpenAI 10 月 28 日宣布，付费的 ChatGPT Pro 和 Business 订阅用户，每月可以免费领一笔 API 额度，最多 500 美元。",
-      "value": "免费福利",
-      "valueNote": "社区线报 · 自辨风险",
-      "region": "cn",
-      "tags": [
-        "社区线索",
-        "第三方"
-      ],
-      "eligibility": [],
-      "deadline": null,
-      "url": "https://x.com/dotey/status/2115610195053220343",
-      "officialUrl": null,
-      "source": "X · Bing 搜索",
-      "sourceName": "Bing",
-      "sourceDetail": "X · Bing 搜索",
-      "contextHint": "site:nodeseek.com 免费 API 额度",
-      "sourceType": "community",
-      "verified": false,
-      "verifiedAt": null,
-      "featured": null,
-      "risk": "high",
-      "score": 38,
-      "steps": [],
-      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-30T20:27:46.101Z",
-      "discoveredAt": "2026-12-30T20:27:46.101Z",
-      "curated": false,
-      "firstSeenAt": "2026-12-30T20:27:46.101Z",
-      "firstSeenLabel": "2026-12-31 04:27"
-    },
-    {
-      "id": "community-4fa50aa81830",
-      "type": "community",
-      "category": "community",
-      "categoryLabel": "社区线索",
-      "title": "陆子冶 on X: \"别再给 AI API 充钱了，这 6 家免费额度够个人 ...",
-      "summary": "别再给 AI API 充钱了，这 6 家免费额度够个人用了 我把 12 月 24 日核实过的免费档筛了一遍，只留免绑卡、长期有效的： 1️⃣ 智谱 GLM Flash：多款模型直接标免费，200K 上下文，国内直连 2️⃣ Gemini Flash-Lite：每天 500 次免费，太平洋时间零点重置 3️⃣ Groq：主力模型每天 20 万 token，不用绑卡，速度极快 4️⃣ OpenRouter :free 模型：每天 50 次…",
-      "value": "免费福利",
-      "valueNote": "社区线报 · 自辨风险",
-      "region": "cn",
-      "tags": [
-        "社区线索",
-        "第三方"
-      ],
-      "eligibility": [],
-      "deadline": null,
-      "url": "https://x.com/nacesea/status/2136381668533342573",
-      "officialUrl": null,
-      "source": "X · Bing 搜索",
-      "sourceName": "Bing",
-      "sourceDetail": "X · Bing 搜索",
-      "contextHint": "site:nodeseek.com 免费 API 额度",
-      "sourceType": "community",
-      "verified": false,
-      "verifiedAt": null,
-      "featured": null,
-      "risk": "high",
-      "score": 38,
-      "steps": [],
-      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-30T20:27:46.101Z",
-      "discoveredAt": "2026-12-30T20:27:46.101Z",
-      "curated": false,
-      "firstSeenAt": "2026-12-30T20:27:46.101Z",
-      "firstSeenLabel": "2026-12-31 04:27"
-    },
-    {
       "id": "community-78b753e3b36a",
       "type": "community",
       "category": "community",
@@ -6373,11 +6265,11 @@
       "score": 38,
       "steps": [],
       "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-30T20:27:46.101Z",
-      "discoveredAt": "2026-12-30T20:27:46.101Z",
+      "publishedAt": "2026-12-30T20:28:37.653Z",
+      "discoveredAt": "2026-12-30T20:28:37.653Z",
       "curated": false,
-      "firstSeenAt": "2026-12-30T20:27:46.101Z",
-      "firstSeenLabel": "2026-12-31 04:27"
+      "firstSeenAt": "2026-12-30T20:28:37.653Z",
+      "firstSeenLabel": "2026-12-31 04:28"
     },
     {
       "id": "community-795670eccd5e",
@@ -6409,83 +6301,11 @@
       "score": 38,
       "steps": [],
       "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-30T20:27:46.101Z",
-      "discoveredAt": "2026-12-30T20:27:46.101Z",
+      "publishedAt": "2026-12-30T20:28:37.653Z",
+      "discoveredAt": "2026-12-30T20:28:37.653Z",
       "curated": false,
-      "firstSeenAt": "2026-12-30T20:27:46.101Z",
-      "firstSeenLabel": "2026-12-31 04:27"
-    },
-    {
-      "id": "community-a63fa87afa80",
-      "type": "community",
-      "category": "community",
-      "categoryLabel": "社区线索",
-      "title": "瑟提 on X: \"卧槽！这波AMD官方扛大旗！之前免费送显卡算 ...",
-      "summary": "卧槽！ 这波AMD官方扛大旗！ 之前免费送显卡算力，现在连API额度都开始送了！ 注册领个 Key 就能调，每天零点自动重置额度，还不扣之前领的 GPU 算力积分，同时兼容 OpenAI 和 Anthropic 格式，能免费用DeepSeek V4.1 Flash 1214！",
-      "value": "免费福利",
-      "valueNote": "社区线报 · 自辨风险",
-      "region": "cn",
-      "tags": [
-        "社区线索",
-        "第三方"
-      ],
-      "eligibility": [],
-      "deadline": null,
-      "url": "https://x.com/SeTi553191/status/2138229108475678869",
-      "officialUrl": null,
-      "source": "X · Bing 搜索",
-      "sourceName": "Bing",
-      "sourceDetail": "X · Bing 搜索",
-      "contextHint": "site:nodeseek.com 免费 API 额度",
-      "sourceType": "community",
-      "verified": false,
-      "verifiedAt": null,
-      "featured": null,
-      "risk": "high",
-      "score": 38,
-      "steps": [],
-      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-30T20:27:46.101Z",
-      "discoveredAt": "2026-12-30T20:27:46.101Z",
-      "curated": false,
-      "firstSeenAt": "2026-12-30T20:27:46.101Z",
-      "firstSeenLabel": "2026-12-31 04:27"
-    },
-    {
-      "id": "community-d55fefe46154",
-      "type": "community",
-      "category": "community",
-      "categoryLabel": "社区线索",
-      "title": "RUBY红颜 on X: \"这种“拿对话换无限额度”的免费 API，最大的 ...",
-      "summary": "这种“拿对话换无限额度”的免费 API，最大的坑从来不是额度缩水，而是所谓“脱敏”兜不住代码里的业务上下文和误贴进去的密钥。 真想薅这波免费额度，建议只拿它跑公开算法题、一次性脚手架或独立测试沙盒，绝对别直接挂公司仓库和带 .env 的本地项目。",
-      "value": "免费福利",
-      "valueNote": "社区线报 · 自辨风险",
-      "region": "cn",
-      "tags": [
-        "社区线索",
-        "第三方"
-      ],
-      "eligibility": [],
-      "deadline": null,
-      "url": "https://x.com/xiaojiu367688/status/2136401312585527389",
-      "officialUrl": null,
-      "source": "X · Bing 搜索",
-      "sourceName": "Bing",
-      "sourceDetail": "X · Bing 搜索",
-      "contextHint": "site:nodeseek.com 免费 API 额度",
-      "sourceType": "community",
-      "verified": false,
-      "verifiedAt": null,
-      "featured": null,
-      "risk": "high",
-      "score": 38,
-      "steps": [],
-      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-30T20:27:46.101Z",
-      "discoveredAt": "2026-12-30T20:27:46.101Z",
-      "curated": false,
-      "firstSeenAt": "2026-12-30T20:27:46.101Z",
-      "firstSeenLabel": "2026-12-31 04:27"
+      "firstSeenAt": "2026-12-30T20:28:37.653Z",
+      "firstSeenLabel": "2026-12-31 04:28"
     },
     {
       "id": "community-239fad9a30e1",
@@ -6517,19 +6337,19 @@
       "score": 38,
       "steps": [],
       "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-30T20:27:46.100Z",
-      "discoveredAt": "2026-12-30T20:27:46.101Z",
+      "publishedAt": "2026-12-30T20:28:37.652Z",
+      "discoveredAt": "2026-12-30T20:28:37.652Z",
       "curated": false,
-      "firstSeenAt": "2026-12-30T20:27:46.101Z",
-      "firstSeenLabel": "2026-12-31 04:27"
+      "firstSeenAt": "2026-12-30T20:28:37.652Z",
+      "firstSeenLabel": "2026-12-31 04:28"
     },
     {
-      "id": "community-d5ed1bbf6574",
+      "id": "community-25389a742c51",
       "type": "community",
-      "category": "free_quota",
-      "categoryLabel": "免费额度",
-      "title": "暴富财阀 on X: \"卧槽！！！Lightning AI 直接送免费云电脑了 ...",
-      "summary": "配置相当可以： * 4 核 CPU + 15GB 内存，运行在 Google Cloud（GCP） * 331GB 可用硬盘，免费档持久存储至少 50GB * 自带 VS Code 和终端，开箱即用 领取方式也简单： 1. 用 Google 或 GitHub 登录 2. 点击 Start a Studio 3. 选择 Free → Default（CPU） 4. 等待云电脑启动，直接开干！",
+      "category": "community",
+      "categoryLabel": "社区线索",
+      "title": "Jonny（X最真诚的人） on X: \" 卧槽！原来谷歌免费 API ...",
+      "summary": "原来谷歌免费 API 额度这么多 每天 10000 次免费额度，还有 Gemini Helium 等模型随便用 不少开发者还在纠结测试项目要烧多少 Token，结果 Google AI Studio 登录就送一套现成免费调用权，连卡都不用绑 看完这一长串免费名单，那些动不动先充值才能试跑的接口突然就不 ...",
       "value": "免费福利",
       "valueNote": "社区线报 · 自辨风险",
       "region": "cn",
@@ -6539,12 +6359,12 @@
       ],
       "eligibility": [],
       "deadline": null,
-      "url": "https://x.com/syexiansheng/status/2135953110451331153",
+      "url": "https://x.com/Jonnyhlkw/status/2137352834873958478",
       "officialUrl": null,
       "source": "X · Bing 搜索",
       "sourceName": "Bing",
       "sourceDetail": "X · Bing 搜索",
-      "contextHint": "免费 API 额度 领取 AI",
+      "contextHint": "site:nodeseek.com 免费 API 额度",
       "sourceType": "community",
       "verified": false,
       "verifiedAt": null,
@@ -6553,11 +6373,155 @@
       "score": 38,
       "steps": [],
       "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-30T20:27:45.873Z",
-      "discoveredAt": "2026-12-30T20:27:45.873Z",
+      "publishedAt": "2026-12-30T20:28:37.652Z",
+      "discoveredAt": "2026-12-30T20:28:37.652Z",
       "curated": false,
-      "firstSeenAt": "2026-12-30T20:27:45.873Z",
-      "firstSeenLabel": "2026-12-31 04:27"
+      "firstSeenAt": "2026-12-30T20:28:37.652Z",
+      "firstSeenLabel": "2026-12-31 04:28"
+    },
+    {
+      "id": "community-3b8de6e2b5b2",
+      "type": "community",
+      "category": "community",
+      "categoryLabel": "社区线索",
+      "title": "宝玉 on X: \"【领取方法】 1. 在 ChatGPT 账单中领取您的 API ...",
+      "summary": "ChatGPT Pro 和 Business 订阅即日起每月送最高 500 美元 API 额度，不另收费，Plus 没有 OpenAI 10 月 28 日宣布，付费的 ChatGPT Pro 和 Business 订阅用户，每月可以免费领一笔 API 额度，最多 500 美元。",
+      "value": "免费福利",
+      "valueNote": "社区线报 · 自辨风险",
+      "region": "cn",
+      "tags": [
+        "社区线索",
+        "第三方"
+      ],
+      "eligibility": [],
+      "deadline": null,
+      "url": "https://x.com/dotey/status/2115610195053220343",
+      "officialUrl": null,
+      "source": "X · Bing 搜索",
+      "sourceName": "Bing",
+      "sourceDetail": "X · Bing 搜索",
+      "contextHint": "site:nodeseek.com 免费 API 额度",
+      "sourceType": "community",
+      "verified": false,
+      "verifiedAt": null,
+      "featured": null,
+      "risk": "high",
+      "score": 38,
+      "steps": [],
+      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
+      "publishedAt": "2026-12-30T20:28:37.652Z",
+      "discoveredAt": "2026-12-30T20:28:37.652Z",
+      "curated": false,
+      "firstSeenAt": "2026-12-30T20:28:37.652Z",
+      "firstSeenLabel": "2026-12-31 04:28"
+    },
+    {
+      "id": "community-4fa50aa81830",
+      "type": "community",
+      "category": "community",
+      "categoryLabel": "社区线索",
+      "title": "陆子冶 on X: \"别再给 AI API 充钱了，这 6 家免费额度够个人 ...",
+      "summary": "别再给 AI API 充钱了，这 6 家免费额度够个人用了 我把 12 月 24 日核实过的免费档筛了一遍，只留免绑卡、长期有效的： 1️⃣ 智谱 GLM Flash：多款模型直接标免费，200K 上下文，国内直连 2️⃣ Gemini Flash-Lite：每天 500 次免费，太平洋时间零点重置 3️⃣ Groq：主力模型每天 20 万 token，不用绑卡，速度极快 4️⃣ OpenRouter :free 模型：每天 50 次…",
+      "value": "免费福利",
+      "valueNote": "社区线报 · 自辨风险",
+      "region": "cn",
+      "tags": [
+        "社区线索",
+        "第三方"
+      ],
+      "eligibility": [],
+      "deadline": null,
+      "url": "https://x.com/nacesea/status/2136381668533342573",
+      "officialUrl": null,
+      "source": "X · Bing 搜索",
+      "sourceName": "Bing",
+      "sourceDetail": "X · Bing 搜索",
+      "contextHint": "site:nodeseek.com 免费 API 额度",
+      "sourceType": "community",
+      "verified": false,
+      "verifiedAt": null,
+      "featured": null,
+      "risk": "high",
+      "score": 38,
+      "steps": [],
+      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
+      "publishedAt": "2026-12-30T20:28:37.652Z",
+      "discoveredAt": "2026-12-30T20:28:37.652Z",
+      "curated": false,
+      "firstSeenAt": "2026-12-30T20:28:37.652Z",
+      "firstSeenLabel": "2026-12-31 04:28"
+    },
+    {
+      "id": "community-a63fa87afa80",
+      "type": "community",
+      "category": "community",
+      "categoryLabel": "社区线索",
+      "title": "瑟提 on X: \"卧槽！这波AMD官方扛大旗！之前免费送显卡算 ...",
+      "summary": "卧槽！ 这波AMD官方扛大旗！ 之前免费送显卡算力，现在连API额度都开始送了！ 注册领个 Key 就能调，每天零点自动重置额度，还不扣之前领的 GPU 算力积分，同时兼容 OpenAI 和 Anthropic 格式，能免费用DeepSeek V4.1 Flash 1214！",
+      "value": "免费福利",
+      "valueNote": "社区线报 · 自辨风险",
+      "region": "cn",
+      "tags": [
+        "社区线索",
+        "第三方"
+      ],
+      "eligibility": [],
+      "deadline": null,
+      "url": "https://x.com/SeTi553191/status/2138229108475678869",
+      "officialUrl": null,
+      "source": "X · Bing 搜索",
+      "sourceName": "Bing",
+      "sourceDetail": "X · Bing 搜索",
+      "contextHint": "site:nodeseek.com 免费 API 额度",
+      "sourceType": "community",
+      "verified": false,
+      "verifiedAt": null,
+      "featured": null,
+      "risk": "high",
+      "score": 38,
+      "steps": [],
+      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
+      "publishedAt": "2026-12-30T20:28:37.652Z",
+      "discoveredAt": "2026-12-30T20:28:37.652Z",
+      "curated": false,
+      "firstSeenAt": "2026-12-30T20:28:37.652Z",
+      "firstSeenLabel": "2026-12-31 04:28"
+    },
+    {
+      "id": "community-d55fefe46154",
+      "type": "community",
+      "category": "community",
+      "categoryLabel": "社区线索",
+      "title": "RUBY红颜 on X: \"这种“拿对话换无限额度”的免费 API，最大的 ...",
+      "summary": "这种“拿对话换无限额度”的免费 API，最大的坑从来不是额度缩水，而是所谓“脱敏”兜不住代码里的业务上下文和误贴进去的密钥。 真想薅这波免费额度，建议只拿它跑公开算法题、一次性脚手架或独立测试沙盒，绝对别直接挂公司仓库和带 .env 的本地项目。",
+      "value": "免费福利",
+      "valueNote": "社区线报 · 自辨风险",
+      "region": "cn",
+      "tags": [
+        "社区线索",
+        "第三方"
+      ],
+      "eligibility": [],
+      "deadline": null,
+      "url": "https://x.com/xiaojiu367688/status/2136401312585527389",
+      "officialUrl": null,
+      "source": "X · Bing 搜索",
+      "sourceName": "Bing",
+      "sourceDetail": "X · Bing 搜索",
+      "contextHint": "site:nodeseek.com 免费 API 额度",
+      "sourceType": "community",
+      "verified": false,
+      "verifiedAt": null,
+      "featured": null,
+      "risk": "high",
+      "score": 38,
+      "steps": [],
+      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
+      "publishedAt": "2026-12-30T20:28:37.652Z",
+      "discoveredAt": "2026-12-30T20:28:37.652Z",
+      "curated": false,
+      "firstSeenAt": "2026-12-30T20:28:37.652Z",
+      "firstSeenLabel": "2026-12-31 04:28"
     },
     {
       "id": "community-1840ac6ba48a",
@@ -6589,11 +6553,47 @@
       "score": 38,
       "steps": [],
       "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-30T20:27:45.872Z",
-      "discoveredAt": "2026-12-30T20:27:45.872Z",
+      "publishedAt": "2026-12-30T20:28:37.289Z",
+      "discoveredAt": "2026-12-30T20:28:37.289Z",
       "curated": false,
-      "firstSeenAt": "2026-12-30T20:27:45.872Z",
-      "firstSeenLabel": "2026-12-31 04:27"
+      "firstSeenAt": "2026-12-30T20:28:37.289Z",
+      "firstSeenLabel": "2026-12-31 04:28"
+    },
+    {
+      "id": "community-d5ed1bbf6574",
+      "type": "community",
+      "category": "free_quota",
+      "categoryLabel": "免费额度",
+      "title": "暴富财阀 on X: \"卧槽！！！Lightning AI 直接送免费云电脑了 ...",
+      "summary": "配置相当可以： * 4 核 CPU + 15GB 内存，运行在 Google Cloud（GCP） * 331GB 可用硬盘，免费档持久存储至少 50GB * 自带 VS Code 和终端，开箱即用 领取方式也简单： 1. 用 Google 或 GitHub 登录 2. 点击 Start a Studio 3. 选择 Free → Default（CPU） 4. 等待云电脑启动，直接开干！",
+      "value": "免费福利",
+      "valueNote": "社区线报 · 自辨风险",
+      "region": "cn",
+      "tags": [
+        "社区线索",
+        "第三方"
+      ],
+      "eligibility": [],
+      "deadline": null,
+      "url": "https://x.com/syexiansheng/status/2135953110451331153",
+      "officialUrl": null,
+      "source": "X · Bing 搜索",
+      "sourceName": "Bing",
+      "sourceDetail": "X · Bing 搜索",
+      "contextHint": "免费 API 额度 领取 AI",
+      "sourceType": "community",
+      "verified": false,
+      "verifiedAt": null,
+      "featured": null,
+      "risk": "high",
+      "score": 38,
+      "steps": [],
+      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
+      "publishedAt": "2026-12-30T20:28:37.289Z",
+      "discoveredAt": "2026-12-30T20:28:37.289Z",
+      "curated": false,
+      "firstSeenAt": "2026-12-30T20:28:37.289Z",
+      "firstSeenLabel": "2026-12-31 04:28"
     },
     {
       "id": "community-5f6d2ded27e0",
@@ -7022,10 +7022,10 @@
       "steps": [],
       "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
       "publishedAt": "2026-12-27T13:28:46.000Z",
-      "discoveredAt": "2026-12-30T20:27:41.081Z",
+      "discoveredAt": "2026-12-30T20:28:32.180Z",
       "curated": false,
-      "firstSeenAt": "2026-12-30T20:27:41.081Z",
-      "firstSeenLabel": "2026-12-31 04:27"
+      "firstSeenAt": "2026-12-30T20:28:32.180Z",
+      "firstSeenLabel": "2026-12-31 04:28"
     },
     {
       "id": "community-babfd38898f3",
@@ -7102,114 +7102,6 @@
   ],
   "items": [
     {
-      "id": "community-25389a742c51",
-      "type": "community",
-      "category": "community",
-      "categoryLabel": "社区线索",
-      "title": "Jonny（X最真诚的人） on X: \" 卧槽！原来谷歌免费 API ...",
-      "summary": "原来谷歌免费 API 额度这么多 每天 10000 次免费额度，还有 Gemini Helium 等模型随便用 不少开发者还在纠结测试项目要烧多少 Token，结果 Google AI Studio 登录就送一套现成免费调用权，连卡都不用绑 看完这一长串免费名单，那些动不动先充值才能试跑的接口突然就不 ...",
-      "value": "免费福利",
-      "valueNote": "社区线报 · 自辨风险",
-      "region": "cn",
-      "tags": [
-        "社区线索",
-        "第三方"
-      ],
-      "eligibility": [],
-      "deadline": null,
-      "url": "https://x.com/Jonnyhlkw/status/2137352834873958478",
-      "officialUrl": null,
-      "source": "X · Bing 搜索",
-      "sourceName": "Bing",
-      "sourceDetail": "X · Bing 搜索",
-      "contextHint": "site:nodeseek.com 免费 API 额度",
-      "sourceType": "community",
-      "verified": false,
-      "verifiedAt": null,
-      "featured": null,
-      "risk": "high",
-      "score": 38,
-      "steps": [],
-      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-30T20:27:46.101Z",
-      "discoveredAt": "2026-12-30T20:27:46.101Z",
-      "curated": false,
-      "firstSeenAt": "2026-12-30T20:27:46.101Z",
-      "firstSeenLabel": "2026-12-31 04:27"
-    },
-    {
-      "id": "community-3b8de6e2b5b2",
-      "type": "community",
-      "category": "community",
-      "categoryLabel": "社区线索",
-      "title": "宝玉 on X: \"【领取方法】 1. 在 ChatGPT 账单中领取您的 API ...",
-      "summary": "ChatGPT Pro 和 Business 订阅即日起每月送最高 500 美元 API 额度，不另收费，Plus 没有 OpenAI 10 月 28 日宣布，付费的 ChatGPT Pro 和 Business 订阅用户，每月可以免费领一笔 API 额度，最多 500 美元。",
-      "value": "免费福利",
-      "valueNote": "社区线报 · 自辨风险",
-      "region": "cn",
-      "tags": [
-        "社区线索",
-        "第三方"
-      ],
-      "eligibility": [],
-      "deadline": null,
-      "url": "https://x.com/dotey/status/2115610195053220343",
-      "officialUrl": null,
-      "source": "X · Bing 搜索",
-      "sourceName": "Bing",
-      "sourceDetail": "X · Bing 搜索",
-      "contextHint": "site:nodeseek.com 免费 API 额度",
-      "sourceType": "community",
-      "verified": false,
-      "verifiedAt": null,
-      "featured": null,
-      "risk": "high",
-      "score": 38,
-      "steps": [],
-      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-30T20:27:46.101Z",
-      "discoveredAt": "2026-12-30T20:27:46.101Z",
-      "curated": false,
-      "firstSeenAt": "2026-12-30T20:27:46.101Z",
-      "firstSeenLabel": "2026-12-31 04:27"
-    },
-    {
-      "id": "community-4fa50aa81830",
-      "type": "community",
-      "category": "community",
-      "categoryLabel": "社区线索",
-      "title": "陆子冶 on X: \"别再给 AI API 充钱了，这 6 家免费额度够个人 ...",
-      "summary": "别再给 AI API 充钱了，这 6 家免费额度够个人用了 我把 12 月 24 日核实过的免费档筛了一遍，只留免绑卡、长期有效的： 1️⃣ 智谱 GLM Flash：多款模型直接标免费，200K 上下文，国内直连 2️⃣ Gemini Flash-Lite：每天 500 次免费，太平洋时间零点重置 3️⃣ Groq：主力模型每天 20 万 token，不用绑卡，速度极快 4️⃣ OpenRouter :free 模型：每天 50 次…",
-      "value": "免费福利",
-      "valueNote": "社区线报 · 自辨风险",
-      "region": "cn",
-      "tags": [
-        "社区线索",
-        "第三方"
-      ],
-      "eligibility": [],
-      "deadline": null,
-      "url": "https://x.com/nacesea/status/2136381668533342573",
-      "officialUrl": null,
-      "source": "X · Bing 搜索",
-      "sourceName": "Bing",
-      "sourceDetail": "X · Bing 搜索",
-      "contextHint": "site:nodeseek.com 免费 API 额度",
-      "sourceType": "community",
-      "verified": false,
-      "verifiedAt": null,
-      "featured": null,
-      "risk": "high",
-      "score": 38,
-      "steps": [],
-      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-30T20:27:46.101Z",
-      "discoveredAt": "2026-12-30T20:27:46.101Z",
-      "curated": false,
-      "firstSeenAt": "2026-12-30T20:27:46.101Z",
-      "firstSeenLabel": "2026-12-31 04:27"
-    },
-    {
       "id": "community-78b753e3b36a",
       "type": "community",
       "category": "community",
@@ -7239,11 +7131,11 @@
       "score": 38,
       "steps": [],
       "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-30T20:27:46.101Z",
-      "discoveredAt": "2026-12-30T20:27:46.101Z",
+      "publishedAt": "2026-12-30T20:28:37.653Z",
+      "discoveredAt": "2026-12-30T20:28:37.653Z",
       "curated": false,
-      "firstSeenAt": "2026-12-30T20:27:46.101Z",
-      "firstSeenLabel": "2026-12-31 04:27"
+      "firstSeenAt": "2026-12-30T20:28:37.653Z",
+      "firstSeenLabel": "2026-12-31 04:28"
     },
     {
       "id": "community-795670eccd5e",
@@ -7275,83 +7167,11 @@
       "score": 38,
       "steps": [],
       "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-30T20:27:46.101Z",
-      "discoveredAt": "2026-12-30T20:27:46.101Z",
+      "publishedAt": "2026-12-30T20:28:37.653Z",
+      "discoveredAt": "2026-12-30T20:28:37.653Z",
       "curated": false,
-      "firstSeenAt": "2026-12-30T20:27:46.101Z",
-      "firstSeenLabel": "2026-12-31 04:27"
-    },
-    {
-      "id": "community-a63fa87afa80",
-      "type": "community",
-      "category": "community",
-      "categoryLabel": "社区线索",
-      "title": "瑟提 on X: \"卧槽！这波AMD官方扛大旗！之前免费送显卡算 ...",
-      "summary": "卧槽！ 这波AMD官方扛大旗！ 之前免费送显卡算力，现在连API额度都开始送了！ 注册领个 Key 就能调，每天零点自动重置额度，还不扣之前领的 GPU 算力积分，同时兼容 OpenAI 和 Anthropic 格式，能免费用DeepSeek V4.1 Flash 1214！",
-      "value": "免费福利",
-      "valueNote": "社区线报 · 自辨风险",
-      "region": "cn",
-      "tags": [
-        "社区线索",
-        "第三方"
-      ],
-      "eligibility": [],
-      "deadline": null,
-      "url": "https://x.com/SeTi553191/status/2138229108475678869",
-      "officialUrl": null,
-      "source": "X · Bing 搜索",
-      "sourceName": "Bing",
-      "sourceDetail": "X · Bing 搜索",
-      "contextHint": "site:nodeseek.com 免费 API 额度",
-      "sourceType": "community",
-      "verified": false,
-      "verifiedAt": null,
-      "featured": null,
-      "risk": "high",
-      "score": 38,
-      "steps": [],
-      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-30T20:27:46.101Z",
-      "discoveredAt": "2026-12-30T20:27:46.101Z",
-      "curated": false,
-      "firstSeenAt": "2026-12-30T20:27:46.101Z",
-      "firstSeenLabel": "2026-12-31 04:27"
-    },
-    {
-      "id": "community-d55fefe46154",
-      "type": "community",
-      "category": "community",
-      "categoryLabel": "社区线索",
-      "title": "RUBY红颜 on X: \"这种“拿对话换无限额度”的免费 API，最大的 ...",
-      "summary": "这种“拿对话换无限额度”的免费 API，最大的坑从来不是额度缩水，而是所谓“脱敏”兜不住代码里的业务上下文和误贴进去的密钥。 真想薅这波免费额度，建议只拿它跑公开算法题、一次性脚手架或独立测试沙盒，绝对别直接挂公司仓库和带 .env 的本地项目。",
-      "value": "免费福利",
-      "valueNote": "社区线报 · 自辨风险",
-      "region": "cn",
-      "tags": [
-        "社区线索",
-        "第三方"
-      ],
-      "eligibility": [],
-      "deadline": null,
-      "url": "https://x.com/xiaojiu367688/status/2136401312585527389",
-      "officialUrl": null,
-      "source": "X · Bing 搜索",
-      "sourceName": "Bing",
-      "sourceDetail": "X · Bing 搜索",
-      "contextHint": "site:nodeseek.com 免费 API 额度",
-      "sourceType": "community",
-      "verified": false,
-      "verifiedAt": null,
-      "featured": null,
-      "risk": "high",
-      "score": 38,
-      "steps": [],
-      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-30T20:27:46.101Z",
-      "discoveredAt": "2026-12-30T20:27:46.101Z",
-      "curated": false,
-      "firstSeenAt": "2026-12-30T20:27:46.101Z",
-      "firstSeenLabel": "2026-12-31 04:27"
+      "firstSeenAt": "2026-12-30T20:28:37.653Z",
+      "firstSeenLabel": "2026-12-31 04:28"
     },
     {
       "id": "community-239fad9a30e1",
@@ -7383,19 +7203,19 @@
       "score": 38,
       "steps": [],
       "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-30T20:27:46.100Z",
-      "discoveredAt": "2026-12-30T20:27:46.101Z",
+      "publishedAt": "2026-12-30T20:28:37.652Z",
+      "discoveredAt": "2026-12-30T20:28:37.652Z",
       "curated": false,
-      "firstSeenAt": "2026-12-30T20:27:46.101Z",
-      "firstSeenLabel": "2026-12-31 04:27"
+      "firstSeenAt": "2026-12-30T20:28:37.652Z",
+      "firstSeenLabel": "2026-12-31 04:28"
     },
     {
-      "id": "community-d5ed1bbf6574",
+      "id": "community-25389a742c51",
       "type": "community",
-      "category": "free_quota",
-      "categoryLabel": "免费额度",
-      "title": "暴富财阀 on X: \"卧槽！！！Lightning AI 直接送免费云电脑了 ...",
-      "summary": "配置相当可以： * 4 核 CPU + 15GB 内存，运行在 Google Cloud（GCP） * 331GB 可用硬盘，免费档持久存储至少 50GB * 自带 VS Code 和终端，开箱即用 领取方式也简单： 1. 用 Google 或 GitHub 登录 2. 点击 Start a Studio 3. 选择 Free → Default（CPU） 4. 等待云电脑启动，直接开干！",
+      "category": "community",
+      "categoryLabel": "社区线索",
+      "title": "Jonny（X最真诚的人） on X: \" 卧槽！原来谷歌免费 API ...",
+      "summary": "原来谷歌免费 API 额度这么多 每天 10000 次免费额度，还有 Gemini Helium 等模型随便用 不少开发者还在纠结测试项目要烧多少 Token，结果 Google AI Studio 登录就送一套现成免费调用权，连卡都不用绑 看完这一长串免费名单，那些动不动先充值才能试跑的接口突然就不 ...",
       "value": "免费福利",
       "valueNote": "社区线报 · 自辨风险",
       "region": "cn",
@@ -7405,12 +7225,12 @@
       ],
       "eligibility": [],
       "deadline": null,
-      "url": "https://x.com/syexiansheng/status/2135953110451331153",
+      "url": "https://x.com/Jonnyhlkw/status/2137352834873958478",
       "officialUrl": null,
       "source": "X · Bing 搜索",
       "sourceName": "Bing",
       "sourceDetail": "X · Bing 搜索",
-      "contextHint": "免费 API 额度 领取 AI",
+      "contextHint": "site:nodeseek.com 免费 API 额度",
       "sourceType": "community",
       "verified": false,
       "verifiedAt": null,
@@ -7419,11 +7239,155 @@
       "score": 38,
       "steps": [],
       "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-30T20:27:45.873Z",
-      "discoveredAt": "2026-12-30T20:27:45.873Z",
+      "publishedAt": "2026-12-30T20:28:37.652Z",
+      "discoveredAt": "2026-12-30T20:28:37.652Z",
       "curated": false,
-      "firstSeenAt": "2026-12-30T20:27:45.873Z",
-      "firstSeenLabel": "2026-12-31 04:27"
+      "firstSeenAt": "2026-12-30T20:28:37.652Z",
+      "firstSeenLabel": "2026-12-31 04:28"
+    },
+    {
+      "id": "community-3b8de6e2b5b2",
+      "type": "community",
+      "category": "community",
+      "categoryLabel": "社区线索",
+      "title": "宝玉 on X: \"【领取方法】 1. 在 ChatGPT 账单中领取您的 API ...",
+      "summary": "ChatGPT Pro 和 Business 订阅即日起每月送最高 500 美元 API 额度，不另收费，Plus 没有 OpenAI 10 月 28 日宣布，付费的 ChatGPT Pro 和 Business 订阅用户，每月可以免费领一笔 API 额度，最多 500 美元。",
+      "value": "免费福利",
+      "valueNote": "社区线报 · 自辨风险",
+      "region": "cn",
+      "tags": [
+        "社区线索",
+        "第三方"
+      ],
+      "eligibility": [],
+      "deadline": null,
+      "url": "https://x.com/dotey/status/2115610195053220343",
+      "officialUrl": null,
+      "source": "X · Bing 搜索",
+      "sourceName": "Bing",
+      "sourceDetail": "X · Bing 搜索",
+      "contextHint": "site:nodeseek.com 免费 API 额度",
+      "sourceType": "community",
+      "verified": false,
+      "verifiedAt": null,
+      "featured": null,
+      "risk": "high",
+      "score": 38,
+      "steps": [],
+      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
+      "publishedAt": "2026-12-30T20:28:37.652Z",
+      "discoveredAt": "2026-12-30T20:28:37.652Z",
+      "curated": false,
+      "firstSeenAt": "2026-12-30T20:28:37.652Z",
+      "firstSeenLabel": "2026-12-31 04:28"
+    },
+    {
+      "id": "community-4fa50aa81830",
+      "type": "community",
+      "category": "community",
+      "categoryLabel": "社区线索",
+      "title": "陆子冶 on X: \"别再给 AI API 充钱了，这 6 家免费额度够个人 ...",
+      "summary": "别再给 AI API 充钱了，这 6 家免费额度够个人用了 我把 12 月 24 日核实过的免费档筛了一遍，只留免绑卡、长期有效的： 1️⃣ 智谱 GLM Flash：多款模型直接标免费，200K 上下文，国内直连 2️⃣ Gemini Flash-Lite：每天 500 次免费，太平洋时间零点重置 3️⃣ Groq：主力模型每天 20 万 token，不用绑卡，速度极快 4️⃣ OpenRouter :free 模型：每天 50 次…",
+      "value": "免费福利",
+      "valueNote": "社区线报 · 自辨风险",
+      "region": "cn",
+      "tags": [
+        "社区线索",
+        "第三方"
+      ],
+      "eligibility": [],
+      "deadline": null,
+      "url": "https://x.com/nacesea/status/2136381668533342573",
+      "officialUrl": null,
+      "source": "X · Bing 搜索",
+      "sourceName": "Bing",
+      "sourceDetail": "X · Bing 搜索",
+      "contextHint": "site:nodeseek.com 免费 API 额度",
+      "sourceType": "community",
+      "verified": false,
+      "verifiedAt": null,
+      "featured": null,
+      "risk": "high",
+      "score": 38,
+      "steps": [],
+      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
+      "publishedAt": "2026-12-30T20:28:37.652Z",
+      "discoveredAt": "2026-12-30T20:28:37.652Z",
+      "curated": false,
+      "firstSeenAt": "2026-12-30T20:28:37.652Z",
+      "firstSeenLabel": "2026-12-31 04:28"
+    },
+    {
+      "id": "community-a63fa87afa80",
+      "type": "community",
+      "category": "community",
+      "categoryLabel": "社区线索",
+      "title": "瑟提 on X: \"卧槽！这波AMD官方扛大旗！之前免费送显卡算 ...",
+      "summary": "卧槽！ 这波AMD官方扛大旗！ 之前免费送显卡算力，现在连API额度都开始送了！ 注册领个 Key 就能调，每天零点自动重置额度，还不扣之前领的 GPU 算力积分，同时兼容 OpenAI 和 Anthropic 格式，能免费用DeepSeek V4.1 Flash 1214！",
+      "value": "免费福利",
+      "valueNote": "社区线报 · 自辨风险",
+      "region": "cn",
+      "tags": [
+        "社区线索",
+        "第三方"
+      ],
+      "eligibility": [],
+      "deadline": null,
+      "url": "https://x.com/SeTi553191/status/2138229108475678869",
+      "officialUrl": null,
+      "source": "X · Bing 搜索",
+      "sourceName": "Bing",
+      "sourceDetail": "X · Bing 搜索",
+      "contextHint": "site:nodeseek.com 免费 API 额度",
+      "sourceType": "community",
+      "verified": false,
+      "verifiedAt": null,
+      "featured": null,
+      "risk": "high",
+      "score": 38,
+      "steps": [],
+      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
+      "publishedAt": "2026-12-30T20:28:37.652Z",
+      "discoveredAt": "2026-12-30T20:28:37.652Z",
+      "curated": false,
+      "firstSeenAt": "2026-12-30T20:28:37.652Z",
+      "firstSeenLabel": "2026-12-31 04:28"
+    },
+    {
+      "id": "community-d55fefe46154",
+      "type": "community",
+      "category": "community",
+      "categoryLabel": "社区线索",
+      "title": "RUBY红颜 on X: \"这种“拿对话换无限额度”的免费 API，最大的 ...",
+      "summary": "这种“拿对话换无限额度”的免费 API，最大的坑从来不是额度缩水，而是所谓“脱敏”兜不住代码里的业务上下文和误贴进去的密钥。 真想薅这波免费额度，建议只拿它跑公开算法题、一次性脚手架或独立测试沙盒，绝对别直接挂公司仓库和带 .env 的本地项目。",
+      "value": "免费福利",
+      "valueNote": "社区线报 · 自辨风险",
+      "region": "cn",
+      "tags": [
+        "社区线索",
+        "第三方"
+      ],
+      "eligibility": [],
+      "deadline": null,
+      "url": "https://x.com/xiaojiu367688/status/2136401312585527389",
+      "officialUrl": null,
+      "source": "X · Bing 搜索",
+      "sourceName": "Bing",
+      "sourceDetail": "X · Bing 搜索",
+      "contextHint": "site:nodeseek.com 免费 API 额度",
+      "sourceType": "community",
+      "verified": false,
+      "verifiedAt": null,
+      "featured": null,
+      "risk": "high",
+      "score": 38,
+      "steps": [],
+      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
+      "publishedAt": "2026-12-30T20:28:37.652Z",
+      "discoveredAt": "2026-12-30T20:28:37.652Z",
+      "curated": false,
+      "firstSeenAt": "2026-12-30T20:28:37.652Z",
+      "firstSeenLabel": "2026-12-31 04:28"
     },
     {
       "id": "community-1840ac6ba48a",
@@ -7455,11 +7419,47 @@
       "score": 38,
       "steps": [],
       "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
-      "publishedAt": "2026-12-30T20:27:45.872Z",
-      "discoveredAt": "2026-12-30T20:27:45.872Z",
+      "publishedAt": "2026-12-30T20:28:37.289Z",
+      "discoveredAt": "2026-12-30T20:28:37.289Z",
       "curated": false,
-      "firstSeenAt": "2026-12-30T20:27:45.872Z",
-      "firstSeenLabel": "2026-12-31 04:27"
+      "firstSeenAt": "2026-12-30T20:28:37.289Z",
+      "firstSeenLabel": "2026-12-31 04:28"
+    },
+    {
+      "id": "community-d5ed1bbf6574",
+      "type": "community",
+      "category": "free_quota",
+      "categoryLabel": "免费额度",
+      "title": "暴富财阀 on X: \"卧槽！！！Lightning AI 直接送免费云电脑了 ...",
+      "summary": "配置相当可以： * 4 核 CPU + 15GB 内存，运行在 Google Cloud（GCP） * 331GB 可用硬盘，免费档持久存储至少 50GB * 自带 VS Code 和终端，开箱即用 领取方式也简单： 1. 用 Google 或 GitHub 登录 2. 点击 Start a Studio 3. 选择 Free → Default（CPU） 4. 等待云电脑启动，直接开干！",
+      "value": "免费福利",
+      "valueNote": "社区线报 · 自辨风险",
+      "region": "cn",
+      "tags": [
+        "社区线索",
+        "第三方"
+      ],
+      "eligibility": [],
+      "deadline": null,
+      "url": "https://x.com/syexiansheng/status/2135953110451331153",
+      "officialUrl": null,
+      "source": "X · Bing 搜索",
+      "sourceName": "Bing",
+      "sourceDetail": "X · Bing 搜索",
+      "contextHint": "免费 API 额度 领取 AI",
+      "sourceType": "community",
+      "verified": false,
+      "verifiedAt": null,
+      "featured": null,
+      "risk": "high",
+      "score": 38,
+      "steps": [],
+      "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
+      "publishedAt": "2026-12-30T20:28:37.289Z",
+      "discoveredAt": "2026-12-30T20:28:37.289Z",
+      "curated": false,
+      "firstSeenAt": "2026-12-30T20:28:37.289Z",
+      "firstSeenLabel": "2026-12-31 04:28"
     },
     {
       "id": "offer-6c7cd18bc457",
@@ -7492,10 +7492,10 @@
       "steps": [],
       "warning": "自动抓取的优惠线索，领取前请以官方页面为准。",
       "publishedAt": "2026-12-30T19:31:39.000Z",
-      "discoveredAt": "2026-12-30T20:27:40.148Z",
+      "discoveredAt": "2026-12-30T20:28:31.382Z",
       "curated": false,
-      "firstSeenAt": "2026-12-30T20:27:40.148Z",
-      "firstSeenLabel": "2026-12-31 04:27"
+      "firstSeenAt": "2026-12-30T20:28:31.382Z",
+      "firstSeenLabel": "2026-12-31 04:28"
     },
     {
       "id": "news-fd1a7158e094",
@@ -9886,10 +9886,10 @@
       "steps": [],
       "warning": "社区线索，非官方来源；第三方中转站可能跑路或看到你的请求内容，勿大额充值、勿发送敏感数据。",
       "publishedAt": "2026-12-27T13:28:46.000Z",
-      "discoveredAt": "2026-12-30T20:27:41.081Z",
+      "discoveredAt": "2026-12-30T20:28:32.180Z",
       "curated": false,
-      "firstSeenAt": "2026-12-30T20:27:41.081Z",
-      "firstSeenLabel": "2026-12-31 04:27"
+      "firstSeenAt": "2026-12-30T20:28:32.180Z",
+      "firstSeenLabel": "2026-12-31 04:28"
     },
     {
       "id": "community-babfd38898f3",
@@ -12098,10 +12098,10 @@
       "steps": [],
       "warning": "自动抓取的优惠线索，领取前请以官方页面为准。",
       "publishedAt": "2026-10-28T07:00:00.000Z",
-      "discoveredAt": "2026-12-30T20:27:40.152Z",
+      "discoveredAt": "2026-12-30T20:28:31.386Z",
       "curated": false,
-      "firstSeenAt": "2026-12-30T20:27:40.152Z",
-      "firstSeenLabel": "2026-12-31 04:27"
+      "firstSeenAt": "2026-12-30T20:28:31.386Z",
+      "firstSeenLabel": "2026-12-31 04:28"
     },
     {
       "id": "offer-a0af8ecab861",
@@ -12297,18 +12297,8 @@
       "url": "https://blogs.nvidia.com/feed/",
       "region": "global",
       "ok": true,
-      "count": 8,
-      "lastFetchedAt": "2026-12-30T20:27:36.099Z"
-    },
-    {
-      "id": "deepmind",
-      "name": "Google DeepMind",
-      "type": "rss",
-      "url": "https://deepmind.google/blog/rss.xml",
-      "region": "global",
-      "ok": true,
-      "count": 8,
-      "lastFetchedAt": "2026-12-30T20:27:36.129Z"
+      "count": 10,
+      "lastFetchedAt": "2026-12-30T20:28:27.340Z"
     },
     {
       "id": "huggingface",
@@ -12318,37 +12308,7 @@
       "region": "global",
       "ok": true,
       "count": 8,
-      "lastFetchedAt": "2026-12-30T20:27:36.162Z"
-    },
-    {
-      "id": "google-ai",
-      "name": "Google AI Blog",
-      "type": "rss",
-      "url": "https://blog.google/technology/ai/rss/",
-      "region": "global",
-      "ok": true,
-      "count": 10,
-      "lastFetchedAt": "2026-12-30T20:27:36.201Z"
-    },
-    {
-      "id": "openai",
-      "name": "OpenAI News",
-      "type": "rss",
-      "url": "https://openai.com/news/rss.xml",
-      "region": "global",
-      "ok": true,
-      "count": 10,
-      "lastFetchedAt": "2026-12-30T20:27:36.436Z"
-    },
-    {
-      "id": "techcrunch-ai",
-      "name": "TechCrunch AI",
-      "type": "rss",
-      "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "region": "global",
-      "ok": true,
-      "count": 10,
-      "lastFetchedAt": "2026-12-30T20:27:36.450Z"
+      "lastFetchedAt": "2026-12-30T20:28:27.356Z"
     },
     {
       "id": "the-verge-ai",
@@ -12358,17 +12318,7 @@
       "region": "global",
       "ok": true,
       "count": 8,
-      "lastFetchedAt": "2026-12-30T20:27:36.453Z"
-    },
-    {
-      "id": "mit-ai",
-      "name": "MIT Technology Review AI",
-      "type": "rss",
-      "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
-      "region": "global",
-      "ok": true,
-      "count": 8,
-      "lastFetchedAt": "2026-12-30T20:27:36.509Z"
+      "lastFetchedAt": "2026-12-30T20:28:27.382Z"
     },
     {
       "id": "github-ai",
@@ -12378,7 +12328,17 @@
       "region": "global",
       "ok": true,
       "count": 8,
-      "lastFetchedAt": "2026-12-30T20:27:36.543Z"
+      "lastFetchedAt": "2026-12-30T20:28:27.417Z"
+    },
+    {
+      "id": "deepmind",
+      "name": "Google DeepMind",
+      "type": "rss",
+      "url": "https://deepmind.google/blog/rss.xml",
+      "region": "global",
+      "ok": true,
+      "count": 8,
+      "lastFetchedAt": "2026-12-30T20:28:27.454Z"
     },
     {
       "id": "ars-ai",
@@ -12388,7 +12348,47 @@
       "region": "global",
       "ok": true,
       "count": 8,
-      "lastFetchedAt": "2026-12-30T20:27:36.575Z"
+      "lastFetchedAt": "2026-12-30T20:28:27.486Z"
+    },
+    {
+      "id": "nvidia",
+      "name": "NVIDIA Blog",
+      "type": "rss",
+      "url": "https://blogs.nvidia.com/feed/",
+      "region": "global",
+      "ok": true,
+      "count": 8,
+      "lastFetchedAt": "2026-12-30T20:28:27.505Z"
+    },
+    {
+      "id": "mit-ai",
+      "name": "MIT Technology Review AI",
+      "type": "rss",
+      "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "region": "global",
+      "ok": true,
+      "count": 8,
+      "lastFetchedAt": "2026-12-30T20:28:27.513Z"
+    },
+    {
+      "id": "techcrunch-ai",
+      "name": "TechCrunch AI",
+      "type": "rss",
+      "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "region": "global",
+      "ok": true,
+      "count": 10,
+      "lastFetchedAt": "2026-12-30T20:28:27.539Z"
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI Blog",
+      "type": "rss",
+      "url": "https://blog.google/technology/ai/rss/",
+      "region": "global",
+      "ok": true,
+      "count": 10,
+      "lastFetchedAt": "2026-12-30T20:28:27.591Z"
     },
     {
       "id": "ithome",
@@ -12398,7 +12398,7 @@
       "region": "cn",
       "ok": true,
       "count": 8,
-      "lastFetchedAt": "2026-12-30T20:27:37.101Z"
+      "lastFetchedAt": "2026-12-30T20:28:28.153Z"
     },
     {
       "id": "producthunt",
@@ -12408,7 +12408,7 @@
       "region": "global",
       "ok": true,
       "count": 5,
-      "lastFetchedAt": "2026-12-30T20:27:37.396Z"
+      "lastFetchedAt": "2026-12-30T20:28:28.437Z"
     },
     {
       "id": "jiqizhixin",
@@ -12418,7 +12418,7 @@
       "region": "cn",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-30T20:27:37.889Z"
+      "lastFetchedAt": "2026-12-30T20:28:29.200Z"
     },
     {
       "id": "qbitai",
@@ -12428,7 +12428,7 @@
       "region": "cn",
       "ok": true,
       "count": 8,
-      "lastFetchedAt": "2026-12-30T20:27:37.968Z"
+      "lastFetchedAt": "2026-12-30T20:28:29.264Z"
     },
     {
       "id": "ifanr",
@@ -12438,7 +12438,7 @@
       "region": "cn",
       "ok": true,
       "count": 6,
-      "lastFetchedAt": "2026-12-30T20:27:38.314Z"
+      "lastFetchedAt": "2026-12-30T20:28:29.423Z"
     },
     {
       "id": "sspai",
@@ -12448,7 +12448,7 @@
       "region": "cn",
       "ok": true,
       "count": 2,
-      "lastFetchedAt": "2026-12-30T20:27:38.406Z"
+      "lastFetchedAt": "2026-12-30T20:28:29.593Z"
     },
     {
       "id": "leiphone",
@@ -12459,37 +12459,7 @@
       "ok": false,
       "count": 0,
       "error": "HTTP 403",
-      "lastFetchedAt": "2026-12-30T20:27:39.058Z"
-    },
-    {
-      "id": "gnews-zh-student",
-      "name": "Google News · AI 学生 免费 认证",
-      "type": "search",
-      "url": "https://news.google.com/rss/search?q=AI%20%E5%AD%A6%E7%94%9F%20%E5%85%8D%E8%B4%B9%20%E8%AE%A4%E8%AF%81",
-      "region": "cn",
-      "ok": true,
-      "count": 1,
-      "lastFetchedAt": "2026-12-30T20:27:39.423Z"
-    },
-    {
-      "id": "gnews-zh-quota",
-      "name": "Google News · 大模型 免费额度",
-      "type": "search",
-      "url": "https://news.google.com/rss/search?q=%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E5%85%8D%E8%B4%B9%E9%A2%9D%E5%BA%A6",
-      "region": "cn",
-      "ok": true,
-      "count": 3,
-      "lastFetchedAt": "2026-12-30T20:27:39.451Z"
-    },
-    {
-      "id": "gnews-zh-bailian",
-      "name": "Google News · 阿里云百炼 免费额度",
-      "type": "search",
-      "url": "https://news.google.com/rss/search?q=%E9%98%BF%E9%87%8C%E4%BA%91%E7%99%BE%E7%82%BC%20%E5%85%8D%E8%B4%B9%E9%A2%9D%E5%BA%A6",
-      "region": "cn",
-      "ok": true,
-      "count": 0,
-      "lastFetchedAt": "2026-12-30T20:27:39.464Z"
+      "lastFetchedAt": "2026-12-30T20:28:30.428Z"
     },
     {
       "id": "gnews-zh-free-token",
@@ -12499,37 +12469,37 @@
       "region": "cn",
       "ok": true,
       "count": 4,
-      "lastFetchedAt": "2026-12-30T20:27:39.545Z"
+      "lastFetchedAt": "2026-12-30T20:28:30.773Z"
     },
     {
-      "id": "gnews-zh-ark",
-      "name": "Google News · 火山方舟 免费",
+      "id": "gnews-zh-student",
+      "name": "Google News · AI 学生 免费 认证",
       "type": "search",
-      "url": "https://news.google.com/rss/search?q=%E7%81%AB%E5%B1%B1%E6%96%B9%E8%88%9F%20%E5%85%8D%E8%B4%B9",
+      "url": "https://news.google.com/rss/search?q=AI%20%E5%AD%A6%E7%94%9F%20%E5%85%8D%E8%B4%B9%20%E8%AE%A4%E8%AF%81",
+      "region": "cn",
+      "ok": true,
+      "count": 1,
+      "lastFetchedAt": "2026-12-30T20:28:30.796Z"
+    },
+    {
+      "id": "gnews-zh-bailian",
+      "name": "Google News · 阿里云百炼 免费额度",
+      "type": "search",
+      "url": "https://news.google.com/rss/search?q=%E9%98%BF%E9%87%8C%E4%BA%91%E7%99%BE%E7%82%BC%20%E5%85%8D%E8%B4%B9%E9%A2%9D%E5%BA%A6",
       "region": "cn",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-30T20:27:39.683Z"
+      "lastFetchedAt": "2026-12-30T20:28:30.808Z"
     },
     {
-      "id": "gnews-zh-tencent",
-      "name": "Google News · 腾讯云 免费 token",
+      "id": "gnews-zh-quota",
+      "name": "Google News · 大模型 免费额度",
       "type": "search",
-      "url": "https://news.google.com/rss/search?q=%E8%85%BE%E8%AE%AF%E4%BA%91%20%E5%85%8D%E8%B4%B9%20token",
+      "url": "https://news.google.com/rss/search?q=%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E5%85%8D%E8%B4%B9%E9%A2%9D%E5%BA%A6",
       "region": "cn",
       "ok": true,
-      "count": 0,
-      "lastFetchedAt": "2026-12-30T20:27:39.783Z"
-    },
-    {
-      "id": "gnews-zh-public",
-      "name": "Google News · 公益站 免费 API",
-      "type": "search",
-      "url": "https://news.google.com/rss/search?q=%E5%85%AC%E7%9B%8A%E7%AB%99%20%E5%85%8D%E8%B4%B9%20API",
-      "region": "cn",
-      "ok": true,
-      "count": 0,
-      "lastFetchedAt": "2026-12-30T20:27:39.828Z"
+      "count": 3,
+      "lastFetchedAt": "2026-12-30T20:28:30.857Z"
     },
     {
       "id": "gnews-zh-relay",
@@ -12539,7 +12509,37 @@
       "region": "cn",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-30T20:27:39.859Z"
+      "lastFetchedAt": "2026-12-30T20:28:31.014Z"
+    },
+    {
+      "id": "gnews-zh-ark",
+      "name": "Google News · 火山方舟 免费",
+      "type": "search",
+      "url": "https://news.google.com/rss/search?q=%E7%81%AB%E5%B1%B1%E6%96%B9%E8%88%9F%20%E5%85%8D%E8%B4%B9",
+      "region": "cn",
+      "ok": true,
+      "count": 0,
+      "lastFetchedAt": "2026-12-30T20:28:31.050Z"
+    },
+    {
+      "id": "gnews-zh-public",
+      "name": "Google News · 公益站 免费 API",
+      "type": "search",
+      "url": "https://news.google.com/rss/search?q=%E5%85%AC%E7%9B%8A%E7%AB%99%20%E5%85%8D%E8%B4%B9%20API",
+      "region": "cn",
+      "ok": true,
+      "count": 0,
+      "lastFetchedAt": "2026-12-30T20:28:31.064Z"
+    },
+    {
+      "id": "gnews-zh-tencent",
+      "name": "Google News · 腾讯云 免费 token",
+      "type": "search",
+      "url": "https://news.google.com/rss/search?q=%E8%85%BE%E8%AE%AF%E4%BA%91%20%E5%85%8D%E8%B4%B9%20token",
+      "region": "cn",
+      "ok": true,
+      "count": 0,
+      "lastFetchedAt": "2026-12-30T20:28:31.089Z"
     },
     {
       "id": "gnews-en-credits",
@@ -12549,27 +12549,7 @@
       "region": "global",
       "ok": true,
       "count": 7,
-      "lastFetchedAt": "2026-12-30T20:27:40.152Z"
-    },
-    {
-      "id": "gnews-en-llm",
-      "name": "Google News · free LLM API",
-      "type": "search",
-      "url": "https://news.google.com/rss/search?q=free%20LLM%20API",
-      "region": "global",
-      "ok": true,
-      "count": 0,
-      "lastFetchedAt": "2026-12-30T20:27:40.201Z"
-    },
-    {
-      "id": "gnews-en-copilot",
-      "name": "Google News · GitHub Copilot students",
-      "type": "search",
-      "url": "https://news.google.com/rss/search?q=GitHub%20Copilot%20students",
-      "region": "global",
-      "ok": true,
-      "count": 0,
-      "lastFetchedAt": "2026-12-30T20:27:40.220Z"
+      "lastFetchedAt": "2026-12-30T20:28:31.386Z"
     },
     {
       "id": "gnews-en-student",
@@ -12579,7 +12559,27 @@
       "region": "global",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-30T20:27:40.326Z"
+      "lastFetchedAt": "2026-12-30T20:28:31.407Z"
+    },
+    {
+      "id": "gnews-en-llm",
+      "name": "Google News · free LLM API",
+      "type": "search",
+      "url": "https://news.google.com/rss/search?q=free%20LLM%20API",
+      "region": "global",
+      "ok": true,
+      "count": 0,
+      "lastFetchedAt": "2026-12-30T20:28:31.426Z"
+    },
+    {
+      "id": "gnews-en-copilot",
+      "name": "Google News · GitHub Copilot students",
+      "type": "search",
+      "url": "https://news.google.com/rss/search?q=GitHub%20Copilot%20students",
+      "region": "global",
+      "ok": true,
+      "count": 0,
+      "lastFetchedAt": "2026-12-30T20:28:31.451Z"
     },
     {
       "id": "gnews-en-nvidia",
@@ -12589,17 +12589,7 @@
       "region": "global",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-30T20:27:40.562Z"
-    },
-    {
-      "id": "gnews-en-gemini",
-      "name": "Google News · Google AI students free",
-      "type": "search",
-      "url": "https://news.google.com/rss/search?q=Google%20AI%20students%20free",
-      "region": "global",
-      "ok": true,
-      "count": 0,
-      "lastFetchedAt": "2026-12-30T20:27:40.617Z"
+      "lastFetchedAt": "2026-12-30T20:28:31.663Z"
     },
     {
       "id": "gnews-en-relay",
@@ -12609,7 +12599,7 @@
       "region": "global",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-30T20:27:40.622Z"
+      "lastFetchedAt": "2026-12-30T20:28:31.699Z"
     },
     {
       "id": "gnews-en-openrouter",
@@ -12619,7 +12609,17 @@
       "region": "global",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-30T20:27:40.703Z"
+      "lastFetchedAt": "2026-12-30T20:28:31.816Z"
+    },
+    {
+      "id": "gnews-en-gemini",
+      "name": "Google News · Google AI students free",
+      "type": "search",
+      "url": "https://news.google.com/rss/search?q=Google%20AI%20students%20free",
+      "region": "global",
+      "ok": true,
+      "count": 0,
+      "lastFetchedAt": "2026-12-30T20:28:31.947Z"
     },
     {
       "id": "gnews-zh-linuxdo-welfare",
@@ -12629,17 +12629,7 @@
       "region": "cn",
       "ok": true,
       "count": 2,
-      "lastFetchedAt": "2026-12-30T20:27:40.976Z"
-    },
-    {
-      "id": "gnews-zh-signup-token",
-      "name": "Google News · 注册送 token",
-      "type": "search",
-      "url": "https://news.google.com/rss/search?q=%E6%B3%A8%E5%86%8C%E9%80%81%20token",
-      "region": "cn",
-      "ok": true,
-      "count": 5,
-      "lastFetchedAt": "2026-12-30T20:27:41.027Z"
+      "lastFetchedAt": "2026-12-30T20:28:31.997Z"
     },
     {
       "id": "gnews-zh-linuxdo-trial",
@@ -12649,7 +12639,7 @@
       "region": "cn",
       "ok": true,
       "count": 2,
-      "lastFetchedAt": "2026-12-30T20:27:41.058Z"
+      "lastFetchedAt": "2026-12-30T20:28:32.110Z"
     },
     {
       "id": "gnews-zh-nodeseek-benefit",
@@ -12659,7 +12649,17 @@
       "region": "cn",
       "ok": true,
       "count": 12,
-      "lastFetchedAt": "2026-12-30T20:27:41.082Z"
+      "lastFetchedAt": "2026-12-30T20:28:32.182Z"
+    },
+    {
+      "id": "gnews-zh-signup-token",
+      "name": "Google News · 注册送 token",
+      "type": "search",
+      "url": "https://news.google.com/rss/search?q=%E6%B3%A8%E5%86%8C%E9%80%81%20token",
+      "region": "cn",
+      "ok": true,
+      "count": 5,
+      "lastFetchedAt": "2026-12-30T20:28:32.238Z"
     },
     {
       "id": "gnews-zh-new-user-api",
@@ -12669,17 +12669,7 @@
       "region": "cn",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-30T20:27:41.313Z"
-    },
-    {
-      "id": "gnews-zh-freebie",
-      "name": "Google News · 白嫖 AI 额度 教程",
-      "type": "search",
-      "url": "https://news.google.com/rss/search?q=%E7%99%BD%E5%AB%96%20AI%20%E9%A2%9D%E5%BA%A6%20%E6%95%99%E7%A8%8B",
-      "region": "cn",
-      "ok": true,
-      "count": 0,
-      "lastFetchedAt": "2026-12-30T20:27:41.320Z"
+      "lastFetchedAt": "2026-12-30T20:28:32.281Z"
     },
     {
       "id": "gnews-zh-free-compute",
@@ -12689,7 +12679,17 @@
       "region": "cn",
       "ok": true,
       "count": 2,
-      "lastFetchedAt": "2026-12-30T20:27:41.369Z"
+      "lastFetchedAt": "2026-12-30T20:28:32.359Z"
+    },
+    {
+      "id": "gnews-zh-freebie",
+      "name": "Google News · 白嫖 AI 额度 教程",
+      "type": "search",
+      "url": "https://news.google.com/rss/search?q=%E7%99%BD%E5%AB%96%20AI%20%E9%A2%9D%E5%BA%A6%20%E6%95%99%E7%A8%8B",
+      "region": "cn",
+      "ok": true,
+      "count": 0,
+      "lastFetchedAt": "2026-12-30T20:28:32.429Z"
     },
     {
       "id": "gnews-zh-ai-membership",
@@ -12699,7 +12699,7 @@
       "region": "cn",
       "ok": true,
       "count": 1,
-      "lastFetchedAt": "2026-12-30T20:27:41.408Z"
+      "lastFetchedAt": "2026-12-30T20:28:32.549Z"
     },
     {
       "id": "gnews-en-signup-credits",
@@ -12709,7 +12709,7 @@
       "region": "global",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-30T20:27:41.705Z"
+      "lastFetchedAt": "2026-12-30T20:28:32.664Z"
     },
     {
       "id": "gnews-en-free-gpu",
@@ -12719,7 +12719,7 @@
       "region": "global",
       "ok": true,
       "count": 1,
-      "lastFetchedAt": "2026-12-30T20:27:41.716Z"
+      "lastFetchedAt": "2026-12-30T20:28:32.764Z"
     },
     {
       "id": "gnews-en-new-user-credits",
@@ -12729,7 +12729,7 @@
       "region": "global",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-30T20:27:41.753Z"
+      "lastFetchedAt": "2026-12-30T20:28:32.803Z"
     },
     {
       "id": "baidu-zh-new-user-credit",
@@ -12739,7 +12739,7 @@
       "region": "cn",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-30T20:27:44.413Z"
+      "lastFetchedAt": "2026-12-30T20:28:35.639Z"
     },
     {
       "id": "baidu-zh-signup-token",
@@ -12749,7 +12749,7 @@
       "region": "cn",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-30T20:27:44.420Z"
+      "lastFetchedAt": "2026-12-30T20:28:35.656Z"
     },
     {
       "id": "baidu-zh-free-api",
@@ -12759,7 +12759,7 @@
       "region": "cn",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-30T20:27:44.693Z"
+      "lastFetchedAt": "2026-12-30T20:28:35.933Z"
     },
     {
       "id": "baidu-zh-free-membership",
@@ -12769,7 +12769,7 @@
       "region": "cn",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-30T20:27:44.702Z"
+      "lastFetchedAt": "2026-12-30T20:28:35.956Z"
     },
     {
       "id": "baidu-zh-free-trial",
@@ -12779,7 +12779,7 @@
       "region": "cn",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-30T20:27:44.973Z"
+      "lastFetchedAt": "2026-12-30T20:28:36.229Z"
     },
     {
       "id": "baidu-zh-free-compute",
@@ -12789,7 +12789,7 @@
       "region": "cn",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-30T20:27:44.980Z"
+      "lastFetchedAt": "2026-12-30T20:28:36.257Z"
     },
     {
       "id": "baidu-zh-student",
@@ -12799,7 +12799,7 @@
       "region": "cn",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-30T20:27:45.256Z"
+      "lastFetchedAt": "2026-12-30T20:28:36.523Z"
     },
     {
       "id": "baidu-zh-freebie",
@@ -12809,7 +12809,7 @@
       "region": "cn",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-30T20:27:45.258Z"
+      "lastFetchedAt": "2026-12-30T20:28:36.557Z"
     },
     {
       "id": "baidu-zh-forum-v2ex",
@@ -12819,7 +12819,7 @@
       "region": "cn",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-30T20:27:45.534Z"
+      "lastFetchedAt": "2026-12-30T20:28:36.821Z"
     },
     {
       "id": "baidu-zh-forum-linuxdo",
@@ -12829,27 +12829,7 @@
       "region": "cn",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-30T20:27:45.539Z"
-    },
-    {
-      "id": "bing-zh-signup-token",
-      "name": "Bing · AI 平台 注册送 token 免费",
-      "type": "search",
-      "url": "https://www.bing.com/search?q=AI%20%E5%B9%B3%E5%8F%B0%20%E6%B3%A8%E5%86%8C%E9%80%81%20token%20%E5%85%8D%E8%B4%B9&format=rss",
-      "region": "cn",
-      "ok": true,
-      "count": 0,
-      "lastFetchedAt": "2026-12-30T20:27:45.678Z"
-    },
-    {
-      "id": "bing-zh-new-user-credit",
-      "name": "Bing · AI 新用户 免费 额度 领取",
-      "type": "search",
-      "url": "https://www.bing.com/search?q=AI%20%E6%96%B0%E7%94%A8%E6%88%B7%20%E5%85%8D%E8%B4%B9%20%E9%A2%9D%E5%BA%A6%20%E9%A2%86%E5%8F%96&format=rss",
-      "region": "cn",
-      "ok": true,
-      "count": 0,
-      "lastFetchedAt": "2026-12-30T20:27:45.784Z"
+      "lastFetchedAt": "2026-12-30T20:28:36.856Z"
     },
     {
       "id": "baidu-zh-forum-nodeseek",
@@ -12859,7 +12839,27 @@
       "region": "cn",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-30T20:27:45.815Z"
+      "lastFetchedAt": "2026-12-30T20:28:37.118Z"
+    },
+    {
+      "id": "bing-zh-signup-token",
+      "name": "Bing · AI 平台 注册送 token 免费",
+      "type": "search",
+      "url": "https://www.bing.com/search?q=AI%20%E5%B9%B3%E5%8F%B0%20%E6%B3%A8%E5%86%8C%E9%80%81%20token%20%E5%85%8D%E8%B4%B9&format=rss",
+      "region": "cn",
+      "ok": true,
+      "count": 0,
+      "lastFetchedAt": "2026-12-30T20:28:37.200Z"
+    },
+    {
+      "id": "bing-zh-new-user-credit",
+      "name": "Bing · AI 新用户 免费 额度 领取",
+      "type": "search",
+      "url": "https://www.bing.com/search?q=AI%20%E6%96%B0%E7%94%A8%E6%88%B7%20%E5%85%8D%E8%B4%B9%20%E9%A2%9D%E5%BA%A6%20%E9%A2%86%E5%8F%96&format=rss",
+      "region": "cn",
+      "ok": true,
+      "count": 0,
+      "lastFetchedAt": "2026-12-30T20:28:37.231Z"
     },
     {
       "id": "bing-zh-free-api",
@@ -12869,7 +12869,7 @@
       "region": "cn",
       "ok": true,
       "count": 2,
-      "lastFetchedAt": "2026-12-30T20:27:45.873Z"
+      "lastFetchedAt": "2026-12-30T20:28:37.289Z"
     },
     {
       "id": "bing-zh-free-membership",
@@ -12879,7 +12879,7 @@
       "region": "cn",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-30T20:27:45.900Z"
+      "lastFetchedAt": "2026-12-30T20:28:37.402Z"
     },
     {
       "id": "bing-zh-free-compute",
@@ -12889,7 +12889,7 @@
       "region": "cn",
       "ok": true,
       "count": 2,
-      "lastFetchedAt": "2026-12-30T20:27:45.981Z"
+      "lastFetchedAt": "2026-12-30T20:28:37.509Z"
     },
     {
       "id": "bing-zh-forum-v2ex",
@@ -12899,7 +12899,17 @@
       "region": "cn",
       "ok": true,
       "count": 2,
-      "lastFetchedAt": "2026-12-30T20:27:45.992Z"
+      "lastFetchedAt": "2026-12-30T20:28:37.578Z"
+    },
+    {
+      "id": "bing-zh-forum-v2ex",
+      "name": "Bing · site:v2ex.com 免费 token 注册送",
+      "type": "search",
+      "url": "https://www.bing.com/search?q=site%3Av2ex.com%20%E5%85%8D%E8%B4%B9%20token%20%E6%B3%A8%E5%86%8C%E9%80%81&format=rss",
+      "region": "cn",
+      "ok": true,
+      "count": 2,
+      "lastFetchedAt": "2026-12-30T20:28:37.629Z"
     },
     {
       "id": "bing-zh-forum-nodeseek",
@@ -12909,17 +12919,7 @@
       "region": "cn",
       "ok": true,
       "count": 8,
-      "lastFetchedAt": "2026-12-30T20:27:46.101Z"
-    },
-    {
-      "id": "bing-zh-forum-linuxdo",
-      "name": "Bing · site:linux.do 免费 额度 领取",
-      "type": "search",
-      "url": "https://www.bing.com/search?q=site%3Alinux.do%20%E5%85%8D%E8%B4%B9%20%E9%A2%9D%E5%BA%A6%20%E9%A2%86%E5%8F%96&format=rss",
-      "region": "cn",
-      "ok": true,
-      "count": 2,
-      "lastFetchedAt": "2026-12-30T20:27:46.106Z"
+      "lastFetchedAt": "2026-12-30T20:28:37.653Z"
     },
     {
       "id": "bing-en-new-user-credits",
@@ -12929,17 +12929,7 @@
       "region": "global",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-30T20:27:46.248Z"
-    },
-    {
-      "id": "bing-en-free-gpu",
-      "name": "Bing · free GPU credits trial",
-      "type": "search",
-      "url": "https://www.bing.com/search?q=free%20GPU%20credits%20trial&format=rss",
-      "region": "global",
-      "ok": true,
-      "count": 0,
-      "lastFetchedAt": "2026-12-30T20:27:46.351Z"
+      "lastFetchedAt": "2026-12-30T20:28:37.755Z"
     },
     {
       "id": "bing-en-free-credits",
@@ -12949,7 +12939,17 @@
       "region": "global",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-30T20:27:46.359Z"
+      "lastFetchedAt": "2026-12-30T20:28:37.789Z"
+    },
+    {
+      "id": "bing-en-free-gpu",
+      "name": "Bing · free GPU credits trial",
+      "type": "search",
+      "url": "https://www.bing.com/search?q=free%20GPU%20credits%20trial&format=rss",
+      "region": "global",
+      "ok": true,
+      "count": 0,
+      "lastFetchedAt": "2026-12-30T20:28:37.857Z"
     },
     {
       "id": "bing-zh-x-free",
@@ -12959,7 +12959,7 @@
       "region": "global",
       "ok": true,
       "count": 2,
-      "lastFetchedAt": "2026-12-30T20:27:46.461Z"
+      "lastFetchedAt": "2026-12-30T20:28:37.888Z"
     },
     {
       "id": "bing-en-x-free",
@@ -12969,27 +12969,7 @@
       "region": "global",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-30T20:27:46.474Z"
-    },
-    {
-      "id": "hn-free-credits",
-      "name": "Hacker News · free AI credits",
-      "type": "search",
-      "url": "https://hn.algolia.com/?query=free%20AI%20credits",
-      "region": "global",
-      "ok": true,
-      "count": 2,
-      "lastFetchedAt": "2026-12-30T20:27:46.913Z"
-    },
-    {
-      "id": "hn-student",
-      "name": "Hacker News · AI student offer",
-      "type": "search",
-      "url": "https://hn.algolia.com/?query=AI%20student%20offer",
-      "region": "global",
-      "ok": true,
-      "count": 0,
-      "lastFetchedAt": "2026-12-30T20:27:46.984Z"
+      "lastFetchedAt": "2026-12-30T20:28:38.092Z"
     },
     {
       "id": "hn-free-api",
@@ -12999,7 +12979,37 @@
       "region": "global",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-30T20:27:47.069Z"
+      "lastFetchedAt": "2026-12-30T20:28:38.461Z"
+    },
+    {
+      "id": "hn-free-credits",
+      "name": "Hacker News · free AI credits",
+      "type": "search",
+      "url": "https://hn.algolia.com/?query=free%20AI%20credits",
+      "region": "global",
+      "ok": true,
+      "count": 2,
+      "lastFetchedAt": "2026-12-30T20:28:38.500Z"
+    },
+    {
+      "id": "hn-student",
+      "name": "Hacker News · AI student offer",
+      "type": "search",
+      "url": "https://hn.algolia.com/?query=AI%20student%20offer",
+      "region": "global",
+      "ok": true,
+      "count": 0,
+      "lastFetchedAt": "2026-12-30T20:28:38.582Z"
+    },
+    {
+      "id": "hn-free-api",
+      "name": "Hacker News · free LLM API",
+      "type": "search",
+      "url": "https://hn.algolia.com/?query=free%20LLM%20API",
+      "region": "global",
+      "ok": true,
+      "count": 1,
+      "lastFetchedAt": "2026-12-30T20:28:38.676Z"
     },
     {
       "id": "v2ex",
@@ -13009,37 +13019,7 @@
       "region": "cn",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-30T20:27:47.208Z"
-    },
-    {
-      "id": "v2ex-openai",
-      "name": "V2EX · OpenAI",
-      "type": "community",
-      "url": "https://www.v2ex.com/feed/openai.xml",
-      "region": "cn",
-      "ok": true,
-      "count": 1,
-      "lastFetchedAt": "2026-12-30T20:27:47.316Z"
-    },
-    {
-      "id": "v2ex-claude",
-      "name": "V2EX · Claude",
-      "type": "community",
-      "url": "https://www.v2ex.com/feed/claude.xml",
-      "region": "cn",
-      "ok": true,
-      "count": 1,
-      "lastFetchedAt": "2026-12-30T20:27:47.333Z"
-    },
-    {
-      "id": "v2ex-deepseek",
-      "name": "V2EX · DeepSeek",
-      "type": "community",
-      "url": "https://www.v2ex.com/feed/deepseek.xml",
-      "region": "cn",
-      "ok": true,
-      "count": 0,
-      "lastFetchedAt": "2026-12-30T20:27:47.444Z"
+      "lastFetchedAt": "2026-12-30T20:28:38.699Z"
     },
     {
       "id": "v2ex-gemini",
@@ -13049,7 +13029,27 @@
       "region": "cn",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-30T20:27:47.489Z"
+      "lastFetchedAt": "2026-12-30T20:28:38.746Z"
+    },
+    {
+      "id": "v2ex-claude",
+      "name": "V2EX · Claude",
+      "type": "community",
+      "url": "https://www.v2ex.com/feed/claude.xml",
+      "region": "cn",
+      "ok": true,
+      "count": 1,
+      "lastFetchedAt": "2026-12-30T20:28:38.778Z"
+    },
+    {
+      "id": "v2ex-deepseek",
+      "name": "V2EX · DeepSeek",
+      "type": "community",
+      "url": "https://www.v2ex.com/feed/deepseek.xml",
+      "region": "cn",
+      "ok": true,
+      "count": 0,
+      "lastFetchedAt": "2026-12-30T20:28:38.814Z"
     },
     {
       "id": "nodeseek",
@@ -13059,7 +13059,7 @@
       "region": "cn",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-30T20:27:47.615Z"
+      "lastFetchedAt": "2026-12-30T20:28:38.931Z"
     },
     {
       "id": "jliushi-ai-relay",
@@ -13069,7 +13069,7 @@
       "region": "global",
       "ok": true,
       "count": 5,
-      "lastFetchedAt": "2026-12-30T20:27:47.735Z"
+      "lastFetchedAt": "2026-12-30T20:28:38.950Z"
     },
     {
       "id": "panxunying-welfare",
@@ -13079,7 +13079,7 @@
       "region": "global",
       "ok": true,
       "count": 0,
-      "lastFetchedAt": "2026-12-30T20:27:48.201Z"
+      "lastFetchedAt": "2026-12-30T20:28:39.107Z"
     }
   ],
   "guides": [
