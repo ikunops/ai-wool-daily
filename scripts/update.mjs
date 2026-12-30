@@ -98,10 +98,16 @@ const OFFER_TITLE_PATTERNS = [
 // Specific free-quota / free-token / student-discount benefit phrasing. Generic
 // "free software" (e.g. "a free timer app") must not be filed as an AI 羊毛 offer.
 const STRICT_DEAL_PATTERN =
-  /(?:免费|限免).{0,12}(?:token|tokens|额度|api|算力|算力券|核时|调用|积分|词元|次数|代金券|会员|套餐)|(?:token|tokens|额度|积分|算力|算力券|核时).{0,10}(?:免费|限免|赠送|白嫖|羊毛)|白嫖|赠送|注册送|送.{0,12}(?:token|tokens|credits?|额度|积分|词元|核时)|免费.{0,8}(?:领取|试用|体验|使用|天|个月|年|月)|学生.{0,8}(?:优惠|免费|福利|认证|折扣)|代金券|优惠券|体验金|新用户.{0,8}(?:送|赠|免费|领|福利)|free\s+(?:[\w$-]+\s+){0,2}(?:tokens?|credits?|tier|tiers|quota|trial)|(?:tokens?|credits?)\s+(?:for\s+free|giveaway|bonus)|free\s*\$\s*\d+|\$\s*\d+\s+(?:in\s+)?free\s+credits?|giveaway|student\s+(?:discount|offer|free|plan)|\b\d+\s*(?:free\s+)?credits?\b/i;
+  /(?:免费|限免).{0,12}(?:token|tokens|额度|api|算力|算力券|核时|调用|积分|词元|次数|代金券|会员|套餐)|(?:token|tokens|额度|积分|算力|算力券|核时).{0,10}(?:免费|限免|赠送|白嫖|羊毛)|白嫖|赠送|注册送|(?:送|领取|可领).{0,12}(?:tokens?|credits?|额度|积分|词元|核时|算力|api|会员)|免费.{0,8}(?:领取|试用|体验|使用|天|个月|年|月)|学生.{0,8}(?:优惠|免费|福利|认证|折扣)|代金券|优惠券|体验金|新用户.{0,8}(?:送|赠|免费|领|福利)|free\s+(?:[\w$-]+\s+){0,2}(?:tokens?|credits?|tier|tiers|quota|trial)|(?:tokens?|credits?)\s+(?:for\s+free|giveaway|bonus)|free\s*\$\s*\d+|\$\s*\d+\s+(?:in\s+)?free\s+credits?|giveaway|student\s+(?:discount|offer|free|plan)|\b\d+\s*(?:free\s+)?credits?\b/i;
 
 const AI_DEAL_CONTEXT_PATTERN =
   /ai|人工智能|大模型|模型|llm|gpt|claude|gemini|grok|deepseek|qwen|千问|通义|文心|豆包|混元|kimi|glm|智谱|星火|minimax|mistral|openai|anthropic|openrouter|nvidia|英伟达|copilot|cursor|agent|智能体|算力|算力券|核时|token|tokens|llm|gpu|推理|向量|embedding|开发者|api|中转站|公益站|云\b|阿里云|腾讯云|火山|百炼|硅基流动|魔搭|modelscope|hugging\s*face|github|超算/i;
+
+// STRICT_DEAL_PATTERN also matches generic wording like "注册送" and
+// "免费领取". Only a concrete benefit can stand in for a missing AI brand.
+function hasStrictAiBenefit(title) {
+  return STRICT_DEAL_PATTERN.test(title) && /tokens?|词元|额度|体验金|核时|算力|api|会员|credits?/i.test(title);
+}
 
 const xmlParser = new XMLParser({
   ignoreAttributes: false,
@@ -312,23 +318,53 @@ function titleTokens(title) {
   return tokens;
 }
 
-// Canonical event keys for the same real-world freebie event reported under
-// very different headlines across media outlets (e.g. 黄龙岛 Token 自由岛).
-const EVENT_ANCHORS = [
-  [/黄龙岛|token\s*(?:自由岛|free)|自由岛/i, "huanglongdao-token-island"],
-];
+const EVENT_ACTION = /(?:免费|限免|赠送?|送|可领|领取|申领|白嫖|\bfree\b|giveaway)/.source;
+const EVENT_BENEFIT = /(tokens?|词元|额度|体验金|核时|算力券?|api|会员|优惠码|credits?)/.source;
+const EVENT_ACTION_FIRST = new RegExp(`${EVENT_ACTION}[^;。!?]{0,20}?${EVENT_BENEFIT}`);
+const EVENT_BENEFIT_FIRST = new RegExp(`${EVENT_BENEFIT}\\s*${EVENT_ACTION}`);
+const BENEFIT_ALIASES = { tokens: "token", 词元: "token", credits: "credit", 算力券: "算力" };
 
-function isNearDuplicate(item, kept, keptTokens) {
-  const eventKey = (title) => {
-    for (const [re, key] of EVENT_ANCHORS) if (re.test(String(title || ""))) return key;
-    return "";
+function eventKeyForItem(item) {
+  const title = String(item.title || "").normalize("NFKC").toLowerCase();
+  // The same island campaign is reported as both free tokens and a membership.
+  if (/黄龙岛|自由岛|token\s*free.{0,4}岛/.test(title) && /token/.test(title)) return "黄龙岛:token";
+
+  const offer = title.match(EVENT_ACTION_FIRST) || title.match(EVENT_BENEFIT_FIRST);
+  if (!offer) return "";
+
+  // Keep the leading product, dropping media labels and campaign wording.
+  const lead = title
+    .slice(0, offer.index)
+    .split(";").at(-1)
+    .replace(/^.*(?:快讯|早报|晚报|show hn)\s*:\s*/, "")
+    .replace(/^(.+?平台).*/, "$1")
+    .split(/推荐官|活动|官方|开启|启动|推出|注册|新用户|限时|年终|邀请|福利/)[0];
+  const subject = lead.match(/^[\s【「"]*([a-z一-鿿][a-z0-9一-鿿-]+)/)?.[1];
+  if (!subject || (/[一-鿿]/.test(subject) && subject.length > 12)) return "";
+  if (/^(?:ai|平台|用户|分享.*|会员|额度|tokens?|api|credits?)$/.test(subject)) return "";
+  return `${subject}:${BENEFIT_ALIASES[offer[1]] || offer[1]}`;
+}
+
+function compareEventReports(a, b) {
+  // An undated result cannot displace a known original publication.
+  const published = (item) => {
+    const time = new Date(item.publishedAt ?? NaN).getTime();
+    return Number.isFinite(time) ? time : Infinity;
   };
-  const anchorA = eventKey(item.title);
+  return (
+    published(a) - published(b) ||
+    (b.score || 0) - (a.score || 0) ||
+    String(a.id || "").localeCompare(String(b.id || ""))
+  );
+}
+
+function isNearDuplicate(item, kept, keptTokens, eventKeys) {
   const tokens = titleTokens(item.title);
   for (let i = 0; i < kept.length; i += 1) {
+    // Known events have already been grouped. Similar boilerplate alone must
+    // not merge different platforms or benefits.
+    if (eventKeys.has(item) && eventKeys.has(kept[i])) continue;
     const other = keptTokens[i];
-    const anchorB = eventKey(kept[i].title);
-    if (anchorA && anchorB && anchorA === anchorB) return true;
     let inter = 0;
     for (const t of tokens) if (other.has(t)) inter += 1;
     if (
@@ -350,7 +386,7 @@ const COMMUNITY_BENEFIT_PATTERN =
 
 // Non-AI giveaways that frequently appear on community "福利羊毛" boards.
 const NON_AI_GIVEAWAY_PATTERN =
-  /EPIC|喜\+|喜➕|Steam|游戏|黑胶|网易云|QQ音乐|酷狗|牛奶|奶茶|肯德基|麦当劳|汉堡|话费|流量卡|手机卡|电话卡|KVM|独服|VPS|家宽|奈飞|Netflix|Disney\+?|Spotify|星之海|Win\s*11|Office|杀毒|Gear\s*浏览器|浏览器Pro/i;
+  /EPIC|喜\+|喜➕|Steam|游戏|黑胶|网易云|QQ音乐|酷狗|牛奶|奶茶|肯德基|麦当劳|汉堡|话费|流量卡|手机卡|电话卡|投屏|云电脑|\b(?:college|academic|course)\s+credits?\b|\bcredit\s+cards?\b|KVM|独服|VPS|家宽|奈飞|Netflix|Disney\+?|Spotify|星之海|Win\s*11|Office|杀毒|Gear\s*浏览器|浏览器Pro/i;
 const BOARD_LANDING_PATTERN =
   /^使用.+标记的话题|^热门.*话题$|^最新.*话题$|^(?:福利羊毛|搞七捻三|开发调优|资源荟萃|前沿快讯|人工智能)$|新的理想型社区/i;
 
@@ -419,16 +455,16 @@ export function isCommunityFreebieLead(title, extraText = "", contextText = "") 
   // Must describe an actual benefit being given (赠送/领取/免费使用/免费试用/
   // $X credit), not merely the word "重置" or a generic "免费加速".
   if (/重置/.test(clean) && !/送|赠|免费|领取|白嫖|credit|额度\s*\d/i.test(clean)) return false;
-  if (!/免费|白嫖|赠|送|领取|可领|\$\s*\d|credit|优惠码|体验金/i.test(clean)) return false;
-  if (!COMMUNITY_BENEFIT_PATTERN.test(clean)) return false;
-  // Filter pure explainers/risk warnings without dropping posts that say
-  // "上线送额度" / "平台发布免费福利" (OFFER_EXCLUDE_PATTERN blocks 上线/发布).
-  if (EXPLAINER_PATTERN.test(clean) && !COMMUNITY_BENEFIT_PATTERN.test(clean)) return false;
+  const strictBenefit = hasStrictAiBenefit(clean) && !EXPLAINER_PATTERN.test(clean);
+  if (!strictBenefit) {
+    if (!/免费|白嫖|赠|送|领取|可领|\$\s*\d|credit|优惠码|体验金/i.test(clean)) return false;
+    if (!COMMUNITY_BENEFIT_PATTERN.test(clean)) return false;
+  }
   if (/(跑路|骗局|避雷|风控|封号|测评|评测|横向对比|收费细则|涨价|缩水|割韭菜)/.test(clean)) return false;
   // Require the AI context to be in the title itself. The search query that
   // discovered a post ("AI 免费额度") is too broad to prove that an untitled
   // generic giveaway (screen-mirroring app, cloud PC, browser) is an AI freebie.
-  return matchesAny(clean, AI_KEYWORDS) || AI_DEAL_CONTEXT_PATTERN.test(clean);
+  return strictBenefit || matchesAny(clean, AI_KEYWORDS) || AI_DEAL_CONTEXT_PATTERN.test(clean);
 }
 
 /**
@@ -494,27 +530,43 @@ function isBenefitItem(item) {
  *   4 hero cards (`slice(0, 4)`) and any downstream slice are chronological.
  *   Curated editor offers only backfill when fewer than 4 auto benefits exist
  *   (still re-sorted together by time so order never breaks).
- * - `latest`: all types (including news and curated), strictly newest-first by
- *   `publishedAt` (never `firstSeenAt`/`discoveredAt`).
+ * - `latest`: all types (including news and curated), with one original report
+ *   per benefit event, strictly newest-first by `publishedAt`.
  */
 export function buildFeaturedItems(items, limit = 24) {
   const list = Array.isArray(items) ? items : [];
-  const benefitSorted = sortByLatest(list.filter(isBenefitItem));
-  const deduped = [];
+  const benefits = list.filter(isBenefitItem);
+  const eventKeys = new Map();
+  const originals = new Map();
+  // Pick originals before newest-first fuzzy matching can discard them.
+  for (const item of benefits) {
+    const key = eventKeyForItem(item);
+    if (!key) continue;
+    eventKeys.set(item, key);
+    const current = originals.get(key);
+    if (!current || compareEventReports(item, current) < 0) originals.set(key, item);
+  }
+  const isOriginal = (item) => !eventKeys.has(item) || originals.get(eventKeys.get(item)) === item;
+  const benefitSorted = sortByLatest(benefits.filter(isOriginal));
+  const picked = [];
   const tokenList = [];
   for (const item of benefitSorted) {
-    if (isNearDuplicate(item, deduped, tokenList)) continue;
-    deduped.push(item);
+    if (isNearDuplicate(item, picked, tokenList, eventKeys)) continue;
+    picked.push(item);
     tokenList.push(titleTokens(item.title));
   }
-  const curatedOffers = sortByLatest(list.filter((i) => i.curated && i.type === "offer"));
-  const picked =
-    deduped.length >= 4
-      ? deduped
-      : [...deduped, ...curatedOffers.filter((c) => !deduped.some((d) => d.id === c.id))];
+  if (picked.length < 4) {
+    const curatedOffers = sortByLatest(list.filter((i) => i.curated && i.type === "offer"));
+    for (const item of curatedOffers) {
+      const key = eventKeyForItem(item);
+      if (originals.has(key) || picked.some((d) => d.id === item.id)) continue;
+      if (key) originals.set(key, item);
+      picked.push(item);
+    }
+  }
   return {
     featured: sortByLatest(picked).slice(0, limit),
-    latest: sortByLatest(list).slice(0, 24),
+    latest: sortByLatest(list.filter(isOriginal)).slice(0, 24),
   };
 }
 
@@ -542,7 +594,7 @@ export function isOfferLike(title, sourceDetail, extraText = "", contextText = "
   // AI context must come from the result itself (title/description), never
   // solely from the discovery query: that lets non-AI "免费领取" ads slip in.
   const aiContext = AI_DEAL_CONTEXT_PATTERN.test(combined);
-  if (!aiContext) return false;
+  if (!aiContext) return hasStrictAiBenefit(title);
   if (STRICT_DEAL_PATTERN.test(title)) return true;
   return (
     OFFER_TITLE_PATTERNS.some((pattern) => pattern.test(title)) &&
@@ -975,7 +1027,10 @@ async function collectBingSearch(query) {
     if (/精选笔记|相关搜索|_百度搜索|百度一下/.test(title)) continue;
     if (BOARD_LANDING_PATTERN.test(title) || isNonAiGiveawayTitle(title)) continue;
     const description = htmlToText(raw.description || "");
-    const forum = forumNameFor(raw.link, title, raw.sourceName, query.q);
+    // Use only the result itself for forum detection: Bing sometimes ignores
+    // `site:` and returns x.com posts for a site:nodeseek.com query, which used
+    // to mislabel them as "NodeSeek · Bing 搜索".
+    const forum = forumNameFor(raw.link, title, raw.sourceName);
     const offerLike = isOfferLike(title, forum || "Bing", description, query.q);
     const communityLike = isCommunityFreebieLead(title, description, query.q);
     if (forum && !offerLike && !communityLike) continue;
@@ -1047,6 +1102,15 @@ async function collectHackerNews(query) {
   return items;
 }
 
+function hasCommunityAiContext(title, description) {
+  const combined = `${title} ${description}`;
+  return (
+    hasStrictAiBenefit(title) ||
+    matchesAny(combined, AI_KEYWORDS) ||
+    /api|token|gpt|claude|gemini|deepseek/i.test(combined)
+  );
+}
+
 async function collectCommunitySource(source) {
   const maxAgeDays = source.maxAgeDays || 14;
   if (source.type === "json-v2ex") {
@@ -1056,14 +1120,11 @@ async function collectCommunitySource(source) {
     for (const topic of topics) {
       const title = cleanCommunityTitle(topic?.title, "V2EX");
       const description = htmlToText(topic?.content || "");
-      const combined = `${title} ${description}`;
       const publishedAt = toIsoDate(topic?.created);
       if (!title || !isRecent(publishedAt, maxAgeDays)) continue;
       if (isQuestionOnlyTitle(title) || isNonAiGiveawayTitle(title)) continue;
       if (!isCommunityFreebieLead(title, description)) continue;
-      if (!matchesAny(combined, AI_KEYWORDS) && !/api|token|gpt|claude|gemini|deepseek/i.test(combined)) {
-        continue;
-      }
+      if (!hasCommunityAiContext(title, description)) continue;
       items.push(
         makeAutoItem({
           raw: {
@@ -1095,7 +1156,6 @@ async function collectCommunitySource(source) {
   );
   const items = [];
   for (const raw of rawItems) {
-    const combined = `${raw.title} ${raw.description}`;
     if (!isRecent(raw.publishedAt, maxAgeDays)) continue;
     const isV2exAtom = source.type === "v2ex-atom";
     const link = isV2exAtom ? String(raw.link || "").split("#")[0] : raw.link;
@@ -1103,9 +1163,7 @@ async function collectCommunitySource(source) {
     const title = cleanCommunityTitle(raw.title, source.name);
     if (BOARD_LANDING_PATTERN.test(title) || isNonAiGiveawayTitle(title)) continue;
     if (!isCommunityFreebieLead(title, raw.description)) continue;
-    if (!matchesAny(`${title} ${raw.description}`, AI_KEYWORDS) && !/api|token|gpt|claude|gemini|deepseek/i.test(combined)) {
-      continue;
-    }
+    if (!hasCommunityAiContext(title, raw.description)) continue;
     items.push(
       makeAutoItem({
         raw: { ...raw, title, link },

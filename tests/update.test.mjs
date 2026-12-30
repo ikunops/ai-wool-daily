@@ -131,8 +131,8 @@ test("isOfferLike accepts real free-credit offers and rejects marketing/tools/re
   assert.equal(isOfferLike("星流算力平台 新用户注册送 5000 万 Token", "Google News"), true);
   assert.equal(isOfferLike("超算互联网平台免费领算力", "Google News"), true);
   // Query context alone must not let a non-AI title through.
-  assert.equal(isOfferLike("星流平台 注册送一个月会员", "百度", "", "AI 会员 免费 领取"), false);
-  assert.equal(isOfferLike("星流平台 注册送一个月会员", "百度", ""), false);
+  assert.equal(isOfferLike("星流平台 注册送好礼", "百度", "", "AI 会员 免费 领取"), false);
+  assert.equal(isOfferLike("星流平台 注册送一个月会员", "百度", ""), true);
   assert.equal(isOfferLike("超算互联网平台注册送1000核时", "Google News"), true);
   assert.equal(isOfferLike("MacLock – a free, open-source timer to lock your Mac", "Hacker News"), false);
   assert.equal(isOfferLike("Free tools for AI agents – polls and timers", "Hacker News"), false);
@@ -141,14 +141,28 @@ test("isOfferLike accepts real free-credit offers and rejects marketing/tools/re
 });
 
 test("generic discovery lets brand-new AI platforms pass without hardcoded names, but not non-AI ones", () => {
-  assert.equal(isCommunityFreebieLead("星流平台免费领取会员", "", "AI 会员 免费 领取"), false);
+  assert.equal(isCommunityFreebieLead("星流平台免费领取好礼", "", "AI 会员 免费 领取"), false);
   assert.equal(isCommunityFreebieLead("星流平台免费领取 1000 万 token 额度", ""), true);
   assert.equal(isCommunityFreebieLead("幕连 | 全平台全设备都能用的免费无线投屏APP", "", "AI free credits"), false);
   assert.equal(isCommunityFreebieLead("逊梦云- 公益免费云电脑", "", "AI 免费额度"), false);
-  assert.equal(isCommunityFreebieLead("星流平台免费领取会员", ""), false);
+  assert.equal(isCommunityFreebieLead("星流平台免费领取会员", ""), true);
   assert.equal(isCommunityFreebieLead("超算平台注册送1000核时", ""), true);
   assert.equal(isOfferLike("星流平台官方送5000万Token", "Google News"), true);
   assert.equal(isOfferLike("超算互联网平台免费领算力", "Google News"), true);
+});
+
+test("explicit title benefits qualify without a known AI brand, generic giveaways do not", () => {
+  for (const title of ["小浣熊送Token", "小浣熊新用户注册送体验金", "小浣熊送额度"]) {
+    assert.equal(isCommunityFreebieLead(title, ""), true, title);
+    assert.equal(isOfferLike(title, "百度", ""), true, title);
+  }
+  for (const title of [
+    "幕连投屏", "公益云电脑", "逊梦云", "免费领取好礼", "幕连投屏免费领取会员", "游戏注册送体验金",
+    "Free college credits", "Free credit card", "小浣熊注册送体验金教程",
+  ]) {
+    assert.equal(isCommunityFreebieLead(title, ""), false, title);
+    assert.equal(isOfferLike(title, "百度", ""), false, title);
+  }
 });
 
 test("buildFeaturedItems puts newest auto-discovered offers on top and keeps latest chronological", () => {
@@ -180,7 +194,54 @@ test("buildFeaturedItems filters question-only community threads and dedupes cro
     { id: "n1", type: "news", curated: false, title: "某大厂因 AI 算力涨价调整数据中心建设计划", publishedAt: new Date(base - 30_000).toISOString() },
   ];
   const { featured } = buildFeaturedItems(items);
-  assert.deepEqual(featured.map((i) => i.id), ["c1", "d1"]);
+  assert.deepEqual(featured.map((i) => i.id), ["c1", "d2"]);
+});
+
+test("buildFeaturedItems keeps the original report per platform and benefit before slicing", () => {
+  const items = [
+    { id: "later", source: "IT之家", title: "星河平台活动：送1920核时", publishedAt: "2026-12-25T10:00:00Z", score: 99 },
+    { id: "recruit", source: "快科技", title: "星河平台招募推荐官，免费领1920核时", publishedAt: "2026-12-25T09:30:00Z" },
+    { id: "copy", source: "凤凰网", title: "星河平台推荐官 可领1920核时！", publishedAt: "2026-12-25T09:00:00Z" },
+    { id: "other", source: "IT之家", title: "银河平台推荐官 可领1920核时", publishedAt: "2026-12-25T08:00:00Z" },
+    { id: "tokens", source: "凤凰网", title: "星河平台推荐官 可领1920 Token", publishedAt: "2026-12-25T07:00:00Z" },
+    { id: "first", source: "驱动之家", title: "星河平台推荐官 可领1920核时", publishedAt: "2026-12-25T06:00:00Z" },
+  ].map((item) => ({ ...item, type: "offer" }));
+  const { featured, latest } = buildFeaturedItems(items);
+  assert.deepEqual(featured.map((i) => i.id), ["other", "tokens", "first"]);
+  assert.deepEqual(latest.map((i) => i.id), ["other", "tokens", "first"]);
+  assert.deepEqual(buildFeaturedItems(items, 1).featured.map((i) => i.id), ["other"]);
+});
+
+test("event ties use higher score then smaller id, independent of discovery order", () => {
+  const items = [
+    { id: "a", score: 10, title: "NovaMind 免费领取 Tokens" },
+    { id: "c", score: 20, title: "Novamind 活动送Token", firstSeenAt: "2026-12-26T00:00:00Z" },
+    { id: "b", score: 20, title: "novamind 新用户注册送词元" },
+  ].map((item) => ({ ...item, type: "offer", publishedAt: "2026-12-25T00:00:00Z" }));
+  for (const order of [items, items.toReversed()]) {
+    assert.deepEqual(buildFeaturedItems(order).featured.map((i) => i.id), ["b"]);
+  }
+});
+
+test("dated originals beat undated reports and matching curated backfills", () => {
+  const items = [
+    { id: "unknown", type: "offer", title: "小浣熊送Token", score: 100 },
+    { id: "original", type: "community", title: "小浣熊Token免费领取", publishedAt: "2026-12-24T00:00:00Z" },
+    { id: "curated", type: "offer", title: "小浣熊免费领词元", curated: true },
+    { id: "backfill", type: "offer", title: "小浣熊赠送会员", curated: true },
+  ];
+  assert.deepEqual(buildFeaturedItems(items).featured.map((i) => i.id), ["original", "backfill"]);
+});
+
+test("titles without a clear subject or benefit still use near-duplicate matching only", () => {
+  const items = [
+    { id: "a", title: "新用户免费领取100万Token" },
+    { id: "b", title: "新用户免费领取100万Token！" },
+    { id: "c", title: "送Token" },
+    { id: "d", title: "星河平台抽奖" },
+    { id: "e", title: "星河平台试用" },
+  ].map((item) => ({ ...item, type: "offer" }));
+  assert.deepEqual(buildFeaturedItems(items).featured.map((i) => i.id), ["a", "c", "d", "e"]);
 });
 
 test("isOfferLike rejects security commentary, library aggregators, and rhetorical clickbait", () => {
@@ -524,6 +585,28 @@ test("runUpdate merges partial live relays with previous snapshot without duplic
   assertRelayContract(site.relays);
   assert.deepEqual(site.relays.slice(0, 2).map((r) => r.name), ["重叠站点", "新发现甲站"], "live items are kept first");
   assert.equal(site.relays.filter((r) => r.name.startsWith("重叠站点")).length, 1, "duplicate normalized name not backfilled");
+});
+
+test("direct community feeds keep title-only trial credits and reject non-AI promos", async (t) => {
+  const dataDir = await makeTempDir(t);
+  const now = "2026-12-30T04:00:00.000Z";
+  const base = makeMockFetch({}, now);
+  const fetchText = async (url) => {
+    if (url.includes("/api/topics/latest")) {
+      return JSON.stringify([{ id: 1, title: "小浣熊新用户注册送体验金", created: Date.parse(now) }]);
+    }
+    if (url.includes("nodeseek.com/rss")) {
+      return rssXml([
+        { title: "星河平台免费领取额度", link: "https://example.com/quota", publishedAt: now },
+        { title: "幕连投屏免费领取会员", link: "https://example.com/ad", publishedAt: now },
+      ]);
+    }
+    return base(url);
+  };
+  const site = await runUpdate({ dataDir, now, minHealthySources: 3, fetchText });
+  assert.ok(site.featured.some((item) => item.title === "小浣熊新用户注册送体验金"));
+  assert.ok(site.featured.some((item) => item.title === "星河平台免费领取额度"));
+  assert.ok(!site.items.some((item) => item.url === "https://example.com/ad"));
 });
 
 test("runUpdate discovers new-platform freebies via generic Baidu/Bing queries", async (t) => {
