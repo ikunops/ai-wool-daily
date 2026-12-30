@@ -1,4 +1,4 @@
-import test from "node:test";
+﻿import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs/promises";
 import os from "node:os";
@@ -128,9 +128,12 @@ test("isOfferLike accepts real free-credit offers and rejects marketing/tools/re
   assert.equal(isOfferLike("Show HN: MyEnhancer – AI photo enhancer with daily free credits", "Hacker News"), true);
   assert.equal(isOfferLike("Free LLM API credits for developers — 10M tokens free", "Hacker News"), true);
   assert.equal(isOfferLike("某平台新用户注册送 100 万 Token 免费额度", "IT之家"), true);
-  assert.equal(isOfferLike("商汤小浣熊官方送 5000 万 Token", "Google News"), true);
+  assert.equal(isOfferLike("星流算力平台 新用户注册送 5000 万 Token", "Google News"), true);
   assert.equal(isOfferLike("超算互联网平台免费领算力", "Google News"), true);
-  assert.equal(isOfferLike("商汤小浣熊免费领会员", "Google News"), true);
+  // A brand-new platform whose title has no AI word still passes when the
+  // discovery query supplies the AI context; without it the same title is rejected.
+  assert.equal(isOfferLike("星流平台 注册送一个月会员", "百度", "", "AI 会员 免费 领取"), true);
+  assert.equal(isOfferLike("星流平台 注册送一个月会员", "百度", ""), false);
   assert.equal(isOfferLike("超算互联网平台注册送1000核时", "Google News"), true);
   assert.equal(isOfferLike("MacLock – a free, open-source timer to lock your Mac", "Hacker News"), false);
   assert.equal(isOfferLike("Free tools for AI agents – polls and timers", "Hacker News"), false);
@@ -138,10 +141,11 @@ test("isOfferLike accepts real free-credit offers and rejects marketing/tools/re
   assert.equal(isOfferLike("AI free tier will be abused. Here's what we did about it", "Hacker News"), false);
 });
 
-test("filters keep SenseTime Raccoon and supercomputing freebies", () => {
-  assert.equal(isCommunityFreebieLead("商汤小浣熊免费领取会员", ""), true);
+test("generic discovery context lets brand-new platforms pass without hardcoded names", () => {
+  assert.equal(isCommunityFreebieLead("星流平台免费领取会员", "", "AI 会员 免费 领取"), true);
+  assert.equal(isCommunityFreebieLead("星流平台免费领取会员", ""), false);
   assert.equal(isCommunityFreebieLead("超算平台注册送1000核时", ""), true);
-  assert.equal(isOfferLike("商汤小浣熊官方送5000万Token", "Google News"), true);
+  assert.equal(isOfferLike("星流平台官方送5000万Token", "Google News"), true);
   assert.equal(isOfferLike("超算互联网平台免费领算力", "Google News"), true);
 });
 
@@ -273,9 +277,7 @@ test("isCommunityFreebieLead keeps real AI freebies and rejects forum noise", ()
     "Claude 新用户注册送 100 万 token 额度",
     "grok 免费使用两周",
     "geeksforgeeks的gpt一个月优惠码",
-    "商汤小浣熊免费领取会员",
     "超算平台注册送 1000 核时",
-    "商汤小浣熊免费领会员",
     "超算平台注册送1000核时",
   ];
   for (const title of good) {
@@ -520,4 +522,41 @@ test("runUpdate merges partial live relays with previous snapshot without duplic
   assertRelayContract(site.relays);
   assert.deepEqual(site.relays.slice(0, 2).map((r) => r.name), ["重叠站点", "新发现甲站"], "live items are kept first");
   assert.equal(site.relays.filter((r) => r.name.startsWith("重叠站点")).length, 1, "duplicate normalized name not backfilled");
+});
+
+test("runUpdate discovers new-platform freebies via generic Baidu/Bing queries", async (t) => {
+  const dataDir = await makeTempDir(t);
+  const nowIso = "2026-12-30T04:00:00.000Z";
+  const nowMs = new Date(nowIso).getTime();
+  const base = makeMockFetch({}, nowIso);
+  const fetchText = async (url) => {
+    const u = new URL(url);
+    if (u.hostname === "www.baidu.com") {
+      return `<html><body>
+        <div class="result"><h3><a href="https://example.com/new-platform">星流平台 注册送 1000 万 token 额度</a></h3><div>1分钟前 新平台注册即送1000万token</div></div>
+        <div class="result"><h3><a href="https://example.com/old">大模型 API 免费 token 盘点</a></h3><div>2026年3月25日 旧文章</div></div>
+      </body></html>`;
+    }
+    if (u.hostname === "www.bing.com") {
+      return rssXml([
+        {
+          title: "Novamind 新用户免费领取一千万 token",
+          link: "https://x.com/novamind/status/1",
+          description: "free API credits",
+          publishedAt: new Date(nowMs - 3_600_000).toISOString(),
+        },
+      ]);
+    }
+    return base(url);
+  };
+  const site = await runUpdate({ dataDir, now: nowIso, minHealthySources: 3, fetchText });
+  const discovered = site.items.find((i) => i.title.includes("星流平台"));
+  assert.ok(discovered, "Baidu generic discovery should surface a brand-new platform");
+  assert.equal(discovered.sourceDetail, "百度搜索");
+  assert.ok(site.featured.some((i) => i.title.includes("星流平台")));
+  const xItem = site.items.find((i) => i.title.includes("Novamind"));
+  assert.ok(xItem, "Bing x.com community result should be captured");
+  assert.equal(xItem.type, "community");
+  assert.equal(xItem.sourceDetail, "X · Bing 搜索");
+  assert.ok(!site.items.some((i) => i.url === "https://example.com/old"), "stale Baidu result must be filtered");
 });

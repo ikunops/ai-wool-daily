@@ -1,4 +1,4 @@
-# AI 羊毛日报
+﻿# AI 羊毛日报
 
 每小时自动汇总**全球 + 国内**的 AI 免费额度、学生认证福利、新用户赠送、限时活动和社区中转站情报。官方来源优先，社区线索单独标注风险。
 
@@ -29,7 +29,7 @@
 
 每次抓取流程：
 
-1. 抓取官方博客、RSS、Google News 搜索（含 `site:linux.do`「福利羊毛」/免费试用与 `site:nodeseek.com` 免费福利社区检索）、Hacker News、V2EX 各 AI 节点 Atom（OpenAI / Claude / Gemini / DeepSeek，按发帖时间而非回复时间排序，链接去掉 `#reply` 锚点）、V2EX API、NodeSeek RSS 和社区维护的中转站清单。
+1. 抓取官方博客、RSS、Google News 搜索（含 site:linux.do「福利羊毛」/免费试用与 site:nodeseek.com 免费福利社区检索）、通用福利发现查询（百度 / Bing 检索「注册送」「新用户免费额度」「算力/试用」「白嫖」及 V2EX / LINUX DO / NodeSeek / X 社区，不依赖品牌白名单，新平台出现时也能被搜到）、Hacker News、V2EX 各 AI 节点 Atom（OpenAI / Claude / Gemini / DeepSeek，按发帖时间而非回复时间排序，链接去掉 #reply 锚点）、V2EX API、NodeSeek RSS 和社区维护的中转站清单。
 2. 用 AI / 福利关键词过滤，按标题和 URL 去重；社区精选只保留明确可领取的免费福利（免费额度、赠送、体验金、优惠码、限时免费试用等），剔除纯提问求助、个人吐槽（“没重置”“订阅掉了”）、非 AI 羊毛（游戏喜+1、餐饮话费）与版块落地页，并清理标题尾部的 `- LINUX DO` / `- 福利羊毛` / ` - <来源>` 后缀；精选卡片展示推断出的具体利益点（如 `$200 额度`、`免费 2 周`、`送 3.5 元`、`首月免费`）。合并上次抓取记录保留原始 `firstSeenAt` 且防止 `publishedAt` 被编辑时间顶高，避免旧闻被顶到最前。
 3. 按最新时间排序生成 `data/site.json`、`data/site.js`、`data/feed.xml`、`data/sitemap.xml`（`featured` 为按 `publishedAt` 降序的精选福利线索前 24 条，`latest` 为全部类型按 `publishedAt` 降序前 24 条，`picks` 为人工精选，`offers/news/community` 分类列表保持独立）。
 

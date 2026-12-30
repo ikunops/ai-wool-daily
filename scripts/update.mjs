@@ -9,6 +9,7 @@ import {
   SITE,
   newsSources,
   newsSearchQueries,
+  discoveryQueries,
   hackerNewsQueries,
   communitySources,
   relaySources,
@@ -100,7 +101,7 @@ const STRICT_DEAL_PATTERN =
   /(?:免费|限免).{0,12}(?:token|tokens|额度|api|算力|算力券|核时|调用|积分|词元|次数|代金券|会员|套餐)|(?:token|tokens|额度|积分|算力|算力券|核时).{0,10}(?:免费|限免|赠送|白嫖|羊毛)|白嫖|赠送|注册送|送.{0,12}(?:token|tokens|credits?|额度|积分|词元|核时)|免费.{0,8}(?:领取|试用|体验|使用|天|个月|年|月)|学生.{0,8}(?:优惠|免费|福利|认证|折扣)|代金券|优惠券|体验金|新用户.{0,8}(?:送|赠|免费|领|福利)|free\s+(?:[\w$-]+\s+){0,2}(?:tokens?|credits?|tier|tiers|quota|trial)|(?:tokens?|credits?)\s+(?:for\s+free|giveaway|bonus)|free\s*\$\s*\d+|\$\s*\d+\s+(?:in\s+)?free\s+credits?|giveaway|student\s+(?:discount|offer|free|plan)|\b\d+\s*(?:free\s+)?credits?\b/i;
 
 const AI_DEAL_CONTEXT_PATTERN =
-  /ai|人工智能|大模型|模型|llm|gpt|claude|gemini|grok|deepseek|qwen|千问|通义|文心|豆包|混元|kimi|glm|智谱|星火|minimax|mistral|openai|anthropic|openrouter|nvidia|英伟达|copilot|cursor|agent|智能体|算力|算力券|核时|token|tokens|llm|gpu|推理|向量|embedding|开发者|api|中转站|公益站|云\b|阿里云|腾讯云|火山|百炼|硅基流动|魔搭|modelscope|hugging\s*face|github|商汤|sensetime|小浣熊|超算/i;
+  /ai|人工智能|大模型|模型|llm|gpt|claude|gemini|grok|deepseek|qwen|千问|通义|文心|豆包|混元|kimi|glm|智谱|星火|minimax|mistral|openai|anthropic|openrouter|nvidia|英伟达|copilot|cursor|agent|智能体|算力|算力券|核时|token|tokens|llm|gpu|推理|向量|embedding|开发者|api|中转站|公益站|云\b|阿里云|腾讯云|火山|百炼|硅基流动|魔搭|modelscope|hugging\s*face|github|超算/i;
 
 const xmlParser = new XMLParser({
   ignoreAttributes: false,
@@ -387,7 +388,7 @@ export function cleanCommunityTitle(title, sourceName = "") {
  * Community freebie lead: mentions a free quota / giveaway / trial benefit and
  * an AI/API context, without being a pure help question or non-AI giveaway.
  */
-export function isCommunityFreebieLead(title, extraText = "") {
+export function isCommunityFreebieLead(title, extraText = "", contextText = "") {
   const clean = String(title || "").trim();
   if (!clean) return false;
   if (BOARD_LANDING_PATTERN.test(clean) || isNonAiGiveawayTitle(clean)) return false;
@@ -427,7 +428,10 @@ export function isCommunityFreebieLead(title, extraText = "") {
   // Require the AI context to be in the title itself, not only in forum body
   // signatures ("我建了个频道每天汇总 AI额度/游戏限免/VPS") which otherwise let
   // non-AI software giveaways (Gear 浏览器 etc.) slip into the AI board.
-  return matchesAny(clean, AI_KEYWORDS) || AI_DEAL_CONTEXT_PATTERN.test(clean);
+  if (matchesAny(clean, AI_KEYWORDS) || AI_DEAL_CONTEXT_PATTERN.test(clean)) return true;
+  // Discovery queries (e.g. "AI 平台 注册送 token") carry the AI context that a
+  // newly-launched platform's title may omit ("XX 注册送 1000 万").
+  return Boolean(contextText) && AI_DEAL_CONTEXT_PATTERN.test(String(contextText));
 }
 
 /**
@@ -477,7 +481,7 @@ function isBenefitItem(item) {
     return true;
   }
   if (item.type === "community") {
-    return isCommunityFreebieLead(title, item.summary || "");
+    return isCommunityFreebieLead(title, item.summary || "", item.contextHint || "");
   }
   if (item.type === "news") {
     return STRICT_DEAL_PATTERN.test(title) && !EXPLAINER_PATTERN.test(title) && !OFFER_EXCLUDE_PATTERN.test(title);
@@ -526,7 +530,7 @@ function normalizeTitle(title) {
     .trim();
 }
 
-export function isOfferLike(title, sourceDetail, extraText = "") {
+export function isOfferLike(title, sourceDetail, extraText = "", contextText = "") {
   if (LOW_SIGNAL_SOURCES.has(normalizeSourceName(sourceDetail))) return false;
   if (EXPLAINER_PATTERN.test(title)) return false;
   if (OFFER_EXCLUDE_PATTERN.test(title)) return false;
@@ -538,7 +542,10 @@ export function isOfferLike(title, sourceDetail, extraText = "") {
     return false;
   }
   const combined = `${title} ${extraText}`;
-  if (!AI_DEAL_CONTEXT_PATTERN.test(combined)) return false;
+  const aiContext =
+    AI_DEAL_CONTEXT_PATTERN.test(combined) ||
+    (Boolean(contextText) && AI_DEAL_CONTEXT_PATTERN.test(String(contextText)));
+  if (!aiContext) return false;
   if (STRICT_DEAL_PATTERN.test(title)) return true;
   return (
     OFFER_TITLE_PATTERNS.some((pattern) => pattern.test(title)) &&
@@ -680,6 +687,7 @@ function makeAutoItem({
   community = false,
   sourceType,
   sourceDetail,
+  contextHint,
   score = 45,
 }) {
   const title = raw.title;
@@ -729,6 +737,7 @@ function makeAutoItem({
     source: sourceDetail || source?.name || "未知来源",
     sourceName: source?.name || "未知来源",
     sourceDetail: sourceDetail || null,
+    contextHint: contextHint || null,
     sourceType: resolvedSourceType,
     verified: resolvedType === "news" && resolvedSourceType === "official",
     verifiedAt: null,
@@ -794,10 +803,10 @@ async function collectGoogleNews(query) {
     const sourceName = rawSourceName || "Google News";
     if (LOW_SIGNAL_SOURCES.has(normalizeSourceName(sourceName))) continue;
     if (isNonAiGiveawayTitle(titleWithoutSource) || BOARD_LANDING_PATTERN.test(titleWithoutSource)) continue;
-    const offerLike = isOfferLike(titleWithoutSource, sourceName, raw.description);
+    const offerLike = isOfferLike(titleWithoutSource, sourceName, raw.description, query.q);
     const titleDeal = offerLike;
     const communityLike = query.community
-      ? isCommunityFreebieLead(titleWithoutSource, combined) ||
+      ? isCommunityFreebieLead(titleWithoutSource, combined, query.q) ||
         (matchesAny(titleWithoutSource, COMMUNITY_STRONG_KEYWORDS) &&
           !isQuestionOnlyTitle(titleWithoutSource) &&
           (matchesAny(combined, AI_KEYWORDS) || AI_DEAL_CONTEXT_PATTERN.test(combined)))
@@ -833,10 +842,164 @@ async function collectGoogleNews(query) {
       sourceDetail: isCommunity && isForumSource
         ? rawSourceName.replace(/\s+/g, " ").trim()
         : raw.sourceName || "Google News",
+      contextHint: query.q,
       score: isCommunity ? 38 : query.deal ? 50 : 40,
     });
     items.push(item);
     if (items.length >= maxItems) break;
+  }
+  return items;
+}
+
+// Recognize forum/community domains from a result link or title/snippet so
+// generic search queries (Baidu/Bing, no platform names) surface threads.
+function forumNameFor(...parts) {
+  const value = parts.filter(Boolean).join(" ").toLowerCase();
+  if (/linux\.do/.test(value)) return "LINUX DO";
+  if (/nodeseek\.com/.test(value)) return "NodeSeek";
+  if (/v2ex\.com/.test(value)) return "V2EX";
+  if (/(?:x\.com|twitter\.com)/.test(value)) return "X";
+  return "";
+}
+
+function parseBaiduDate(text) {
+  const value = String(text || "");
+  const ymd = value.match(/(\d{4})\s*年\s*(\d{1,2})\s*月\s*(\d{1,2})\s*日/);
+  if (ymd) {
+    const iso = `${ymd[1]}-${String(ymd[2]).padStart(2, "0")}-${String(ymd[3]).padStart(2, "0")}T00:00:00+08:00`;
+    const time = new Date(iso).getTime();
+    if (Number.isFinite(time)) return new Date(time).toISOString();
+  }
+  const dashed = value.match(/(\d{4})-(\d{1,2})-(\d{1,2})/);
+  if (dashed) {
+    const iso = `${dashed[1]}-${String(dashed[2]).padStart(2, "0")}-${String(dashed[3]).padStart(2, "0")}T00:00:00+08:00`;
+    const time = new Date(iso).getTime();
+    if (Number.isFinite(time)) return new Date(time).toISOString();
+  }
+  const rel = value.match(/(\d+)\s*(分钟|小时|天)前/);
+  if (rel) {
+    const unitMs = { 分钟: 60_000, 小时: 3_600_000, 天: 86_400_000 }[rel[2]];
+    return new Date(getNowMs() - Number(rel[1]) * unitMs).toISOString();
+  }
+  return null;
+}
+
+/**
+ * Generic Baidu HTML search: discovers freebies on any (including brand-new)
+ * platform without hardcoding platform names. The query itself supplies the AI
+ * context for titles that only say "XX 注册送 1000 万".
+ */
+async function collectBaiduSearch(query) {
+  const maxItems = query.maxItems || 10;
+  const maxAgeDays = query.maxAgeDays || 30;
+  const url = `https://www.baidu.com/s?wd=${encodeURIComponent(query.q)}&rn=${Math.min(
+    20,
+    maxItems + 8,
+  )}`;
+  const html = await fetchText(url, {
+    headers: { "accept-language": "zh-CN,zh;q=0.9", accept: "text/html,application/xhtml+xml,*/*" },
+  });
+  const $ = cheerio.load(html);
+  const items = [];
+  const seen = new Set();
+  $("h3").each((_, el) => {
+    if (items.length >= maxItems) return;
+    const anchor = $(el).find("a").first();
+    let link = String(anchor.attr("href") || "").trim();
+    if (link.startsWith("/")) link = `https://www.baidu.com${link}`;
+    const title = cleanCommunityTitle(cleanTitle(anchor.text()), "");
+    if (!title || !link || seen.has(link)) return;
+    seen.add(link);
+    const container = $(el).closest("div.result, div.c-container");
+    const block = container.length ? container : $(el).parent().parent().parent();
+    const blockText = block.text().replace(/\s+/g, " ").trim();
+    if (blockText.slice(0, 24).includes("广告")) return;
+    const publishedAt = parseBaiduDate(blockText);
+    if (publishedAt && !isRecent(publishedAt, maxAgeDays)) return;
+    const snippet = blockText.replace(title, "").replace(/\s+/g, " ").trim().slice(0, 300);
+    const forum = forumNameFor(link, title, blockText);
+    const offerLike = isOfferLike(title, forum || "百度", snippet, query.q);
+    const communityLike = isCommunityFreebieLead(title, snippet, query.q);
+    if (forum && !offerLike && !communityLike) return;
+    if (!forum && !offerLike) return;
+    const isCommunity = Boolean(forum);
+    items.push(
+      makeAutoItem({
+        raw: {
+          title,
+          link,
+          description: snippet || title,
+          publishedAt: publishedAt || new Date(getNowMs() - 12 * 3_600_000).toISOString(),
+          sourceName: forum || "百度",
+        },
+        source: { name: "百度", sourceType: isCommunity ? "community" : "media" },
+        type: isCommunity ? "community" : "offer",
+        category: query.category || null,
+        region: query.region || "cn",
+        deal: !isCommunity,
+        community: isCommunity,
+        sourceType: isCommunity ? "community" : "media",
+        sourceDetail: isCommunity ? `${forum} · 百度搜索` : "百度搜索",
+        contextHint: query.q,
+        score: isCommunity ? 38 : 46,
+      }),
+    );
+  });
+  return items;
+}
+
+/**
+ * Generic Bing RSS search (also covers site:x.com / site:v2ex.com / site:linux.do
+ * queries). Bing may degrade result quality in some regions, so it is wired as a
+ * best-effort discovery engine alongside Baidu and Google News.
+ */
+async function collectBingSearch(query) {
+  const maxItems = query.maxItems || 10;
+  const maxAgeDays = query.maxAgeDays || 30;
+  const url = `https://www.bing.com/search?q=${encodeURIComponent(query.q)}&format=rss&setlang=${
+    query.hl || "zh-CN"
+  }&cc=${query.cc || "CN"}&count=${Math.min(30, maxItems + 10)}`;
+  const xml = await fetchText(url, {
+    headers: { accept: "application/rss+xml, application/xml, text/xml, */*" },
+  });
+  const rawItems = [...parseFeed(xml)].sort(
+    (a, b) =>
+      (new Date(b.publishedAt || 0).getTime() || 0) - (new Date(a.publishedAt || 0).getTime() || 0),
+  );
+  const items = [];
+  for (const raw of rawItems) {
+    if (items.length >= maxItems) break;
+    if (raw.publishedAt && !isRecent(raw.publishedAt, maxAgeDays)) continue;
+    const title = cleanCommunityTitle(raw.title, raw.sourceName);
+    if (!title || !raw.link) continue;
+    if (BOARD_LANDING_PATTERN.test(title) || isNonAiGiveawayTitle(title)) continue;
+    const description = htmlToText(raw.description || "");
+    const forum = forumNameFor(raw.link, title, raw.sourceName, query.q);
+    const offerLike = isOfferLike(title, forum || "Bing", description, query.q);
+    const communityLike = isCommunityFreebieLead(title, description, query.q);
+    if (forum && !offerLike && !communityLike) continue;
+    if (!forum && !offerLike) continue;
+    const isCommunity = Boolean(forum);
+    items.push(
+      makeAutoItem({
+        raw: {
+          ...raw,
+          title,
+          description: description || title,
+          publishedAt: raw.publishedAt || getNowIso(),
+        },
+        source: { name: "Bing", sourceType: isCommunity ? "community" : "media" },
+        type: isCommunity ? "community" : "offer",
+        category: query.category || null,
+        region: query.region || "global",
+        deal: !isCommunity,
+        community: isCommunity,
+        sourceType: isCommunity ? "community" : "media",
+        sourceDetail: isCommunity ? `${forum} · Bing 搜索` : "Bing 搜索",
+        contextHint: query.q,
+        score: isCommunity ? 38 : 46,
+      }),
+    );
   }
   return items;
 }
@@ -1325,6 +1488,48 @@ async function runUpdateInner({
     }
   });
   for (const result of searchResults) {
+    if (Array.isArray(result)) autoItems.push(...result);
+  }
+
+  // Generic discovery searches (Baidu / Bing), no platform names hardcoded:
+  // catches new platforms' signup/token freebies via query-level keywords.
+  const discoveryResults = await mapLimit(discoveryQueries || [], 2, async (query) => {
+    const engineLabel = query.engine === "baidu" ? "百度" : "Bing";
+    const engineUrl =
+      query.engine === "baidu"
+        ? `https://www.baidu.com/s?wd=${encodeURIComponent(query.q)}`
+        : `https://www.bing.com/search?q=${encodeURIComponent(query.q)}&format=rss`;
+    try {
+      const items =
+        query.engine === "baidu" ? await collectBaiduSearch(query) : await collectBingSearch(query);
+      sourceRecords.push({
+        id: query.id,
+        name: `${engineLabel} · ${query.q}`,
+        type: "search",
+        url: engineUrl,
+        region: query.region,
+        ok: true,
+        count: items.length,
+        lastFetchedAt: getNowIso(),
+      });
+      return items;
+    } catch (error) {
+      sourceRecords.push({
+        id: query.id,
+        name: `${engineLabel} · ${query.q}`,
+        type: "search",
+        url: engineUrl,
+        region: query.region,
+        ok: false,
+        count: 0,
+        error: error.message,
+        lastFetchedAt: getNowIso(),
+      });
+      console.warn(`[discovery] ${query.q}: ${error.message}`);
+      return [];
+    }
+  });
+  for (const result of discoveryResults) {
     if (Array.isArray(result)) autoItems.push(...result);
   }
 
