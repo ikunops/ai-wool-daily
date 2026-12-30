@@ -1,4 +1,4 @@
-﻿import test from "node:test";
+import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs/promises";
 import os from "node:os";
@@ -130,9 +130,8 @@ test("isOfferLike accepts real free-credit offers and rejects marketing/tools/re
   assert.equal(isOfferLike("某平台新用户注册送 100 万 Token 免费额度", "IT之家"), true);
   assert.equal(isOfferLike("星流算力平台 新用户注册送 5000 万 Token", "Google News"), true);
   assert.equal(isOfferLike("超算互联网平台免费领算力", "Google News"), true);
-  // A brand-new platform whose title has no AI word still passes when the
-  // discovery query supplies the AI context; without it the same title is rejected.
-  assert.equal(isOfferLike("星流平台 注册送一个月会员", "百度", "", "AI 会员 免费 领取"), true);
+  // Query context alone must not let a non-AI title through.
+  assert.equal(isOfferLike("星流平台 注册送一个月会员", "百度", "", "AI 会员 免费 领取"), false);
   assert.equal(isOfferLike("星流平台 注册送一个月会员", "百度", ""), false);
   assert.equal(isOfferLike("超算互联网平台注册送1000核时", "Google News"), true);
   assert.equal(isOfferLike("MacLock – a free, open-source timer to lock your Mac", "Hacker News"), false);
@@ -141,8 +140,11 @@ test("isOfferLike accepts real free-credit offers and rejects marketing/tools/re
   assert.equal(isOfferLike("AI free tier will be abused. Here's what we did about it", "Hacker News"), false);
 });
 
-test("generic discovery context lets brand-new platforms pass without hardcoded names", () => {
-  assert.equal(isCommunityFreebieLead("星流平台免费领取会员", "", "AI 会员 免费 领取"), true);
+test("generic discovery lets brand-new AI platforms pass without hardcoded names, but not non-AI ones", () => {
+  assert.equal(isCommunityFreebieLead("星流平台免费领取会员", "", "AI 会员 免费 领取"), false);
+  assert.equal(isCommunityFreebieLead("星流平台免费领取 1000 万 token 额度", ""), true);
+  assert.equal(isCommunityFreebieLead("幕连 | 全平台全设备都能用的免费无线投屏APP", "", "AI free credits"), false);
+  assert.equal(isCommunityFreebieLead("逊梦云- 公益免费云电脑", "", "AI 免费额度"), false);
   assert.equal(isCommunityFreebieLead("星流平台免费领取会员", ""), false);
   assert.equal(isCommunityFreebieLead("超算平台注册送1000核时", ""), true);
   assert.equal(isOfferLike("星流平台官方送5000万Token", "Google News"), true);

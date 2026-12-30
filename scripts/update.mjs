@@ -425,13 +425,10 @@ export function isCommunityFreebieLead(title, extraText = "", contextText = "") 
   // "上线送额度" / "平台发布免费福利" (OFFER_EXCLUDE_PATTERN blocks 上线/发布).
   if (EXPLAINER_PATTERN.test(clean) && !COMMUNITY_BENEFIT_PATTERN.test(clean)) return false;
   if (/(跑路|骗局|避雷|风控|封号|测评|评测|横向对比|收费细则|涨价|缩水|割韭菜)/.test(clean)) return false;
-  // Require the AI context to be in the title itself, not only in forum body
-  // signatures ("我建了个频道每天汇总 AI额度/游戏限免/VPS") which otherwise let
-  // non-AI software giveaways (Gear 浏览器 etc.) slip into the AI board.
-  if (matchesAny(clean, AI_KEYWORDS) || AI_DEAL_CONTEXT_PATTERN.test(clean)) return true;
-  // Discovery queries (e.g. "AI 平台 注册送 token") carry the AI context that a
-  // newly-launched platform's title may omit ("XX 注册送 1000 万").
-  return Boolean(contextText) && AI_DEAL_CONTEXT_PATTERN.test(String(contextText));
+  // Require the AI context to be in the title itself. The search query that
+  // discovered a post ("AI 免费额度") is too broad to prove that an untitled
+  // generic giveaway (screen-mirroring app, cloud PC, browser) is an AI freebie.
+  return matchesAny(clean, AI_KEYWORDS) || AI_DEAL_CONTEXT_PATTERN.test(clean);
 }
 
 /**
@@ -542,9 +539,9 @@ export function isOfferLike(title, sourceDetail, extraText = "", contextText = "
     return false;
   }
   const combined = `${title} ${extraText}`;
-  const aiContext =
-    AI_DEAL_CONTEXT_PATTERN.test(combined) ||
-    (Boolean(contextText) && AI_DEAL_CONTEXT_PATTERN.test(String(contextText)));
+  // AI context must come from the result itself (title/description), never
+  // solely from the discovery query: that lets non-AI "免费领取" ads slip in.
+  const aiContext = AI_DEAL_CONTEXT_PATTERN.test(combined);
   if (!aiContext) return false;
   if (STRICT_DEAL_PATTERN.test(title)) return true;
   return (
@@ -909,6 +906,9 @@ async function collectBaiduSearch(query) {
     if (link.startsWith("/")) link = `https://www.baidu.com${link}`;
     const title = cleanCommunityTitle(cleanTitle(anchor.text()), "");
     if (!title || !link || seen.has(link)) return;
+    // Baidu's "精选笔记" / "相关搜索" aggregator pages just echo the query and
+    // are not a concrete platform offer.
+    if (/精选笔记|相关搜索|_百度搜索|百度一下/.test(title)) return;
     seen.add(link);
     const container = $(el).closest("div.result, div.c-container");
     const block = container.length ? container : $(el).parent().parent().parent();
@@ -972,6 +972,7 @@ async function collectBingSearch(query) {
     if (raw.publishedAt && !isRecent(raw.publishedAt, maxAgeDays)) continue;
     const title = cleanCommunityTitle(raw.title, raw.sourceName);
     if (!title || !raw.link) continue;
+    if (/精选笔记|相关搜索|_百度搜索|百度一下/.test(title)) continue;
     if (BOARD_LANDING_PATTERN.test(title) || isNonAiGiveawayTitle(title)) continue;
     const description = htmlToText(raw.description || "");
     const forum = forumNameFor(raw.link, title, raw.sourceName, query.q);
