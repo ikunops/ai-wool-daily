@@ -128,10 +128,21 @@ test("isOfferLike accepts real free-credit offers and rejects marketing/tools/re
   assert.equal(isOfferLike("Show HN: MyEnhancer – AI photo enhancer with daily free credits", "Hacker News"), true);
   assert.equal(isOfferLike("Free LLM API credits for developers — 10M tokens free", "Hacker News"), true);
   assert.equal(isOfferLike("某平台新用户注册送 100 万 Token 免费额度", "IT之家"), true);
+  assert.equal(isOfferLike("商汤小浣熊官方送 5000 万 Token", "Google News"), true);
+  assert.equal(isOfferLike("超算互联网平台免费领算力", "Google News"), true);
+  assert.equal(isOfferLike("商汤小浣熊免费领会员", "Google News"), true);
+  assert.equal(isOfferLike("超算互联网平台注册送1000核时", "Google News"), true);
   assert.equal(isOfferLike("MacLock – a free, open-source timer to lock your Mac", "Hacker News"), false);
   assert.equal(isOfferLike("Free tools for AI agents – polls and timers", "Hacker News"), false);
   assert.equal(isOfferLike("Perplexity Pro Free Trial 2026 – 9 Legit Ways", "DemandSage"), false);
   assert.equal(isOfferLike("AI free tier will be abused. Here's what we did about it", "Hacker News"), false);
+});
+
+test("filters keep SenseTime Raccoon and supercomputing freebies", () => {
+  assert.equal(isCommunityFreebieLead("商汤小浣熊免费领取会员", ""), true);
+  assert.equal(isCommunityFreebieLead("超算平台注册送1000核时", ""), true);
+  assert.equal(isOfferLike("商汤小浣熊官方送5000万Token", "Google News"), true);
+  assert.equal(isOfferLike("超算互联网平台免费领算力", "Google News"), true);
 });
 
 test("buildFeaturedItems puts newest auto-discovered offers on top and keeps latest chronological", () => {
@@ -262,6 +273,10 @@ test("isCommunityFreebieLead keeps real AI freebies and rejects forum noise", ()
     "Claude 新用户注册送 100 万 token 额度",
     "grok 免费使用两周",
     "geeksforgeeks的gpt一个月优惠码",
+    "商汤小浣熊免费领取会员",
+    "超算平台注册送 1000 核时",
+    "商汤小浣熊免费领会员",
+    "超算平台注册送1000核时",
   ];
   for (const title of good) {
     assert.equal(isCommunityFreebieLead(title, "AI GPT Claude token"), true, title);

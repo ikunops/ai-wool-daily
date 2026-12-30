@@ -81,7 +81,7 @@ const OFFER_TITLE_PATTERNS = [
   /免费使用/,
   /免费送/,
   /免费发\s*(?:token|词元)/i,
-  /免费.*(?:token|tokens?|积分|额度|天|个月|年)/i,
+  /免费.*(?:token|tokens?|积分|额度|核时|算力券|天|个月|年)/i,
   /赠送/,
   /学生优惠/,
   /学生认证/,
@@ -97,10 +97,10 @@ const OFFER_TITLE_PATTERNS = [
 // Specific free-quota / free-token / student-discount benefit phrasing. Generic
 // "free software" (e.g. "a free timer app") must not be filed as an AI 羊毛 offer.
 const STRICT_DEAL_PATTERN =
-  /(?:免费|限免).{0,12}(?:token|tokens|额度|api|算力|调用|积分|词元|次数|代金券|会员|套餐)|(?:token|tokens|额度|积分|算力).{0,10}(?:免费|限免|赠送|白嫖|羊毛)|白嫖|赠送|注册送|送.{0,12}(?:token|tokens|credits?|额度|积分|词元)|免费.{0,8}(?:领取|试用|体验|使用|天|个月|年|月)|学生.{0,8}(?:优惠|免费|福利|认证|折扣)|代金券|优惠券|体验金|新用户.{0,8}(?:送|赠|免费|领|福利)|free\s+(?:[\w$-]+\s+){0,2}(?:tokens?|credits?|tier|tiers|quota|trial)|(?:tokens?|credits?)\s+(?:for\s+free|giveaway|bonus)|free\s*\$\s*\d+|\$\s*\d+\s+(?:in\s+)?free\s+credits?|giveaway|student\s+(?:discount|offer|free|plan)|\b\d+\s*(?:free\s+)?credits?\b/i;
+  /(?:免费|限免).{0,12}(?:token|tokens|额度|api|算力|算力券|核时|调用|积分|词元|次数|代金券|会员|套餐)|(?:token|tokens|额度|积分|算力|算力券|核时).{0,10}(?:免费|限免|赠送|白嫖|羊毛)|白嫖|赠送|注册送|送.{0,12}(?:token|tokens|credits?|额度|积分|词元|核时)|免费.{0,8}(?:领取|试用|体验|使用|天|个月|年|月)|学生.{0,8}(?:优惠|免费|福利|认证|折扣)|代金券|优惠券|体验金|新用户.{0,8}(?:送|赠|免费|领|福利)|free\s+(?:[\w$-]+\s+){0,2}(?:tokens?|credits?|tier|tiers|quota|trial)|(?:tokens?|credits?)\s+(?:for\s+free|giveaway|bonus)|free\s*\$\s*\d+|\$\s*\d+\s+(?:in\s+)?free\s+credits?|giveaway|student\s+(?:discount|offer|free|plan)|\b\d+\s*(?:free\s+)?credits?\b/i;
 
 const AI_DEAL_CONTEXT_PATTERN =
-  /ai|人工智能|大模型|模型|llm|gpt|claude|gemini|grok|deepseek|qwen|千问|通义|文心|豆包|混元|kimi|glm|智谱|星火|minimax|mistral|openai|anthropic|openrouter|nvidia|英伟达|copilot|cursor|agent|智能体|算力|token|tokens|llm|gpu|推理|向量|embedding|开发者|api|中转站|公益站|云\b|阿里云|腾讯云|火山|百炼|硅基流动|魔搭|modelscope|hugging\s*face|github/i;
+  /ai|人工智能|大模型|模型|llm|gpt|claude|gemini|grok|deepseek|qwen|千问|通义|文心|豆包|混元|kimi|glm|智谱|星火|minimax|mistral|openai|anthropic|openrouter|nvidia|英伟达|copilot|cursor|agent|智能体|算力|算力券|核时|token|tokens|llm|gpu|推理|向量|embedding|开发者|api|中转站|公益站|云\b|阿里云|腾讯云|火山|百炼|硅基流动|魔搭|modelscope|hugging\s*face|github|商汤|sensetime|小浣熊|超算/i;
 
 const xmlParser = new XMLParser({
   ignoreAttributes: false,
