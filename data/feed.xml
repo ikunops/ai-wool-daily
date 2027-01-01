@@ -5,8 +5,72 @@
     <link>https://ikunops.github.io/ai-wool-daily/</link>
     <description>每小时自动汇总全球与国内的 AI 免费额度、学生认证福利、新用户赠送、限时活动和第三方中转站情报。官方来源优先，社区线索单独标注风险。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 19:24:04 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 01:07:34 GMT</lastBuildDate>
     <atom:link href="https://ikunops.github.io/ai-wool-daily/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>九姨小课堂｜九姨 on X: &quot;免费API别再一个个瞎注册了 ...</title>
+      <link>https://x.com/jiuyi_ai_lab/status/2137222222850732431</link>
+      <guid isPermaLink="true">https://x.com/jiuyi_ai_lab/status/2137222222850732431</guid>
+      <pubDate>Fri, 01 Jan 2027 01:07:31 GMT</pubDate>
+      <description>九姨小课堂｜九姨 on X: &quot;免费API别再一个个瞎注册了？ 这个GitHub目录把21家的免费LLM API全列好了，12月26日刚更新👀 哪家要绑卡、要手机验证、额度多少、上下文多长、key去哪领，一张表看清，还能一键配Claude Code/Codex。 坑：免费档限流严，敏感代码别乱送。 · 额度：免费福利</description>
+      <category>社区线索</category>
+    </item>
+    <item>
+      <title>jackluos on X: &quot;这下真不缺免费的 AI API 了！ 有人直接把全 ...</title>
+      <link>https://x.com/jackluos3lpo/status/2131726767325057045</link>
+      <guid isPermaLink="true">https://x.com/jackluos3lpo/status/2131726767325057045</guid>
+      <pubDate>Fri, 01 Jan 2027 01:07:31 GMT</pubDate>
+      <description>这下真不缺免费的 AI API 了！ 有人直接把全网 89 家 AI API 服务商、458 个免费模型接口整理成了一个开源项目！ 其中 82 家连信用卡都不用绑，免费额度、接口地址、模型列表全给你扒好了。 甚至连 Claude Code、Codex、Cursor 怎么接入都写好了。 · 额度：免费福利</description>
+      <category>社区线索</category>
+    </item>
+    <item>
+      <title>安全人员跨年也得加班？美国国家安全局点名四类受 AI 威胁的密码技术</title>
+      <link>https://www.ithome.com/1/050/685.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/050/685.htm</guid>
+      <pubDate>Fri, 01 Jan 2027 00:30:34 GMT</pubDate>
+      <description>IT之家 1 月 1 日消息，大洋彼岸准备欢度跨年夜之际，美国国家安全局（NSA）点名了多种受到 AI 技术进步威胁的密码算法。据《The Register》报道，当地时间 12 月 30 日，美国国家安全局、网络安全和基础设施安全局（CISA）、国家标准与技术研究院（NIST）、国家情报总监办公室和国家网络安全总监办公室联合发布公告，要求加快用后量子密码技术替换四类现有密码技术的步伐，以应对日益迫近的 AI 威胁。早在 12 月初，… · 额度：快讯</description>
+      <category>模型发布</category>
+    </item>
+    <item>
+      <title>SpaceXSI 开年炸场！Grok 5 模型测试版上线：首次回复快 60%，还复刻了曼哈顿</title>
+      <link>https://www.ithome.com/1/050/682.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/050/682.htm</guid>
+      <pubDate>Fri, 01 Jan 2027 00:01:35 GMT</pubDate>
+      <description>IT之家 1 月 1 日消息，北京时间今天（1 日）凌晨，SpaceXSI 正式推出 Grok 5 测试版，首批面向 Ultra 订阅用户和受邀测试者开放。根据介绍，换用新模型后，Grok Bot 首次回复用户消息的速度提升约 60%。订阅了 Ultra 的用户可直接体验新模型，其他用户则需前往 Grok 测试版页面，点击“申请测试（Request Beta）”，登录 Grok 账户后提交申请。需要提醒的是，Grok 官网的 Ultr… · 额度：快讯</description>
+      <category>模型发布</category>
+    </item>
+    <item>
+      <title>微软高管承认 Excel AI 上线初期“不出色”，第三方测试算错高达 22.7 万美元</title>
+      <link>https://www.ithome.com/1/050/681.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/050/681.htm</guid>
+      <pubDate>Thu, 31 Dec 2026 23:57:28 GMT</pubDate>
+      <description>IT之家 1 月 1 日消息，在与播客主持人 Aakash Gupta 的对话中，微软 Office 负责人苏米特 · 乔汉（Sumit Chauhan）坦言，Excel 中的 Copilot 在刚推出时，产品表现“并不出色”。在此之前，这款 AI 功能已以每人每月 30 美元（IT之家注：现汇率约合 200.3 元人民币）的价格面向企业用户销售。乔汉早年曾在微软担任首席软件开发工程师，还亲自编写过 Excel 数据透视表的部分功能。… · 额度：快讯</description>
+      <category>模型发布</category>
+    </item>
+    <item>
+      <title>刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖</title>
+      <link>https://www.ifanr.com/1706080?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign</link>
+      <guid isPermaLink="true">https://www.ifanr.com/1706080?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign</guid>
+      <pubDate>Thu, 31 Dec 2026 23:50:41 GMT</pubDate>
+      <description>依旧力大飞砖#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。 · 额度：快讯</description>
+      <category>行业动态</category>
+    </item>
+    <item>
+      <title>AI 训练条款成导火索：微软与声优谈崩，《神鬼寓言》游戏痛失多语种配音</title>
+      <link>https://www.ithome.com/1/050/675.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/050/675.htm</guid>
+      <pubDate>Thu, 31 Dec 2026 23:20:45 GMT</pubDate>
+      <description>IT之家 1 月 1 日消息，科技媒体 Notebookcheck 昨日（2026 年 12 月 31 日）发布博文，报道称由于配音演员（声优）和微软在 AI 训练条款上存在分歧，《神鬼寓言》（Fable）游戏上线后不会提供法语、卡斯蒂利亚西班牙语和意大利语配音。IT之家查询公开资料，《神鬼寓言》（Fable）是 Playground Games 开发、XBOX Game Studios 发行的开放世界动作角色扮演游戏，也是 Fabl… · 额度：快讯</description>
+      <category>模型发布</category>
+    </item>
+    <item>
+      <title>AI is coming up with math that even experts find strange</title>
+      <link>https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/</guid>
+      <pubDate>Thu, 31 Dec 2026 19:27:58 GMT</pubDate>
+      <description>AI may be coming up with ideas of its own now, including a strange new kind of math. · 额度：快讯</description>
+      <category>行业动态</category>
+    </item>
     <item>
       <title>宝玉 on X: &quot;【领取方法】 1. 在 ChatGPT 账单中领取您的 API ...</title>
       <link>https://x.com/dotey/status/2115610195053220343</link>
@@ -37,22 +101,6 @@
       <guid isPermaLink="true">https://x.com/Eianunbits/article/2068967333134295264</guid>
       <pubDate>Thu, 31 Dec 2026 19:24:00 GMT</pubDate>
       <description>Ollama Cloud：官方云端 API，有免费额度（Free Tier，轻度使用可用）。 · 额度：免费 16亿 Token</description>
-      <category>社区线索</category>
-    </item>
-    <item>
-      <title>Jonny（X最真诚的人） on X: &quot; 卧槽！原来谷歌免费 API ...</title>
-      <link>https://x.com/Jonnyhlkw/status/2137352834873958478</link>
-      <guid isPermaLink="true">https://x.com/Jonnyhlkw/status/2137352834873958478</guid>
-      <pubDate>Thu, 31 Dec 2026 19:24:00 GMT</pubDate>
-      <description>原来谷歌免费 API 额度这么多 每天 10000 次免费额度，还有 Gemini Helium 等模型随便用 不少开发者还在纠结测试项目要烧多少 Token，结果 Google AI Studio 登录就送一套现成免费调用权，连卡都不用绑 看完这一长串免费名单，那些动不动先充值才能试跑的接口突然就不 ... · 额度：免费福利</description>
-      <category>社区线索</category>
-    </item>
-    <item>
-      <title>Kaelix on X: &quot;刚用 Muse 领到了每月价值 400 美元的免费 API ...</title>
-      <link>https://x.com/JLCumrh/status/2137792960884523141</link>
-      <guid isPermaLink="true">https://x.com/JLCumrh/status/2137792960884523141</guid>
-      <pubDate>Thu, 31 Dec 2026 19:24:00 GMT</pubDate>
-      <description>刚用 Muse 领到了每月价值 400 美元的免费 API 额度，实测已经接入成功！ 这次用的是 Keenable，一个专门面向 AI Agent 的联网搜索工具。 ① 每月 100,000 次免费 API 请求。 ② 支持实时搜索、网页正文提取。 ③ 免费额度按月重置，正常注册无需绑卡。 · 额度：免费福利</description>
       <category>社区线索</category>
     </item>
     <item>
@@ -120,14 +168,6 @@
       <category>行业动态</category>
     </item>
     <item>
-      <title>开发者注意：谷歌 Gemini 3.8 Flash、3.6 Flash API 明日起涨价 100%，输入输出全部恢复标准价</title>
-      <link>https://www.ithome.com/1/050/618.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/050/618.htm</guid>
-      <pubDate>Thu, 31 Dec 2026 11:39:34 GMT</pubDate>
-      <description>IT之家 12 月 31 日消息，谷歌 Gemini API 部分 Flash 模型的付费价格将于 2027 年 1 月 1 日正式翻倍。根据谷歌 AI Studio 官方定价页面，此前享受阶段性优惠价格的 Gemini 3.8 Flash 和 Gemini 3.6 Flash，标准档输入价格将从每百万词元 0.75 美元涨至 1.50 美元，输出价格（含思考）从 3.75 美元涨至 7.50 美元，涨幅均为 100%。IT之家注：这… · 额度：快讯</description>
-      <category>免费额度</category>
-    </item>
-    <item>
       <title>AI 时代最靠谱的离线备份，藏在 100 年前的老胶片里</title>
       <link>https://www.ifanr.com/1706048?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign</link>
       <guid isPermaLink="true">https://www.ifanr.com/1706048?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign</guid>
@@ -152,20 +192,52 @@
       <category>社区线索</category>
     </item>
     <item>
-      <title>2026 年最后一次？OpenAI Tibo 暗讽 Anthropic Claude 事件，还要再为大家重置一次</title>
-      <link>https://www.ithome.com/1/050/524.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/050/524.htm</guid>
-      <pubDate>Thu, 31 Dec 2026 09:41:30 GMT</pubDate>
-      <description>IT之家 12 月 31 日消息，在 Claude 负责人因“间谍软件”风波发文致歉后，OpenAI 平台部门负责人 Thibault Sottiaux（Tibo）直接逐句照抄，就 Codex 用量限额反复重置一事道歉，但字里行间都在炫耀。他表示，OpenAI 本月产品发布节奏过密，以及缺乏透明度。据介绍，OpenAI 在 12 月几周内接连上线 GPT-6.3 Astra、原生音视频理解、Codex 持久模式、Skydive、GPT… · 额度：快讯</description>
-      <category>模型发布</category>
-    </item>
-    <item>
       <title>ChatGPT Plus 免费 1 个月优惠 支付验证过不了 求帮开</title>
       <link>https://www.v2ex.com/t/1269115</link>
       <guid isPermaLink="true">https://www.v2ex.com/t/1269115</guid>
       <pubDate>Thu, 31 Dec 2026 08:42:47 GMT</pubDate>
       <description>ChatGPT Plus 免费 1 个月优惠，支付验证过不了，求帮开 试了 Master 卡和 Apple Pay 皆无法通过验证，页面显示的是 Plus 的 free offer（限免 1 个月，之后 $20/月，可随时取消）。 或者是否有大佬能帮忙代开一个月？实际到账两个月：体验一个月 + 订阅一个月，费用我出，感谢！ 方便可以留下联系方式 感谢～ · 额度：免费 1个月</description>
       <category>社区线索</category>
+    </item>
+    <item>
+      <title>这年头具身大模型的就业面，属实有点广了啊…</title>
+      <link>https://www.qbitai.com/2026/12/520408.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/520408.html</guid>
+      <pubDate>Thu, 31 Dec 2026 08:16:03 GMT</pubDate>
+      <description>模型能力用于新的行业作业任务 · 额度：快讯</description>
+      <category>模型发布</category>
+    </item>
+    <item>
+      <title>亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞</title>
+      <link>https://www.qbitai.com/2026/12/520409.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/520409.html</guid>
+      <pubDate>Thu, 31 Dec 2026 08:08:17 GMT</pubDate>
+      <description>「我们真是一群弱智。」 · 额度：快讯</description>
+      <category>行业动态</category>
+    </item>
+    <item>
+      <title>马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗</title>
+      <link>https://www.qbitai.com/2026/12/520392.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/520392.html</guid>
+      <pubDate>Thu, 31 Dec 2026 07:51:19 GMT</pubDate>
+      <description>唐诗、宋词、元曲、明清小说、AI短剧。 · 额度：快讯</description>
+      <category>行业动态</category>
+    </item>
+    <item>
+      <title>清华三兄弟：Skydive还需要更本质的创新</title>
+      <link>https://www.qbitai.com/2026/12/520348.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/520348.html</guid>
+      <pubDate>Thu, 31 Dec 2026 07:40:32 GMT</pubDate>
+      <description>时空稀疏视觉大模型XeeAGI，面世了 · 额度：快讯</description>
+      <category>模型发布</category>
+    </item>
+    <item>
+      <title>全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！</title>
+      <link>https://www.qbitai.com/2026/12/520322.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/520322.html</guid>
+      <pubDate>Thu, 31 Dec 2026 06:30:02 GMT</pubDate>
+      <description>连10后都进命题组了 · 额度：快讯</description>
+      <category>模型发布</category>
     </item>
     <item>
       <title>实测 MAGI-2.5：连创意都省了，我让 AI 自己当导演拍了部跨年动画</title>
@@ -184,6 +256,14 @@
       <category>免费额度</category>
     </item>
     <item>
+      <title>Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」</title>
+      <link>https://www.qbitai.com/2026/12/520317.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/520317.html</guid>
+      <pubDate>Thu, 31 Dec 2026 05:28:39 GMT</pubDate>
+      <description>Manifold AI流形空间宣布完成超 3 亿元 A1轮融资 · 额度：快讯</description>
+      <category>行业动态</category>
+    </item>
+    <item>
       <title>带&quot;玻区$200 ChatGPT Pro 订阅&quot; + &quot;英区 1 免费 Team Business 订阅&quot; 的 Google 老号</title>
       <link>https://www.v2ex.com/t/1269043</link>
       <guid isPermaLink="true">https://www.v2ex.com/t/1269043</guid>
@@ -192,28 +272,20 @@
       <category>社区线索</category>
     </item>
     <item>
+      <title>国际双榜 SOTA！百曜科技发布 RSI 生命科学研发智能体 Halo</title>
+      <link>https://www.qbitai.com/2026/12/520306.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/520306.html</guid>
+      <pubDate>Thu, 31 Dec 2026 05:21:39 GMT</pubDate>
+      <description>Halo 的内测特别版 CellAura，面向生命科学研究者、科研机构及生物医药研发团队开放邀请制内测 · 额度：快讯</description>
+      <category>模型发布</category>
+    </item>
+    <item>
       <title>200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了</title>
       <link>https://www.qbitai.com/2026/12/520277.html</link>
       <guid isPermaLink="true">https://www.qbitai.com/2026/12/520277.html</guid>
       <pubDate>Thu, 31 Dec 2026 03:41:23 GMT</pubDate>
       <description>200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了 · 额度：快讯</description>
       <category>模型发布</category>
-    </item>
-    <item>
-      <title>威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地</title>
-      <link>https://www.qbitai.com/2026/12/520260.html</link>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/520260.html</guid>
-      <pubDate>Thu, 31 Dec 2026 03:16:53 GMT</pubDate>
-      <description>让前沿模型真正服务于生产 · 额度：快讯</description>
-      <category>模型发布</category>
-    </item>
-    <item>
-      <title>年底给手机Cherry Studio 凑了套免费模型搭配，顺便来冒个泡</title>
-      <link>https://news.google.com/rss/articles/CBMiR0FVX3lxTE1fRkVJeGpkc3hfSHlOa0lySTNkUG01Sl94VVlvTWtlOEFNZ2x6MHlLYktjMzVVbkUzMUNqNmdlS2hoRXBrTENn?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiR0FVX3lxTE1fRkVJeGpkc3hfSHlOa0lySTNkUG01Sl94VVlvTWtlOEFNZ2x6MHlLYktjMzVVbkUzMUNqNmdlS2hoRXBrTENn?oc=5</guid>
-      <pubDate>Thu, 31 Dec 2026 02:44:55 GMT</pubDate>
-      <description>LINUX DO 社区免费福利线报，点击查看原帖确认领取条件。 · 额度：免费福利</description>
-      <category>社区线索</category>
     </item>
     <item>
       <title>发现一家注册就可以免费用破甲的DeepSeek 1214</title>
@@ -254,78 +326,6 @@
       <pubDate>Wed, 30 Dec 2026 19:31:39 GMT</pubDate>
       <description>How to Claim 30,000 Free CapCut AI Credits Howl.Link · 额度：免费额度</description>
       <category>免费额度</category>
-    </item>
-    <item>
-      <title>Coding agents, automation, and Git under the hood: Top blog posts of 2026</title>
-      <link>https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/</link>
-      <guid isPermaLink="true">https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/</guid>
-      <pubDate>Wed, 30 Dec 2026 16:00:00 GMT</pubDate>
-      <description>Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blo… · 额度：快讯</description>
-      <category>工具更新</category>
-    </item>
-    <item>
-      <title>How to get the AI pop-ups in your Google Docs to go away</title>
-      <link>https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/</guid>
-      <pubDate>Wed, 30 Dec 2026 15:27:00 GMT</pubDate>
-      <description>Here&apos;s what you need to do to get those pesky &quot;write with Gemini&quot; pop-ups to go away. · 额度：快讯</description>
-      <category>行业动态</category>
-    </item>
-    <item>
-      <title>Google’s Gemini AI code breach is being investigated by the FBI</title>
-      <link>https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi</link>
-      <guid isPermaLink="true">https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi</guid>
-      <pubDate>Wed, 30 Dec 2026 14:28:47 GMT</pubDate>
-      <description>The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing &quot;a person familiar with the matter,&quot; the Financial Times reports… · 额度：快讯</description>
-      <category>模型发布</category>
-    </item>
-    <item>
-      <title>这款空间相机抢先打入硅谷供应链，数据荒有解了！</title>
-      <link>https://www.qbitai.com/2026/12/520243.html</link>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/520243.html</guid>
-      <pubDate>Wed, 30 Dec 2026 13:32:06 GMT</pubDate>
-      <description>鸡蛋大小，5毫米精度，30米测距不衰减 · 额度：快讯</description>
-      <category>行业动态</category>
-    </item>
-    <item>
-      <title>Nvidia funded an explosion of AI companies — now it might leave them hanging</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing</link>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing</guid>
-      <pubDate>Wed, 30 Dec 2026 13:00:00 GMT</pubDate>
-      <description>Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The c… · 额度：快讯</description>
-      <category>模型发布</category>
-    </item>
-    <item>
-      <title>The year AI hacked it all</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic</link>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic</guid>
-      <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
-      <description>2026 was the year of fibermaxxing, Robert Pattinson&apos;s omnipresence, and the Knicks&apos; historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting i… · 额度：快讯</description>
-      <category>行业动态</category>
-    </item>
-    <item>
-      <title>国产GPU高光时刻：这片晶圆，纯国产的！</title>
-      <link>https://www.qbitai.com/2026/12/520127.html</link>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/520127.html</guid>
-      <pubDate>Wed, 30 Dec 2026 11:51:56 GMT</pubDate>
-      <description>10余款新品齐发，开发者突破100万 · 额度：快讯</description>
-      <category>行业动态</category>
-    </item>
-    <item>
-      <title>Google pulls yet another Pixel AI feature that it hyped at launch</title>
-      <link>https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature</link>
-      <guid isPermaLink="true">https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature</guid>
-      <pubDate>Wed, 30 Dec 2026 11:00:48 GMT</pubDate>
-      <description>After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that&apos;s designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automa… · 额度：快讯</description>
-      <category>模型发布</category>
-    </item>
-    <item>
-      <title>元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂</title>
-      <link>https://www.qbitai.com/2026/12/520116.html</link>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/520116.html</guid>
-      <pubDate>Wed, 30 Dec 2026 10:13:28 GMT</pubDate>
-      <description>12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式 · 额度：快讯</description>
-      <category>行业动态</category>
     </item>
   </channel>
 </rss>
