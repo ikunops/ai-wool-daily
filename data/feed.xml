@@ -5,8 +5,24 @@
     <link>https://ikunops.github.io/ai-wool-daily/</link>
     <description>每小时自动汇总全球与国内的 AI 免费额度、学生认证福利、新用户赠送、限时活动和第三方中转站情报。官方来源优先，社区线索单独标注风险。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 17:53:02 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 23:08:58 GMT</lastBuildDate>
     <atom:link href="https://ikunops.github.io/ai-wool-daily/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Plaud says a hacker may have accessed your private recordings and conversations</title>
+      <link>https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder</guid>
+      <pubDate>Fri, 01 Jan 2027 21:08:31 GMT</pubDate>
+      <description>Has someone ever recorded you with a Plaud AI voice recorder? It&apos;s possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one wher… · 额度：快讯</description>
+      <category>行业动态</category>
+    </item>
+    <item>
+      <title>How to regain control of your feed if you’re sticking with social media</title>
+      <link>https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/</guid>
+      <pubDate>Fri, 01 Jan 2027 18:00:00 GMT</pubDate>
+      <description>Quitting social media is easier said than done. But, if you&apos;re tired of your feeds and aren&apos;t ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again. · 额度：快讯</description>
+      <category>行业动态</category>
+    </item>
     <item>
       <title>Free AI tool for presentation slides: Gamma gives 400 credits once, 10 cards per prompt</title>
       <link>https://news.google.com/rss/articles/CBMirwFBVV95cUxOZjdFdDQtcm9qT1VlajFvMHdmZ1NkcmFwelJrWmtDX2NmZEtOUU1XUmlUaERUdG1SbWRpWU5OTDVXWDJVN25EcG51eWlKVEpYYWJhUWZ5ajJBTTRIQUtxZzlNR2FhMWVxYjhUdW9qS3RDQ1VNN1VJMERTdkJSVi1SZGZ2MkswOEZOUGFPTGJ0Z0diQ1pVaVh2YXNiM21XOUs1Y0k3aFFQU28wWXNrTXc4?oc=5</link>
@@ -144,38 +160,6 @@
       <category>模型发布</category>
     </item>
     <item>
-      <title>Jonny（X最真诚的人） on X: &quot; 卧槽！原来谷歌免费 API ...</title>
-      <link>https://x.com/Jonnyhlkw/status/2137352834873958478</link>
-      <guid isPermaLink="true">https://x.com/Jonnyhlkw/status/2137352834873958478</guid>
-      <pubDate>Fri, 01 Jan 2027 09:10:25 GMT</pubDate>
-      <description>原来谷歌免费 API 额度这么多 每天 10000 次免费额度，还有 Gemini Helium 等模型随便用 不少开发者还在纠结测试项目要烧多少 Token，结果 Google AI Studio 登录就送一套现成免费调用权，连卡都不用绑 看完这一长串免费名单，那些动不动先充值才能试跑的接口突然就不 ... · 额度：免费福利</description>
-      <category>社区线索</category>
-    </item>
-    <item>
-      <title>Monchi｜AI低价订阅 on X: &quot;整理了一波目前还能免费使用的 ...</title>
-      <link>https://x.com/Monchi1rz/status/2083590217509011569</link>
-      <guid isPermaLink="true">https://x.com/Monchi1rz/status/2083590217509011569</guid>
-      <pubDate>Fri, 01 Jan 2027 09:10:25 GMT</pubDate>
-      <description>整理了一波目前还能免费使用的 AI API 额度。 全部支持在线调用，国内访问也比较方便。 不用充值，日常测试、学习和轻量开发基本够用。 1、智谱 BigModel 注册赠送约 2000 万 Token 免费额度。 入口： open.bigmodel.cn API Key： 登录 → 个人中心 → API Keys 2、硅基流动 SiliconCloud 新用户赠送约 2000 万 Token。 适合测试各种开源模型 API。 入口：… · 额度：免费福利</description>
-      <category>社区线索</category>
-    </item>
-    <item>
-      <title>RUBY红颜 on X: &quot;这种“拿对话换无限额度”的免费 API，最大的 ...</title>
-      <link>https://x.com/xiaojiu367688/status/2136401312585527389</link>
-      <guid isPermaLink="true">https://x.com/xiaojiu367688/status/2136401312585527389</guid>
-      <pubDate>Fri, 01 Jan 2027 09:10:25 GMT</pubDate>
-      <description>这种“拿对话换无限额度”的免费 API，最大的坑从来不是额度缩水，而是所谓“脱敏”兜不住代码里的业务上下文和误贴进去的密钥。 真想薅这波免费额度，建议只拿它跑公开算法题、一次性脚手架或独立测试沙盒，绝对别直接挂公司仓库和带 .env 的本地项目。 · 额度：免费福利</description>
-      <category>社区线索</category>
-    </item>
-    <item>
-      <title>DaBin.Binah on X: &quot;免费用 Claude 全系模型，每月花 $20 买 ...</title>
-      <link>https://x.com/yedabinbinah/status/2130287781985632315</link>
-      <guid isPermaLink="true">https://x.com/yedabinbinah/status/2130287781985632315</guid>
-      <pubDate>Fri, 01 Jan 2027 09:10:24 GMT</pubDate>
-      <description>正文开始前，先说一下，目前有 3 个免费，稳定又大额 Token 渠道，具体看下面这个帖子 Dia：免费 20 亿 Claude 全系列模型 Token，也是这篇教程的重点 AWS Quick：免费 20 亿 Claude 与 ChatGPT Token 微信小程序开发者活动：免费 50 亿 Token 国产模型 · 额度：免费福利</description>
-      <category>免费额度</category>
-    </item>
-    <item>
       <title>大水冲了龙王庙：安全厂商内部 AI 攻防演练失控，真把自家开源代码库给“黑”了</title>
       <link>https://www.ithome.com/1/050/784.htm</link>
       <guid isPermaLink="true">https://www.ithome.com/1/050/784.htm</guid>
@@ -200,11 +184,11 @@
       <category>模型发布</category>
     </item>
     <item>
-      <title>开源一个将trae反代&amp;acp协议接入到pi和deepseek harness&amp;pi的插件（含自动签到、智能调度）</title>
-      <link>https://news.google.com/rss/articles/CBMiR0FVX3lxTE1ydnA2QVhQZzN3emVMeXJxLXg0VFRTUm9zNlEwYklzQkdZeHFwREUzNGxaczRIY1V2SFlEaGs5YXlKdllPVzRz?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiR0FVX3lxTE1ydnA2QVhQZzN3emVMeXJxLXg0VFRTUm9zNlEwYklzQkdZeHFwREUzNGxaczRIY1V2SFlEaGs5YXlKdllPVzRz?oc=5</guid>
-      <pubDate>Fri, 01 Jan 2027 05:48:38 GMT</pubDate>
-      <description>LINUX DO 社区免费福利线报，点击查看原帖确认领取条件。 · 额度：免费福利</description>
+      <title>🎁 Perplexity Computer：通过 GitHub 验证领取 $25 免费额度</title>
+      <link>https://news.google.com/rss/articles/CBMiUEFVX3lxTFB1RjZXbWF6ZTdKTWNqT09oU2prTnZaNnVhUE1BNnRZemFUemoyUjd0TUgyeUViQ0FHQUZ1eUhRdzNxSVBvRXh6YUtRQzFyMDFm?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiUEFVX3lxTFB1RjZXbWF6ZTdKTWNqT09oU2prTnZaNnVhUE1BNnRZemFUemoyUjd0TUgyeUViQ0FHQUZ1eUhRdzNxSVBvRXh6YUtRQzFyMDFm?oc=5</guid>
+      <pubDate>Fri, 01 Jan 2027 06:30:33 GMT</pubDate>
+      <description>NodeSeek 社区免费福利线报，点击查看原帖确认领取条件。 · 额度：$25 额度</description>
       <category>社区线索</category>
     </item>
     <item>
@@ -214,14 +198,6 @@
       <pubDate>Fri, 01 Jan 2027 04:25:10 GMT</pubDate>
       <description>Perplexity Computer $25 Free Credits: How to Claim and the Catches — Free and Cheap LLM Howl.Link · 额度：$25 额度</description>
       <category>免费额度</category>
-    </item>
-    <item>
-      <title>jackluos on X: &quot;这下真不缺免费的 AI API 了！ 有人直接把全 ...</title>
-      <link>https://x.com/jackluos3lpo/status/2131726767325057045</link>
-      <guid isPermaLink="true">https://x.com/jackluos3lpo/status/2131726767325057045</guid>
-      <pubDate>Fri, 01 Jan 2027 01:07:31 GMT</pubDate>
-      <description>这下真不缺免费的 AI API 了！ 有人直接把全网 89 家 AI API 服务商、458 个免费模型接口整理成了一个开源项目！ 其中 82 家连信用卡都不用绑，免费额度、接口地址、模型列表全给你扒好了。 甚至连 Claude Code、Codex、Cursor 怎么接入都写好了。 · 额度：免费福利</description>
-      <category>社区线索</category>
     </item>
     <item>
       <title>刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖</title>
@@ -238,30 +214,6 @@
       <pubDate>Thu, 31 Dec 2026 19:27:58 GMT</pubDate>
       <description>AI may be coming up with ideas of its own now, including a strange new kind of math. · 额度：快讯</description>
       <category>行业动态</category>
-    </item>
-    <item>
-      <title>陆子冶 on X: &quot;别再给 AI API 充钱了，这 6 家免费额度够个人 ...</title>
-      <link>https://x.com/nacesea/status/2136381668533342573</link>
-      <guid isPermaLink="true">https://x.com/nacesea/status/2136381668533342573</guid>
-      <pubDate>Thu, 31 Dec 2026 19:24:00 GMT</pubDate>
-      <description>别再给 AI API 充钱了，这 6 家免费额度够个人用了 我把 12 月 24 日核实过的免费档筛了一遍，只留免绑卡、长期有效的： 1️⃣ 智谱 GLM Flash：多款模型直接标免费，200K 上下文，国内直连 2️⃣ Gemini Flash-Lite：每天 500 次免费，太平洋时间零点重置 3️⃣ Groq：主力模型每天 20 万 token，不用绑卡，速度极快 4️⃣ OpenRouter :free 模型：每天 50 次… · 额度：免费福利</description>
-      <category>社区线索</category>
-    </item>
-    <item>
-      <title>jackluos on X: &quot;免费送 1250 美元 API 额度！！年底终于来 ...</title>
-      <link>https://x.com/jackluos3lpo/status/2138175653623046154</link>
-      <guid isPermaLink="true">https://x.com/jackluos3lpo/status/2138175653623046154</guid>
-      <pubDate>Thu, 31 Dec 2026 19:24:00 GMT</pubDate>
-      <description>免费送 1250 美元 API 额度！！年底终于来大羊毛了！ Adaption Labs 新年活动，注册最高送 1250 Credits，官方称价值 1250 美元，免绑卡，永不过期。 我刚让 Muse 帮我领完了，1250 Credits 已到账，API 也能正常调用。 支持 DeepSeek V4.1 Flash、GLM 5.3 Flash、GLM 5.2、Qwen 4、Gemma 4 等 9 款模型，最高支持百万上下文 ... · 额度：免费福利</description>
-      <category>社区线索</category>
-    </item>
-    <item>
-      <title>2026最全免费AI API盘点！每月白嫖16亿Token，零成本实现 ...</title>
-      <link>https://x.com/Eianunbits/article/2068967333134295264</link>
-      <guid isPermaLink="true">https://x.com/Eianunbits/article/2068967333134295264</guid>
-      <pubDate>Thu, 31 Dec 2026 19:24:00 GMT</pubDate>
-      <description>Ollama Cloud：官方云端 API，有免费额度（Free Tier，轻度使用可用）。 · 额度：免费 16亿 Token</description>
-      <category>社区线索</category>
     </item>
     <item>
       <title>发个免费KEY GPT-6.3-ASTRA</title>
@@ -285,6 +237,14 @@
       <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wcHB5cEpSekItRlJva2lYem5HbGROX1BMUVFCU0hPaXduaTBkWE9seldna3Y5am9paEhjQ253cjRXQnVMcFpfcTEyOEtCekVG?oc=5</guid>
       <pubDate>Thu, 31 Dec 2026 15:25:47 GMT</pubDate>
       <description>NodeSeek 社区免费福利线报，点击查看原帖确认领取条件。 · 额度：免费福利</description>
+      <category>社区线索</category>
+    </item>
+    <item>
+      <title>我的Gemini订阅页面显示学生pro 免费一年</title>
+      <link>https://news.google.com/rss/articles/CBMiUEFVX3lxTE5KaVZWZjZ0YnZsSGt0WW44MkZKZGd3cWxOY1RXUVRrNnZyMXJtdHpTTzI4SGVTS0ItUk5WWXEyZjRxT2M3ZktJaXdMdHlSU2lG?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiUEFVX3lxTE5KaVZWZjZ0YnZsSGt0WW44MkZKZGd3cWxOY1RXUVRrNnZyMXJtdHpTTzI4SGVTS0ItUk5WWXEyZjRxT2M3ZktJaXdMdHlSU2lG?oc=5</guid>
+      <pubDate>Thu, 31 Dec 2026 14:33:39 GMT</pubDate>
+      <description>NodeSeek 社区免费福利线报，点击查看原帖确认领取条件。 · 额度：学生优惠</description>
       <category>社区线索</category>
     </item>
     <item>
@@ -320,12 +280,52 @@
       <category>行业动态</category>
     </item>
     <item>
+      <title>「出」GPT赠送的积分还有26000积分</title>
+      <link>https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jWkhRcTY3SVFIOXp1ZnlhSWtDVkRrMlNiSENIelVkV0xrcmVMQWdsaFhWU2Jwb1lOOXVPT2ZHd0pqT3FxaWxzaUp5cXhKTGV5?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jWkhRcTY3SVFIOXp1ZnlhSWtDVkRrMlNiSENIelVkV0xrcmVMQWdsaFhWU2Jwb1lOOXVPT2ZHd0pqT3FxaWxzaUp5cXhKTGV5?oc=5</guid>
+      <pubDate>Thu, 31 Dec 2026 09:50:33 GMT</pubDate>
+      <description>NodeSeek 社区免费福利线报，点击查看原帖确认领取条件。 · 额度：免费福利</description>
+      <category>社区线索</category>
+    </item>
+    <item>
       <title>ChatGPT Plus 免费 1 个月优惠 支付验证过不了 求帮开</title>
       <link>https://www.v2ex.com/t/1269115</link>
       <guid isPermaLink="true">https://www.v2ex.com/t/1269115</guid>
       <pubDate>Thu, 31 Dec 2026 08:42:47 GMT</pubDate>
       <description>ChatGPT Plus 免费 1 个月优惠，支付验证过不了，求帮开 试了 Master 卡和 Apple Pay 皆无法通过验证，页面显示的是 Plus 的 free offer（限免 1 个月，之后 $20/月，可随时取消）。 或者是否有大佬能帮忙代开一个月？实际到账两个月：体验一个月 + 订阅一个月，费用我出，感谢！ 方便可以留下联系方式 感谢～ · 额度：免费 1个月</description>
       <category>社区线索</category>
+    </item>
+    <item>
+      <title>这年头具身大模型的就业面，属实有点广了啊…</title>
+      <link>https://www.qbitai.com/2026/12/520408.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/520408.html</guid>
+      <pubDate>Thu, 31 Dec 2026 08:16:03 GMT</pubDate>
+      <description>模型能力用于新的行业作业任务 · 额度：快讯</description>
+      <category>模型发布</category>
+    </item>
+    <item>
+      <title>亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞</title>
+      <link>https://www.qbitai.com/2026/12/520409.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/520409.html</guid>
+      <pubDate>Thu, 31 Dec 2026 08:08:17 GMT</pubDate>
+      <description>「我们真是一群弱智。」 · 额度：快讯</description>
+      <category>行业动态</category>
+    </item>
+    <item>
+      <title>白嫖 $1250 额度！Adaption Labs 新账号送 1000 刀，不用绑卡</title>
+      <link>https://news.google.com/rss/articles/CBMiUEFVX3lxTFB3aHFEY1htbVJXNWc0R1FhSk9GdFZ5YVVtYVJrV0JFNFJfVTBfYWdKOVdLaWFnaENkWnJrTVR5cDh3TjZVcWhLSDVKR1ktQWZk?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiUEFVX3lxTFB3aHFEY1htbVJXNWc0R1FhSk9GdFZ5YVVtYVJrV0JFNFJfVTBfYWdKOVdLaWFnaENkWnJrTVR5cDh3TjZVcWhLSDVKR1ktQWZk?oc=5</guid>
+      <pubDate>Thu, 31 Dec 2026 08:04:46 GMT</pubDate>
+      <description>NodeSeek 社区免费福利线报，点击查看原帖确认领取条件。 · 额度：$1250 额度</description>
+      <category>社区线索</category>
+    </item>
+    <item>
+      <title>马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗</title>
+      <link>https://www.qbitai.com/2026/12/520392.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/520392.html</guid>
+      <pubDate>Thu, 31 Dec 2026 07:51:19 GMT</pubDate>
+      <description>唐诗、宋词、元曲、明清小说、AI短剧。 · 额度：快讯</description>
+      <category>行业动态</category>
     </item>
   </channel>
 </rss>
